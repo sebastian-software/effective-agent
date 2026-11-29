@@ -60,6 +60,12 @@ Aim for:
 The text should feel written in the flow of work. It can be a little imperfect,
 but it should not be careless.
 
+When the target channel itself uses another language (for example, a German or
+French team thread), stay in that channel's language and apply the same
+principles — direct, warm, concise, and free of corporate scaffolding — instead
+of switching to US English. Translate into US English only when the destination
+channel is English (such as an English-language GitHub repository).
+
 ## Rewrite rules
 
 1. Preserve the user's intent, facts, names, constraints, and decision. Do not

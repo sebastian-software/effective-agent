@@ -124,6 +124,15 @@ Also compress ceremony that adds no meaning:
   announcement openers such as `let's dive in` — deliver the point instead of
   introducing it
 
+These pattern families are not English-only. Watch for the same density
+clusters in other languages — for example, stacked contrasts, depth theater,
+promotional adjectives, and empty trailing analysis clauses in German (*Es geht
+nicht um X, sondern um Y*; *wegweisend*, *nahtlos*, *ganzheitlich*, *im Kern*,
+*dies unterstreicht*), French (*Il ne s’agit pas de X, mais de Y*;
+*incontournable*, *robuste*, *fluide*, *au cœur de*, *cela souligne*), or
+Spanish (*No se trata de X, sino de Y*; *clave*, *robusto*, *sin fisuras*, *en
+última instancia*, *cabe destacar que*).
+
 ### False ranges and forced triads
 
 Inspect `from X to Y` constructions where X and Y sit on no meaningful scale,

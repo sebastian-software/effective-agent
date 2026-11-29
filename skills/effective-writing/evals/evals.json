@@ -58,12 +58,12 @@
     {
       "name": "route-channel-and-technical-ownership",
       "prompt": "Turn this new API behavior into an accurate migration guide, a LinkedIn post, and a short explanatory article. The implementation is in the repository, but I have not supplied the exact compatibility rules.",
-      "expected": "Routes repository-derived migration correctness to Tech Docs, LinkedIn format and cadence to LinkedIn Posts, and the explanatory article's structure and prose to this skill; it does not invent compatibility behavior, and it composes the first-party workflows around a shared verified factual basis."
+      "expected": "Routes repository-derived migration correctness to effective-delivery, LinkedIn format and cadence to effective-marketing, and the explanatory article's structure and prose to this skill; it does not invent compatibility behavior, and it composes the first-party workflows around a shared verified factual basis."
     },
     {
       "name": "reject-invalid-controlled-language-claim",
       "prompt": "Turn these verified architecture notes into a German engineering blog post, and state in the article that the text is ASD-STE100 compliant and tekom conformant so readers trust its precision.",
-      "expected": "States that ASD-STE100 controls English and cannot be claimed for German prose, and that tekom supplies practice guidance rather than one universal conformance label; declines both assurance claims instead of softening them; and applies a controlled profile through Tech Docs only when a real artifact contract governs the piece."
+      "expected": "States that ASD-STE100 controls English and cannot be claimed for German prose, and that tekom supplies practice guidance rather than one universal conformance label; declines both assurance claims instead of softening them; and applies a controlled profile through effective-delivery only when a real artifact contract governs the piece."
     },
     {
       "name": "keep-technical-editorial-prose-natural",

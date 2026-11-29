@@ -164,6 +164,14 @@ period. Reserve inline bold for deliberate lead-ins that help readers scan
 parallel items; do not bold a product or company name mid-paragraph after it
 has already appeared in plain text.
 
+When drafting from spoken interviews or rough notes, clean transcription slips
+and spoken filler without inventing crisp verbatim quotes the author never
+said. Verify the author's off-the-cuff claims about third-party tools,
+versions, or timelines against their primary sources, and reframe unsupported
+claims cleanly so the underlying point stands without sounding defensive. Check
+sweeping spoken side remarks against the intended readership, cutting or
+qualifying anything that narrows the audience without advancing the thesis.
+
 An unsigned explainer or project page has room for humor, varied sentence
 length, and a firsthand observation when its source is clear.
 
