@@ -57,6 +57,12 @@ Supply enough context for the opening to mean something. Avoid throat-clearing,
 generic declarations of importance, invented drama, and mystery that withholds
 basic facts only to simulate suspense.
 
+Give the title, subtitle or deck, and opening paragraph distinct jobs instead
+of repeating the same thesis three times. Let the title spark curiosity or name
+the outcome, let the subtitle or deck supply scope and search terms, and let
+the opening paragraph step straight into the concrete scene, tension, or
+consequence.
+
 Drafting the lead early can expose the piece's direction, but revise it after
 the body exists. The final lead must introduce the piece that was actually
 written.

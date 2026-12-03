@@ -48,7 +48,7 @@ the former name "metro-english" selects this route.
 | Make prose sound less generated, or report observable AI-writing patterns without an authorship guess | [Human Voice Editing](references/route-voice-audit.md) |
 | Write thought leadership, content marketing, editorial case studies, objections, proof, or a call to action | [Persuasive Nonfiction](references/route-persuasion.md) |
 | Write engineering blog posts, technical articles, explainers, or public technical project pages | [Technical Subject Matter](references/route-technical-prose.md) |
-| Draft or revise a review, approval, PR or issue comment, Slack message, async update, or German team note, including within another workflow | [Metro English](references/route-metro-english.md) |
+| Draft or revise a review, approval, PR or issue comment, Slack message, async update, or team note (in English or another team language), including within another workflow | [Metro English](references/route-metro-english.md) |
 | Fix quotation marks, punctuation spacing, dashes, apostrophes, numbers, dates, currency, or hyphenation for a locale | [Locale Typography](references/route-locale-typography.md) |
 
 ## Routing Boundaries

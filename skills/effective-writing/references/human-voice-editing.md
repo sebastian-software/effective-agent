@@ -124,6 +124,15 @@ Also compress ceremony that adds no meaning:
   announcement openers such as `let's dive in` — deliver the point instead of
   introducing it
 
+These pattern families are not English-only. Watch for the same density
+clusters in other languages — for example, stacked contrasts, depth theater,
+promotional adjectives, and empty trailing analysis clauses in German (*Es geht
+nicht um X, sondern um Y*; *wegweisend*, *nahtlos*, *ganzheitlich*, *im Kern*,
+*dies unterstreicht*), French (*Il ne s’agit pas de X, mais de Y*;
+*incontournable*, *robuste*, *fluide*, *au cœur de*, *cela souligne*), or
+Spanish (*No se trata de X, sino de Y*; *clave*, *robusto*, *sin fisuras*, *en
+última instancia*, *cabe destacar que*).
+
 ### False ranges and forced triads
 
 Inspect `from X to Y` constructions where X and Y sit on no meaningful scale,
@@ -141,6 +150,9 @@ Remove correspondence that leaked into content:
   `while specific details are limited`
 - speculative gap-filling around missing sources: `maintains a low profile`,
   `likely grew up`, `it is believed that`
+- research-note formatting: trailing citation clusters
+  (`[Source](url) · [Source](url)`) appended after a paragraph's closing period
+  instead of linked naturally inside the sentence
 
 State what the supplied evidence supports; name what is unknown or cut the
 sentence. Never dress a guess up as a sourced fact.
@@ -170,7 +182,9 @@ next step; do not delete closure the reader still needs.
 ### Decorative structure
 
 Inspect whether headings, bold emphasis, bullets, emoji, punctuation, and very
-short sections express real hierarchy or merely decorate thin content.
+short sections express real hierarchy or merely decorate thin content. Avoid
+bolding product or company names mid-paragraph after they have already appeared
+in plain text.
 
 Turn a list into prose when sequence, comparison, or scanning does not justify
 it. Combine tiny sections when the headings interrupt the reading path. Apply

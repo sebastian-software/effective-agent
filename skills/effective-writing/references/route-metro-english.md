@@ -5,7 +5,10 @@ teammates: Slack and chat messages, GitHub, GitLab, Linear, and Jira comments,
 PR reviews and approvals, async updates, and internal announcements. It applies
 when another workflow produces the message, even without a rewrite or style
 request. The default register is relaxed US professional English; preserve the
-repository's language and the channel's required formality.
+repository's language and the channel's required formality. When the target
+channel itself uses another language (such as German, French, or Spanish),
+apply the same direct, low-ceremony teammate register in that language rather
+than switching to English.
 
 Metro English names a specific register within this discipline, not a
 separate discipline. Resolve the former name "metro-english" to this route.
