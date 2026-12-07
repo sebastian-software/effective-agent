@@ -10,7 +10,7 @@ The default US magazine and digital profile: spelling, punctuation, headlines, d
 - **Competent:** The organization analyzed costs, revenues and profits—and issued a new report.
 - **Stronger:** The organization analyzed costs, revenues, and profits—and issued a new report.
 - **Why it works:** The third example consistently uses the recommended house profile. The second may be valid in a different profile; the change is consistency, not a judgment about the Oxford comma's inherent correctness.
-- **Guardrail:** Official names and quotations retain their original spelling. A client house style can override P2 conventions but never truth or accessibility. Consult current references rather than treating this short profile as a full AP or Chicago manual.
+- **Guardrail:** Official names and quotations retain their original spelling. A client house style can override the craft conventions in this profile but never truth or accessibility. Consult current references rather than treating this short profile as a full AP or Chicago manual.
 - **Practice:** Which is correct: colour or color?
 - **Answer:** Both are correct in their locales. Use color in original US narration; keep Colour in a proper name or exact quotation.
 

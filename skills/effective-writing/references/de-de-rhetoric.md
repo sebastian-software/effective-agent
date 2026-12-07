@@ -5,7 +5,7 @@ Antithesis, repetition figures, climax, irony, metaphor, rhythm, sentence positi
 ## V08 — Antithesis: contrasts with substance („Antithese: Kontraste mit Substanz“)
 
 - **Principle:** Good contrasts make differences visible; bad ones simulate depth. Contrast is a tool for insight, not a reflex. Preserve nuance and documented relations.
-- **Method:** An antithesis sets two genuinely different facts against each other in similar form. It can condense a conflict of goals, a finding, or a distinction. Watch for false dichotomies and ritualized constructions that merely cut a trivial thought into two halves. AI texts in particular tend toward repeated „nicht nur … sondern auch“ (not only … but also) patterns.
+- **Method:** An antithesis sets two genuinely different facts against each other in similar form. It can condense a conflict of goals, a finding, or a distinction. Watch for false dichotomies and ritualized constructions that merely cut a trivial thought into two halves. Watch for repeated „nicht nur … sondern auch“ (not only … but also) patterns; keep one only when both halves name a real difference.
 - **Example A (empty rhetoric):** Es geht nicht nur um Technologie, sondern auch um Menschen.
 - **Example B (concrete):** Die neue Anwendung spart Zeit beim Ausfüllen. Beschäftigte müssen die Daten anschließend dennoch manuell übertragen.
 - **Example C (pointed):** Für Bürger ist der Antrag jetzt digital. Für die Sachbearbeitung endet er nach wie vor auf Papier.
