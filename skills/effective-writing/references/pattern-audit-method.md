@@ -152,7 +152,7 @@ distilled from Peter Yang's
 [No AI Slop](https://github.com/petergyang/no-ai-slop) (MIT). The promotional,
 watchlist-vocabulary, false-range, and false-positive guidance, and the chat-artifact
 checks in [Adaptation and Publication Checks](adaptation-and-publication-checks.md),
-was distilled from [Humanizer](https://github.com/blader/humanizer) (MIT),
+were distilled from [Humanizer](https://github.com/blader/humanizer) (MIT),
 which itself builds on
 [Wikipedia's Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
 maintained by WikiProject AI Cleanup. This reference adapts those ideas to this
