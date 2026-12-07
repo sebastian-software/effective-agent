@@ -18,8 +18,8 @@ separate discipline. Resolve the former name "metro-english" to this route.
 [Metro English](metro-english.md) — voice target, rewrite rules, patterns to
 avoid, per-channel presets, worked examples, and the output contract.
 
-The long-form [nonfiction assignment contract](nonfiction-assignment.md) does
-not apply here. A Slack message has no thesis, evidence register, or revision
+The long-form [editorial evidence and review contract](editorial-evidence-and-review.md)
+does not apply here. A Slack message has no thesis, claim ledger, or revision
 sequence; loading it would slow the rewrite down without improving it.
 
 ## Apply
@@ -40,7 +40,7 @@ sequence; loading it would slow the rewrite down without improving it.
 ## Cross-links
 
 - General, public, and long-form prose audits belong to
-  [Human voice editing](route-voice-audit.md).
+  [Generic prose audit](route-pattern-audit.md).
 - Locale-specific punctuation and spacing belong to
   [Locale typography](route-locale-typography.md).
 - A durable communication direction established by this work is recorded as an
