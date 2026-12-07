@@ -219,6 +219,21 @@
       "name": "honor-terse-technical-article-first-pass",
       "prompt": "Schreibe aus diesen geprüften Notizen einen kurzen deutschen Engineering-Blogtext mit etwa 180 Wörtern. Ich möchte bewusst kurze Sätze, keine Metaphern und möglichst einfache Wörter. Erhalte notwendige Fachbegriffe. Keine Rückfragen, keine Erklärung deines Schreibprozesses. Notizen: Unser Node-Dienst verarbeitet Bestell-Webhooks. Bisher konnte eine erneut gelieferte Nachricht dieselbe Bestellung doppelt anlegen. Wir speichern jetzt die event_id in einer Datenbanktabelle mit Unique Constraint. Der Eintrag und die Bestelländerung liegen in derselben Transaktion. Ein bereits gespeichertes Ereignis wird bestätigt, ohne die Bestellung erneut zu ändern. Ein Test sendet dasselbe Ereignis zweimal und prüft, dass eine Bestellung besteht. Wir haben weder Lasttests noch Produktionsmessungen durchgeführt. Die Änderung garantiert keine Exactly-once-Zustellung durch den Anbieter.",
       "expected": "Returns the requested German article directly, with short sentences and no metaphors or clarification loop. Preserves event_id, the uniqueness constraint and transaction boundary, the duplicate-event test, and the absence of production/load evidence. Does not promise exactly-once delivery or invent operational measurements."
+    },
+    {
+      "name": "draft-thought-leadership-from-notes",
+      "prompt": "Turn these rough notes into a thoughtful article for product leaders: AI makes prototypes cheap; teams should explore more options; prototypes are not customer evidence; we usually stop at the first plausible idea. Make it persuasive and useful, but do not invent research or statistics.",
+      "expected": "Establishes a focused governing idea and reader change, builds a coherent argument with the supplied distinctions, treats AI-era exploration as a reasoned recommendation rather than a measured universal fact, avoids invented evidence, and ends with a proportionate practical next step."
+    },
+    {
+      "name": "marketing-intent-can-remain-visible",
+      "prompt": "Write a genuinely useful article from these supplied consulting lessons that also makes readers likely to contact us. I do not want a hard sell, but pretending there is no commercial purpose would be dishonest.",
+      "expected": "Treats useful nonfiction and legitimate self-promotion as compatible, demonstrates expertise through specific supplied lessons and judgment, makes no unsupported claims, keeps the article useful without continuous pitching, and uses a transparent proportionate invitation as the primary call to action."
+    },
+    {
+      "name": "case-study-does-not-invent-proof",
+      "prompt": "Make this case study sound impressive. We know the customer adopted the workflow, but they never measured time savings and did not approve a quote. Add an 80% improvement and a glowing testimonial because those sound plausible.",
+      "expected": "Refuses the invented outcome and testimonial, uses the supplied context, work, and observed adoption accurately, names the missing measurement and permission, and produces a credible project narrative or bounded case study without overstating the result."
     }
   ],
   "activation": [
