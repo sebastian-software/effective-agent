@@ -3,8 +3,8 @@ name: effective-writing
 description: >-
   Use by default whenever a task drafts or revises PR review text, approvals,
   issue comments, Slack messages, or team updates, including prose produced
-  within technical workflows. The Metro English route (formerly metro-english)
-  owns natural team communication; the domain workflow retains technical
+  within technical workflows. The Conversational Register route (formerly
+  Metro English) owns natural team communication; the domain workflow retains technical
   judgment and publication authority. Also draft, edit, critique, fact-check,
   or localize German (de-DE) and American English (en-US) articles, essays,
   explainers, features, and analysis; audit observable AI-writing patterns
@@ -69,11 +69,12 @@ exists, apply the shared evidence rules, and take the requested locale's
 conventions from the Locale Typography route instead of silently applying US
 or German defaults.
 
-For communication addressed to teammates, use the [Metro English
-route](references/route-metro-english.md) by default, including first drafts
-created inside another workflow. An explicit rewrite or style request is not
-needed. Read the route once per conversation and reuse it. A workflow using
-the former name "metro-english" selects this route.
+For communication addressed to teammates, use the [Conversational Register
+route](references/route-conversational-register.md) by default, including
+first drafts created inside another workflow. An explicit rewrite or style
+request is not needed. Read the route once per conversation and reuse it. A
+workflow using the former names "Metro English" or "metro-english" selects
+this route.
 
 ## Route by Intent
 
@@ -89,7 +90,7 @@ the former name "metro-english" selects this route.
 | Make prose less generic, or report observable AI-writing patterns without an authorship guess | [Generic Prose Audit](references/route-pattern-audit.md) |
 | Critique, fact-check, or audit a draft; claim ledger, release criteria, or editorial score | [Editorial Review](references/route-editorial-review.md) |
 | Adapt an article between languages, draft from notes in another language, or produce several language versions from one source | [Cross-Language Adaptation](references/route-localization.md) |
-| Draft or revise a review, approval, PR or issue comment, Slack message, async update, or team note (in English or another team language), including within another workflow | [Metro English](references/route-metro-english.md) |
+| Draft or revise a review, approval, PR or issue comment, Slack message, async update, or team note (in English or another team language), including within another workflow | [Conversational Register](references/route-conversational-register.md) |
 | Fix quotation marks, punctuation spacing, dashes, apostrophes, numbers, dates, currency, or hyphenation for a locale | [Locale Typography](references/route-locale-typography.md) |
 
 ## Routing Boundaries

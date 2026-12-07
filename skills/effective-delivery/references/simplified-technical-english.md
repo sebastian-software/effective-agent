@@ -24,7 +24,7 @@ document structure, hazard severity, or product behavior.
 - Use this reference when ASD-STE100 or another explicit controlled-English
   contract applies.
 
-Do not import Metro-English contractions, casual rhythm, or conversational
+Do not import conversational-register contractions, casual rhythm, or conversational
 alternatives into STE text. A team message about an STE document can use
 `effective-writing`; the controlled document itself cannot.
 

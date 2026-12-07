@@ -67,7 +67,7 @@ dalo doctor
 ```
 
 `request-and-completion` governs authority, autonomy, and terminal-state
-behavior. `team-communication` makes the Metro English route the default for
+behavior. `team-communication` makes the Conversational Register route the default for
 reviews, approvals, and messages to teammates, including drafts produced by a
 technical workflow. It supplies standing activation guidance for hosts that may
 otherwise skip a skill on short requests. `documentation-truth` prevents prose

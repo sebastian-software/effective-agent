@@ -18,7 +18,7 @@ Choose the narrowest contract that fits the artifact:
 Do not infer a controlled-language requirement from a general request for
 clarity. For public German prose, prefer precise, natural technical German
 rather than Einfache Sprache. For public English prose, prefer natural
-editorial English rather than internal-team Metro English.
+editorial English rather than the internal-team conversational register.
 
 An explicit user request establishes the desired style, including short
 sentences, no metaphors, or a controlled-language profile. Apply it on the first
@@ -218,7 +218,7 @@ surrounding article to retain its voice.
   and personality when the channel supports them.
 - Do not claim ASD-STE100 conformance or apply its dictionary and rule set
   unless the artifact is explicitly governed by it.
-- Use the Metro English route for internal team communication about the work, not as
+- Use the Conversational Register route for internal team communication about the work, not as
   the default voice for a public technical article or project page.
 
 ## Review an article

@@ -39,7 +39,7 @@ recorded in [ADR 0004](docs/adr/0004-effective-disciplines.md).
 | `locale-typography` | `effective-writing` | Locale Typography |
 | `market-research` | `effective-product` | Customer and Market Research |
 | `marketing-writing` | `effective-marketing` | Marketing Copywriting |
-| `metro-english` | `effective-writing` | Metro English |
+| `metro-english` | `effective-writing` | Conversational Register (formerly Metro English) |
 | `nonfiction-writing` | `effective-writing` | Article Drafting, Line Editing, Generic Prose Audit, Persuasive Nonfiction, Technical Articles (rebuilt in [ADR 0013](docs/adr/0013-rebuild-effective-writing-on-editorial-handbooks.md)) |
 | `originality-review` | `effective-web` | Originality Review |
 | `port-codebases` | `effective-delivery` | Behavior-Preserving Ports |

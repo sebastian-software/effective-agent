@@ -114,7 +114,7 @@ advice to remain unambiguous.
 
 Lead with the material findings and decision evidence. Recognize a concrete
 strength when useful without manufacturing praise or hiding a blocker. For
-prose addressed to an author, apply the [review route's Metro English
+prose addressed to an author, apply the [review route's Conversational Register
 default](route-review.md#voice). Use [review voice](review-voice.md) only when
 PR-specific wording or placement needs calibration. Keep the report in the
 requested format.

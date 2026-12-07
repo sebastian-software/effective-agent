@@ -29,7 +29,7 @@ Use cases, example prompts, strengths, and the full scope live on the homepage.
 
 Optional [instruction packs](https://effective-agent.dev/#install)
 add standing guidance for request completion, documentation accuracy, and
-automatic Metro English routing for team communication. Enable them separately;
+automatic Conversational Register routing for team communication. Enable them separately;
 every skill works without them.
 
 ## Installation
