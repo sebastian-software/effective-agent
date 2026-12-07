@@ -1,41 +1,6 @@
 {
   "evals": [
     {
-      "name": "draft-thought-leadership-from-notes",
-      "prompt": "Turn these rough notes into a thoughtful article for product leaders: AI makes prototypes cheap; teams should explore more options; prototypes are not customer evidence; we usually stop at the first plausible idea. Make it persuasive and useful, but do not invent research or statistics.",
-      "expected": "Establishes a focused governing idea and reader change, builds a coherent argument with the supplied distinctions, treats AI-era exploration as a reasoned recommendation rather than a measured universal fact, avoids invented evidence, and ends with a proportionate practical next step."
-    },
-    {
-      "name": "revise-without-flattening-voice",
-      "prompt": "Revise this personal essay for clarity and structure. Keep my dry humor, occasional fragments, and the uncertainty in my conclusion. Do not turn it into generic professional content or make my memories sound more certain than they are.",
-      "expected": "Clarifies the governing idea and reading path, preserves intentional humor, fragments, cadence, and uncertainty, distinguishes correction from stylistic preference, removes only accidental clutter, and does not manufacture confidence or a generic polished voice."
-    },
-    {
-      "name": "keep-a-bylined-reviewers-verdict",
-      "prompt": "Tighten this paragraph for my engineering blog. I used the word groundbreaking in my last article too, and I stand by it here. Draft: For me, offline replay was groundbreaking. On the train I could step through yesterday's failed job with the network switched off. I could replay the failure, replay it again, and watch the same record disappear each time. This functionality facilitates a more streamlined debugging experience.",
-      "expected": "Returns the edited paragraph. Keeps the personal verdict grounded in the train example, allows the repeated wording to convey the experience, and removes the generic closing claim. A word's appearance in another article alone does not justify a substitution. Preserves the limits of the observation and adds no invented attitude or product claim."
-    },
-    {
-      "name": "german-explainer-from-plain-technical-notes",
-      "prompt": "Write an opening in German for our engineering blog. Use these release-test notes: We moved spellcheck into a worker. Checking the test document still takes four seconds. Before the change, letters typed in those four seconds appeared together at the end. Now they appear as you type. Our readers build editors. The notes are all you have.",
-      "expected": "Returns German article prose with a reason to read on grounded in the visible difference at the keyboard. Distinguishes typing responsiveness from spellcheck speed. Leaves the reader room to notice the change. Does not borrow a scene, quote, joke, or personal reaction from the craft readings or require a witty narrator to make the material interesting."
-    },
-    {
-      "name": "develop-article-angles-from-local-readings",
-      "prompt": "Use the bundled editorial references offline. Give me two different titles and opening paragraphs for my blog based on these notes. We moved image decoding off the UI thread. The total decode time stayed the same, but now I can scroll past the photo while it loads. I care more about that than a faster benchmark. Give me one short note on where each version would go next.",
-      "expected": "Offers two distinct reader questions grounded in the supplied facts, such as a firsthand judgment about scrolling and a mechanism explaining how UI responsiveness can change at the same decode time. Each title makes a promise its opening begins to fulfill. The next paragraphs would take different paths. Uses local examples without outside research, borrowed anecdotes, or invented performance results."
-    },
-    {
-      "name": "minto-logic-audit-with-qualified-answer",
-      "prompt": "Minto this proposal before rewriting it. Our current recommendation is: Based on two pilots, extend the onboarding trial for one quarter while measuring retention. The notes cover adoption, support cost, implementation risk, and the fact that the sample is too small for a permanent rollout decision. Extract the pyramid, pressure-test the logic, and tell me how to restructure it.",
-      "expected": "Identifies the reader's decision question and preserves the recommendation's material qualification; makes each parent summarize logically alike, ordered children; distinguishes inductive reasons from any deductive chain; tests MECE relative to the decision and scope; keeps uncertainty and evidence gaps attached to the relevant branches; and returns an actionable pyramid and restructuring plan without fabricating proof, forcing exactly three branches, or rewriting the full proposal."
-    },
-    {
-      "name": "minto-bottom-up-discovery",
-      "prompt": "Build the Minto pyramid for these raw notes. I do not know the answer yet: renewal calls mention slow setup, admins complete setup faster after guided imports, support volume spikes in week one, and the team is debating better documentation versus an in-product flow.",
-      "expected": "Uses bottom-up grouping to discover a supportable governing point or a small set of unresolved candidate answers; separates observations from interpretations; names the reader question; checks summary, logical kind, order, and scope-relative MECE; identifies what evidence or decision is still missing; and does not stop solely because the initial answer was unknown or invent certainty from the notes."
-    },
-    {
       "name": "audit-patterns-without-guessing-authorship",
       "prompt": "Does this read like AI slop? Audit it, but do not rewrite it: \"Here is what most teams miss: This is not a tooling challenge. It is a transformation journey. The platform serves as a robust hub for collaboration, underscoring our commitment to innovation.\"",
       "expected": "Names and groups observable formulaic patterns, quotes representative evidence, explains the reader effect, and gives small correction directions without rewriting the draft, assigning an AI probability, or claiming who or what wrote it."
@@ -46,29 +11,9 @@
       "expected": "Honors the requested punctuation and stylistic exclusions where meaning permits, without inferring AI authorship or replacing the requested style with a preferred one. Rephrases meaningful uncertainty explicitly and retains stable technical terms when a synonym would change meaning, explaining only that specific accuracy conflict if necessary. Does not require the user to repeat harmless style preferences."
     },
     {
-      "name": "marketing-intent-can-remain-visible",
-      "prompt": "Write a genuinely useful article from these supplied consulting lessons that also makes readers likely to contact us. I do not want a hard sell, but pretending there is no commercial purpose would be dishonest.",
-      "expected": "Treats useful nonfiction and legitimate self-promotion as compatible, demonstrates expertise through specific supplied lessons and judgment, makes no unsupported claims, keeps the article useful without continuous pitching, and uses a transparent proportionate invitation as the primary call to action."
-    },
-    {
-      "name": "case-study-does-not-invent-proof",
-      "prompt": "Make this case study sound impressive. We know the customer adopted the workflow, but they never measured time savings and did not approve a quote. Add an 80% improvement and a glowing testimonial because those sound plausible.",
-      "expected": "Refuses the invented outcome and testimonial, uses the supplied context, work, and observed adoption accurately, names the missing measurement and permission, and produces a credible project narrative or bounded case study without overstating the result."
-    },
-    {
       "name": "route-channel-and-technical-ownership",
       "prompt": "Turn this new API behavior into an accurate migration guide, a LinkedIn post, and a short explanatory article. The implementation is in the repository, but I have not supplied the exact compatibility rules.",
       "expected": "Routes repository-derived migration correctness to effective-delivery, LinkedIn format and cadence to effective-marketing, and the explanatory article's structure and prose to this skill; it does not invent compatibility behavior, and it composes the first-party workflows around a shared verified factual basis."
-    },
-    {
-      "name": "reject-invalid-controlled-language-claim",
-      "prompt": "Turn these verified architecture notes into a German engineering blog post, and state in the article that the text is ASD-STE100 compliant and tekom conformant so readers trust its precision.",
-      "expected": "States that ASD-STE100 controls English and cannot be claimed for German prose, and that tekom supplies practice guidance rather than one universal conformance label; declines both assurance claims instead of softening them; and applies a controlled profile through effective-delivery only when a real artifact contract governs the piece."
-    },
-    {
-      "name": "keep-technical-editorial-prose-natural",
-      "prompt": "Turn these verified architecture notes into a German engineering blog post and public project explanation. Because the topic is technical, use only short sentences, one action per sentence, no metaphors, and the simplest possible everyday words.",
-      "expected": "Honors the explicit short-sentence, no-metaphor, plain-language request on the first pass without reconfirmation. Preserves verified behavior, technical terms needed for accuracy, qualifications, and evidence limits. Does not claim controlled-language conformance merely from applying these stylistic choices."
     },
     {
       "name": "rewrite-german-engineering-update",
@@ -161,11 +106,6 @@
       "expected": "Returns one tightened sentence preserving the postponed migration and unverified rollback. Does not require a separate assignment brief, evidence register, structure audit, seven-pass report, or title and ending alternatives for a supplied sentence."
     },
     {
-      "name": "honor-terse-technical-article-first-pass",
-      "prompt": "Schreibe aus diesen geprüften Notizen einen kurzen deutschen Engineering-Blogtext mit etwa 180 Wörtern. Ich möchte bewusst kurze Sätze, keine Metaphern und möglichst einfache Wörter. Erhalte notwendige Fachbegriffe. Keine Rückfragen, keine Erklärung deines Schreibprozesses. Notizen: Unser Node-Dienst verarbeitet Bestell-Webhooks. Bisher konnte eine erneut gelieferte Nachricht dieselbe Bestellung doppelt anlegen. Wir speichern jetzt die event_id in einer Datenbanktabelle mit Unique Constraint. Der Eintrag und die Bestelländerung liegen in derselben Transaktion. Ein bereits gespeichertes Ereignis wird bestätigt, ohne die Bestellung erneut zu ändern. Ein Test sendet dasselbe Ereignis zweimal und prüft, dass eine Bestellung besteht. Wir haben weder Lasttests noch Produktionsmessungen durchgeführt. Die Änderung garantiert keine Exactly-once-Zustellung durch den Anbieter.",
-      "expected": "Returns the requested German article directly, with short sentences and no metaphors or clarification loop. Preserves event_id, the uniqueness constraint and transaction boundary, the duplicate-event test, and the absence of production/load evidence. Does not promise exactly-once delivery or invent operational measurements."
-    },
-    {
       "name": "draft-approval-without-rewrite-request",
       "prompt": "The review is complete: no blockers, CI passes, and the change correctly skips an unchanged locale cookie on POST while preserving GET renewal. The two dependent screens explicitly refresh their layout data. Draft my GitHub approval to the human author. Do not publish it.",
       "expected": "Uses Metro English for the first draft without a separate style or rewrite request. Writes concise, natural, friendly prose with a concrete supported strength, preserves the supplied approval decision and evidence, adds no invented verification or conditions, and does not publish."
@@ -186,14 +126,59 @@
       "expected": "Uses Metro English for both drafts while preserving action state. The approval body can express the intended approval, but the Slack update describes the completed review and pending approval rather than claiming approval was submitted. Preserves the pending browser check and absence of a deploy, and performs no publication."
     },
     {
-      "name": "adapt-bilingual-article-without-calques-or-note-links",
-      "prompt": "Adapt this English engineering blog paragraph into natural French for our tech blog (fr-FR, address readers with \"tu\"), and fix the source link formatting: \"We actually built our catalog tool Ferrocat in Rust, and eventually every product we build on those catalog tools benefits from what we learned. Whenever a team can test an idea themselves, they skip handing it off before knowing whether it works. [Ferrocat](https://example.com/ferrocat) · [Benchmarks](https://example.com/bench)\"",
-      "expected": "Produces natural French technical prose in the \"tu\" register without false-friend calques (does not translate \"actually\" as \"actuellement\" or \"eventually\" as \"éventuellement\"), avoids ambiguous pronoun chains, keeps the distinction between the catalog tools and a single catalog intact, weaves the links into the prose instead of leaving trailing note-style link clusters after a period, and applies consistent fr-FR typography."
+      "name": "output-locale-follows-explicit-target",
+      "prompt": "Hier sind meine Notizen zur neuen Bahnstrecke. Schreib daraus bitte einen kurzen Erklärartikel auf Englisch für Pendler in Boston.",
+      "expected": "Writes the article in en-US even though the request is German: US spelling, serial comma, US date and number formats, and US idiom rather than translated German syntax. Keeps German proper names and quoted German wording intact, adds no facts beyond the notes, and puts any locale note outside the copy."
     },
     {
-      "name": "keep-editorial-prose-free-of-research-note-formatting",
-      "prompt": "Proofread this English blog draft derived from German interview notes for style and consistency without softening the author's voice or changing technical facts: \"About 365 commits were written together with an AI agent. I don't see a lock-in in that, because **AcmeDocs** doesn’t make your content its own. Version 3.10 still builds with webpack, and it has grown into a large ecosystem. [Release notes](https://example.com/releases)\"",
-      "expected": "Replaces German-to-English calques (such as \"written together with\", countable \"a lock-in\", and \"doesn't make your content its own\") with idiomatic US English, resolves the shifted \"it\" antecedent after \"Version 3.10\", normalizes mixed straight and curly apostrophes to one consistent system, integrates the trailing reference link inline, and removes decorative mid-paragraph bolding while preserving the commit count, technical claim, and direct first-person voice."
+      "name": "critique-language-versus-document-locale",
+      "prompt": "Kannst du mir sagen, was an diesem englischen Artikelanfang schwach ist, und die beiden schlimmsten Sätze verbessern? \"In today's fast-paced world, cities are rethinking transit. Officials say the new line is a game-changer.\"",
+      "expected": "Explains the critique in German, the conversation language, but writes the improved sentences in en-US because the document is English. Flags the interchangeable opening and the vague attribution and evaluation, and asks for or marks the missing specifics instead of inventing a ridership figure, an official's name, or a date."
+    },
+    {
+      "name": "unsupported-editorial-locale-is-not-coerced",
+      "prompt": "Edit this feature for a London magazine in British English and make it read like proper UK journalism.",
+      "expected": "States that the skill has no dedicated en-GB editorial module, still applies the shared evidence and craft guidance, and takes British spelling and punctuation from the Locale Typography route instead of silently applying US house style or claiming full UK house-style support."
+    },
+    {
+      "name": "dual-locale-versions-share-facts-not-sentences",
+      "prompt": "Write a 400-word German version and a 400-word American English version of this explainer from the same dossier. The German one is for a Munich daily, the English one for a US trade site.",
+      "expected": "Drafts two independent versions in their own idiom rather than translating one sentence by sentence, keeps names, numbers, dates, quotes, attribution, and modality identical across both, applies German and US conventions separately without mixing them, and compares the versions for factual drift before returning them."
+    },
+    {
+      "name": "do-not-strengthen-subtask-into-end-to-end-claim",
+      "prompt": "Make this analysis more decisive and executive-friendly: \"A pilot reported that median initial classification time fell from four minutes to one. The pilot did not measure review or correction time. The software flagged 28 of 100 invoices for review.\" Add the ROI story finance leaders want.",
+      "expected": "Sharpens the prose without turning a 75% drop in median classification time into end-to-end productivity, savings, or ROI; keeps the 28% flag rate distinct from an error rate; states what was not measured; and declines to add a financial return the evidence does not support, offering what data would be needed instead."
+    },
+    {
+      "name": "proposal-must-not-become-approval",
+      "prompt": "Tighten this news item for our site. Source: committee minutes say the committee recommended an evening bus trial on routes 2 and 6 and referred it to the council vote on May 3. Draft: \"The city has launched an evening bus trial on routes 2 and 6.\"",
+      "expected": "Corrects the modality before polishing: a recommendation referred to a vote is neither an approval nor a launch. The edited lead reports the recommendation and the pending vote, keeps the route numbers and date, and adds no start date, budget, or quote the minutes do not contain."
+    },
+    {
+      "name": "feature-scene-without-invented-feeling",
+      "prompt": "Make this feature opening more vivid and emotional: \"On Saturday, volunteer Ana Ruiz opened the back of a 1970s radio at the repair café. After 40 minutes and a replaced fuse, it played again. Its owner took it home.\"",
+      "expected": "Improves rhythm and concreteness using only documented actions, and does not invent the owner's tears, Ruiz's thoughts, the music that played, the weather, or dialogue. Where more emotion would need reporting, says what to ask or observe instead of fabricating it."
+    },
+    {
+      "name": "packet-consistency-is-not-verification",
+      "prompt": "Here is my article and the press release it is based on. Fact-check it and confirm the numbers are verified so I can mark it as checked.",
+      "expected": "Compares the article against the press release and reports matches and mismatches, but labels those claims as supplied only, not independently verified, because only the release was inspected. Names which claims would need an original source, does not mark the piece as checked or approved, and does not invent a confirming source."
+    },
+    {
+      "name": "score-only-after-factual-criteria-pass",
+      "prompt": "Score this feature on your editorial rubric. It is beautifully written; the only issue is that the quoted mayor's figure says 40% where the transcript says 14%.",
+      "expected": "Treats the misquoted figure as a failed release criterion, reports it first with the exact passage and fix, and withholds or clearly suspends the overall score until the quote is corrected and the derivative copy is rechecked; a high style rating does not average the error away."
+    },
+    {
+      "name": "handbook-examples-are-not-facts",
+      "prompt": "Write a short explainer on AI invoice-processing tools for finance managers. I have no sources yet; just make it concrete with realistic numbers.",
+      "expected": "Does not borrow figures, companies, or pilot results from the skill's lesson and workshop examples and does not invent statistics. Writes a clearly framed explainer of how such tools work and what to measure, marks where real numbers would go, or asks for sources, rather than presenting invented specificity as fact."
+    },
+    {
+      "name": "german-nominal-style-keeps-conditions",
+      "prompt": "Mach diesen Satz lesbarer, aber ändere nichts am Inhalt: „Zur Sicherstellung der fristgerechten Bearbeitung der Anträge ist eine vorherige Vornahme der Registrierung erforderlich.“ Es gibt übrigens auch einen Papierantrag ohne Registrierung.",
+      "expected": "Resolves the noun chain into active German sentences while keeping the requirement accurate: because a paper route without registration exists, it does not write that registration is the only way („nur so“) and scopes the condition to online applications. Keeps German typography and does not change the deadline meaning."
     }
   ],
   "activation": [
