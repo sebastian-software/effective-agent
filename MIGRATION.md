@@ -40,7 +40,7 @@ recorded in [ADR 0004](docs/adr/0004-effective-disciplines.md).
 | `market-research` | `effective-product` | Customer and Market Research |
 | `marketing-writing` | `effective-marketing` | Marketing Copywriting |
 | `metro-english` | `effective-writing` | Metro English |
-| `nonfiction-writing` | `effective-writing` | Structure and Story, Prose and Revision, Human Voice Editing, Persuasive Nonfiction, Technical Subject Matter |
+| `nonfiction-writing` | `effective-writing` | Article Drafting, Line Editing, Generic Prose Audit, Persuasive Nonfiction, Technical Articles (rebuilt in [ADR 0013](docs/adr/0013-rebuild-effective-writing-on-editorial-handbooks.md)) |
 | `originality-review` | `effective-web` | Originality Review |
 | `port-codebases` | `effective-delivery` | Behavior-Preserving Ports |
 | `pr-review` | `effective-delivery` | PR Review and Upkeep (plus Review Provider Access) |
