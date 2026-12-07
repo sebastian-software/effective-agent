@@ -11,6 +11,9 @@ AI authorship; evaluate the prose, not its alleged provenance.
 | en-US | [Generic Prose Patterns](en-us-generic-patterns.md) |
 | de-DE | [Generic Prose Patterns](de-de-generic-patterns.md) |
 
+When the piece is signed, read [Bylined Voice](bylined-voice.md) before
+removing anything that may be the writer's own cadence or verdict.
+
 For another language, apply the same diagnostic questions and say that no
 locale-specific pattern module exists.
 
