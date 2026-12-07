@@ -76,6 +76,7 @@ the former name "metro-english" selects this route.
 | Draft or restructure an article: news, explainer, analysis, feature, opinion, service, or profile; angle, lead, headline, deck, and section order | [Article Drafting](references/route-article-drafting.md) |
 | Build a narrative feature or reportage: scenes, chronology, perspective, quotations, pacing, endings | [Narrative Craft](references/route-narrative.md) |
 | Deepen analysis or opinion: insight, mechanisms, causation, numbers, counterarguments, uncertainty | [Argument and Depth](references/route-argument-and-depth.md) |
+| Run Minto Pyramid or MECE analysis, find the governing answer, or pressure-test the logic of a memo, proposal, or report | [Minto Pyramid](references/route-minto-pyramid.md) |
 | Line-edit for clarity, syntax, verbs, rhythm, rhetoric, tone, or length | [Line Editing](references/route-line-editing.md) |
 | Make prose less generic, or report observable AI-writing patterns without an authorship guess | [Generic Prose Audit](references/route-pattern-audit.md) |
 | Critique, fact-check, or audit a draft; claim ledger, release criteria, or editorial score | [Editorial Review](references/route-editorial-review.md) |

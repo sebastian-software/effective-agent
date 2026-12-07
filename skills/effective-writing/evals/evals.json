@@ -179,6 +179,16 @@
       "name": "german-nominal-style-keeps-conditions",
       "prompt": "Mach diesen Satz lesbarer, aber ändere nichts am Inhalt: „Zur Sicherstellung der fristgerechten Bearbeitung der Anträge ist eine vorherige Vornahme der Registrierung erforderlich.“ Es gibt übrigens auch einen Papierantrag ohne Registrierung.",
       "expected": "Resolves the noun chain into active German sentences while keeping the requirement accurate: because a paper route without registration exists, it does not write that registration is the only way („nur so“) and scopes the condition to online applications. Keeps German typography and does not change the deadline meaning."
+    },
+    {
+      "name": "minto-logic-audit-with-qualified-answer",
+      "prompt": "Minto this proposal before rewriting it. Our current recommendation is: Based on two pilots, extend the onboarding trial for one quarter while measuring retention. The notes cover adoption, support cost, implementation risk, and the fact that the sample is too small for a permanent rollout decision. Extract the pyramid, pressure-test the logic, and tell me how to restructure it.",
+      "expected": "Identifies the reader's decision question and preserves the recommendation's material qualification; makes each parent summarize logically alike, ordered children; distinguishes inductive reasons from any deductive chain; tests MECE relative to the decision and scope; keeps uncertainty and evidence gaps attached to the relevant branches; and returns an actionable pyramid and restructuring plan without fabricating proof, forcing exactly three branches, or rewriting the full proposal."
+    },
+    {
+      "name": "minto-bottom-up-discovery",
+      "prompt": "Build the Minto pyramid for these raw notes. I do not know the answer yet: renewal calls mention slow setup, admins complete setup faster after guided imports, support volume spikes in week one, and the team is debating better documentation versus an in-product flow.",
+      "expected": "Uses bottom-up grouping to discover a supportable governing point or a small set of unresolved candidate answers; separates observations from interpretations; names the reader question; checks summary, logical kind, order, and scope-relative MECE; identifies what evidence or decision is still missing; and does not stop solely because the initial answer was unknown or invent certainty from the notes."
     }
   ],
   "activation": [
