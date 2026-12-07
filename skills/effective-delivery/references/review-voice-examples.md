@@ -1,8 +1,8 @@
 # PR Review Voice Examples
 
 These examples calibrate PR-specific severity, optionality, reviewer class, and
-decision language. They are not a second general prose guide. Apply the Metro
-English route in `effective-writing` by default for prose addressed to teammates,
+decision language. They are not a second general prose guide. Apply the Conversational
+Register route in `effective-writing` by default for prose addressed to teammates,
 and do not copy these examples as templates. Approval wording describes a
 published action only when publication was authorized and actually completed.
 

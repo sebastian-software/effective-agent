@@ -1,22 +1,23 @@
-# Route: Metro English
+# Route: Conversational Register
 
 Use this route by default when drafting or revising short communication to
 teammates: Slack and chat messages, GitHub, GitLab, Linear, and Jira comments,
 PR reviews and approvals, async updates, and internal announcements. It applies
 when another workflow produces the message, even without a rewrite or style
-request. The default register is relaxed US professional English; preserve the
-repository's language and the channel's required formality. When the target
-channel itself uses another language (such as German, French, or Spanish),
-apply the same direct, low-ceremony teammate register in that language rather
-than switching to English.
+request. The register is relaxed, professional, and close to how people talk,
+in the language of the destination channel: German in a German thread,
+English in an English repository. Preserve the repository's language and the
+channel's required formality.
 
-Metro English names a specific register within this discipline, not a
-separate discipline. Resolve the former name "metro-english" to this route.
+The Conversational Register names a register within this discipline, not a
+separate discipline. It was formerly called Metro English; resolve "Metro
+English" and "metro-english" to this route.
 
 ## Read
 
-[Metro English](metro-english.md) — voice target, rewrite rules, patterns to
-avoid, per-channel presets, worked examples, and the output contract.
+[Conversational Register](conversational-register.md) — voice target with
+English and German notes, rewrite rules, patterns to avoid, per-channel
+presets, worked examples, and the output contract.
 
 The long-form [editorial evidence and review contract](editorial-evidence-and-review.md)
 does not apply here. A Slack message has no thesis, claim ledger, or revision

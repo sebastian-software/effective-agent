@@ -70,7 +70,7 @@ prose-pattern audit to `effective-writing`.
 ### Natural Idiomatic English
 
 Apply this register directly for LinkedIn, About sections, and international
-variants. Do not invoke the Metro English route in `effective-writing` for this:
+variants. Do not invoke the Conversational Register route in `effective-writing` for this:
 that route is scoped to internal team channels such as Slack, issues, and PRs,
 not public profile content. The register itself:
 
