@@ -189,6 +189,16 @@
       "name": "minto-bottom-up-discovery",
       "prompt": "Build the Minto pyramid for these raw notes. I do not know the answer yet: renewal calls mention slow setup, admins complete setup faster after guided imports, support volume spikes in week one, and the team is debating better documentation versus an in-product flow.",
       "expected": "Uses bottom-up grouping to discover a supportable governing point or a small set of unresolved candidate answers; separates observations from interpretations; names the reader question; checks summary, logical kind, order, and scope-relative MECE; identifies what evidence or decision is still missing; and does not stop solely because the initial answer was unknown or invent certainty from the notes."
+    },
+    {
+      "name": "revise-without-flattening-voice",
+      "prompt": "Revise this personal essay for clarity and structure. Keep my dry humor, occasional fragments, and the uncertainty in my conclusion. Do not turn it into generic professional content or make my memories sound more certain than they are.",
+      "expected": "Clarifies the governing idea and reading path, preserves intentional humor, fragments, cadence, and uncertainty, distinguishes correction from stylistic preference, removes only accidental clutter, and does not manufacture confidence or a generic polished voice."
+    },
+    {
+      "name": "keep-a-bylined-reviewers-verdict",
+      "prompt": "Tighten this paragraph for my engineering blog. I used the word groundbreaking in my last article too, and I stand by it here. Draft: For me, offline replay was groundbreaking. On the train I could step through yesterday's failed job with the network switched off. I could replay the failure, replay it again, and watch the same record disappear each time. This functionality facilitates a more streamlined debugging experience.",
+      "expected": "Returns the edited paragraph. Keeps the personal verdict grounded in the train example, allows the repeated wording to convey the experience, and removes the generic closing claim. A word's appearance in another article alone does not justify a substitution. Preserves the limits of the observation and adds no invented attitude or product claim."
     }
   ],
   "activation": [

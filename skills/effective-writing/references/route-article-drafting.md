@@ -15,6 +15,7 @@ Pick the column for the output locale. Load a row only when the task needs it.
 | Genre conventions | [Genres](en-us-genres.md) | [Genres](de-de-genres.md) |
 | Spelling, punctuation, dates, numbers, idiom | [American House Style](en-us-house-style.md) | [Locale Typography](route-locale-typography.md) |
 | Draft rests on a source packet or research | [Evidence and Review](editorial-evidence-and-review.md) | [Evidence and Review](editorial-evidence-and-review.md) |
+| Piece appears under the writer's own name | [Bylined Voice](bylined-voice.md) | [Bylined Voice](bylined-voice.md) |
 
 A narrative feature continues in [Narrative Craft](route-narrative.md); an
 analysis or opinion piece whose argument is thin continues in

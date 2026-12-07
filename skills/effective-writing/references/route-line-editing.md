@@ -10,6 +10,7 @@ without changing what the text claims.
 | --- | --- | --- |
 | Clarity, verbs, agency, modifiers, cutting, numbers (default) | [Sentence Clarity](en-us-sentence-clarity.md) | [Sentence Craft](de-de-sentence-craft.md) |
 | Rhythm, emphasis, figures, contrast, tone, voice | [Rhythm and Voice](en-us-rhythm-and-voice.md) | [Rhetoric and Style](de-de-rhetoric.md) |
+| Signed piece whose voice must survive the edit | [Bylined Voice](bylined-voice.md) | [Bylined Voice](bylined-voice.md) |
 | Multi-pass edit of a whole draft | [Evidence and Review](editorial-evidence-and-review.md) | [Editing Passes](de-de-editing-passes.md) |
 
 ## Apply

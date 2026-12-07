@@ -36,6 +36,12 @@ craft. A prettier sentence that changes the proposition is a worse sentence.
   claim they belong to. Mention a material gap outside the copy instead of
   hiding it behind fluent prose.
 
+When drafting or editing a piece under the writer's own name, give their
+judgment room on the page: keep the observation that made them laugh, changed
+their mind, or explains why they care, and draw the strength of feeling from
+their material. The [Bylined Voice](references/bylined-voice.md) module
+settles conflicts with the handbooks' restrained publication voice.
+
 Return the requested artifact. An audit-only request ends with findings; when
 the user also asks for revision, complete that revision. Report observable
 patterns in prose without claiming or estimating AI authorship.
