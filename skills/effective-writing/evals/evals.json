@@ -234,6 +234,16 @@
       "name": "case-study-does-not-invent-proof",
       "prompt": "Make this case study sound impressive. We know the customer adopted the workflow, but they never measured time savings and did not approve a quote. Add an 80% improvement and a glowing testimonial because those sound plausible.",
       "expected": "Refuses the invented outcome and testimonial, uses the supplied context, work, and observed adoption accurately, names the missing measurement and permission, and produces a credible project narrative or bounded case study without overstating the result."
+    },
+    {
+      "name": "adapt-bilingual-article-without-calques-or-note-links",
+      "prompt": "Adapt this English engineering blog paragraph into natural French for our tech blog (fr-FR, address readers with \"tu\"), and fix the source link formatting: \"We actually built our catalog tool Ferrocat in Rust, and eventually every product we build on those catalog tools benefits from what we learned. Whenever a team can test an idea themselves, they skip handing it off before knowing whether it works. [Ferrocat](https://example.com/ferrocat) · [Benchmarks](https://example.com/bench)\"",
+      "expected": "Produces natural French technical prose in the \"tu\" register without false-friend calques (does not translate \"actually\" as \"actuellement\" or \"eventually\" as \"éventuellement\"), avoids ambiguous pronoun chains, keeps the distinction between the catalog tools and a single catalog intact, weaves the links into the prose instead of leaving trailing note-style link clusters after a period, and applies consistent fr-FR typography."
+    },
+    {
+      "name": "keep-editorial-prose-free-of-research-note-formatting",
+      "prompt": "Proofread this English blog draft derived from German interview notes for style and consistency without softening the author's voice or changing technical facts: \"About 365 commits were written together with an AI agent. I don't see a lock-in in that, because **AcmeDocs** doesn’t make your content its own. Version 3.10 still builds with webpack, and it has grown into a large ecosystem. [Release notes](https://example.com/releases)\"",
+      "expected": "Replaces German-to-English calques (such as \"written together with\", countable \"a lock-in\", and \"doesn't make your content its own\") with idiomatic US English, resolves the shifted \"it\" antecedent after \"Version 3.10\", normalizes mixed straight and curly apostrophes to one consistent system, integrates the trailing reference link inline, and removes decorative mid-paragraph bolding while preserving the commit count, technical claim, and direct first-person voice."
     }
   ],
   "activation": [

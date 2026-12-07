@@ -88,7 +88,7 @@ the former name "metro-english" selects this route.
 | Line-edit for clarity, syntax, verbs, rhythm, rhetoric, tone, or length | [Line Editing](references/route-line-editing.md) |
 | Make prose less generic, or report observable AI-writing patterns without an authorship guess | [Generic Prose Audit](references/route-pattern-audit.md) |
 | Critique, fact-check, or audit a draft; claim ledger, release criteria, or editorial score | [Editorial Review](references/route-editorial-review.md) |
-| Adapt an article between German and English, or produce both versions from one source | [Cross-Language Adaptation](references/route-localization.md) |
+| Adapt an article between languages, draft from notes in another language, or produce several language versions from one source | [Cross-Language Adaptation](references/route-localization.md) |
 | Draft or revise a review, approval, PR or issue comment, Slack message, async update, or team note (in English or another team language), including within another workflow | [Metro English](references/route-metro-english.md) |
 | Fix quotation marks, punctuation spacing, dashes, apostrophes, numbers, dates, currency, or hyphenation for a locale | [Locale Typography](references/route-locale-typography.md) |
 
