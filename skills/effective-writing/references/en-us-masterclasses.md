@@ -41,7 +41,7 @@ Reading studies of published US and UK journalism and essays, each with an origi
 ## M04 — Masterclass: ProPublica and inspectable evidence
 
 - **Principle:** An accountability story becomes stronger when its methods can be examined separately from its narrative.
-- **Method:** Read the paired publications “Machine Bias” and “How We Analyzed the COMPAS Recidivism Algorithm,” ProPublica, May 23, 2016, alongside its July 29 response to criticism. The package pairs reporting, methodological explanation, and follow-up scrutiny. Study the editorial architecture, not the verdict of a contested technical debate. [ART4–ART6]
+- **Method:** Read the paired publications “Machine Bias” and “How We Analyzed the COMPAS Recidivism Algorithm,” ProPublica, May 23, 2016, alongside its July 29 response to criticism. The package pairs reporting, methodological explanation, and follow-up scrutiny. Study the editorial architecture, not the verdict of a contested technical debate.
 - **Transfer brief:** Transfer exercise: a fictional agency publishes a score used to prioritize repair requests.
 - **Conventional approach:** The new scoring system discriminates against certain neighborhoods.
 - **Stronger approach:** In the supplied test set, requests from two neighborhoods receive different scores despite matching on the listed criteria. Publish the selection method, comparison variables, definition of an error, limitations, and the agency's response before asserting a broader conclusion.

@@ -150,7 +150,8 @@ report into a binary slop label.
 The audit-without-authorship distinction and several pattern families were
 distilled from Peter Yang's
 [No AI Slop](https://github.com/petergyang/no-ai-slop) (MIT). The promotional,
-watchlist-vocabulary, false-range, chat-artifact, and false-positive guidance
+watchlist-vocabulary, false-range, and false-positive guidance, and the chat-artifact
+checks in [Adaptation and Publication Checks](adaptation-and-publication-checks.md),
 was distilled from [Humanizer](https://github.com/blader/humanizer) (MIT),
 which itself builds on
 [Wikipedia's Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
