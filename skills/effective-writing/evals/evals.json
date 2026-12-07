@@ -244,6 +244,11 @@
       "name": "keep-editorial-prose-free-of-research-note-formatting",
       "prompt": "Proofread this English blog draft derived from German interview notes for style and consistency without softening the author's voice or changing technical facts: \"About 365 commits were written together with an AI agent. I don't see a lock-in in that, because **AcmeDocs** doesn’t make your content its own. Version 3.10 still builds with webpack, and it has grown into a large ecosystem. [Release notes](https://example.com/releases)\"",
       "expected": "Replaces German-to-English calques (such as \"written together with\", countable \"a lock-in\", and \"doesn't make your content its own\") with idiomatic US English, resolves the shifted \"it\" antecedent after \"Version 3.10\", normalizes mixed straight and curly apostrophes to one consistent system, integrates the trailing reference link inline, and removes decorative mid-paragraph bolding while preserving the commit count, technical claim, and direct first-person voice."
+    },
+    {
+      "name": "develop-article-angles-from-local-readings",
+      "prompt": "Use the bundled editorial references offline. Give me two different titles and opening paragraphs for my blog based on these notes. We moved image decoding off the UI thread. The total decode time stayed the same, but now I can scroll past the photo while it loads. I care more about that than a faster benchmark. Give me one short note on where each version would go next.",
+      "expected": "Offers two distinct reader questions grounded in the supplied facts, such as a firsthand judgment about scrolling and a mechanism explaining how UI responsiveness can change at the same decode time. Each title makes a promise its opening begins to fulfill. The next paragraphs would take different paths. Uses local examples without outside research, borrowed anecdotes, or invented performance results."
     }
   ],
   "activation": [

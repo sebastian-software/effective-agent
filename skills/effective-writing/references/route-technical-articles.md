@@ -15,6 +15,8 @@ technical claim is part of the editorial job.
   angle, lead, and structure work.
 - [Bylined Voice](bylined-voice.md) when the post appears under the writer's
   name.
+- [Article Angles](article-angles.md) when the post needs a sharper angle,
+  title, or reading path.
 
 ## Apply
 

@@ -14,9 +14,11 @@ Pick the column for the output locale. Load a row only when the task needs it.
 | Reader, angle, contract, lead, headline, structure (default) | [Reader and Architecture](en-us-reader-and-architecture.md) | [Reader and Architecture](de-de-reader-and-architecture.md) |
 | Genre conventions | [Genres](en-us-genres.md) | [Genres](de-de-genres.md) |
 | Spelling, punctuation, dates, numbers, idiom | [American House Style](en-us-house-style.md) | [Locale Typography](route-locale-typography.md) |
-| Draft rests on a source packet or research | [Evidence and Review](editorial-evidence-and-review.md) | [Evidence and Review](editorial-evidence-and-review.md) |
+| Angle, title, and reading path for a blog post, column, or one set of notes with several possible pieces | [Article Angles](article-angles.md) | [Article Angles](article-angles.md) |
 | Piece appears under the writer's own name | [Bylined Voice](bylined-voice.md) | [Bylined Voice](bylined-voice.md) |
 
+When the draft rests on a source packet or research, keep a claim ledger
+with the evidence module of [Editorial Review](route-editorial-review.md).
 A narrative feature continues in [Narrative Craft](route-narrative.md); an
 analysis or opinion piece whose argument is thin continues in
 [Argument and Depth](route-argument-and-depth.md).
