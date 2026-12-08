@@ -49,7 +49,8 @@ not every request needs an evidence register or a research program.
   implementation, and focused non-frontend test design.
 - `effective-delivery`: repository lifecycle work, technical documentation,
   engineering ownership, and team coordination.
-- `effective-writing`: editorial prose, locale typography, and team messages.
+- `effective-writing`: editorial prose, the wording of concept text, locale
+  typography, and team messages.
 
 Do not substitute simulated participants for research or use deception and
 coercion as retention mechanics. Specialist statistical, legal, regulated

@@ -49,7 +49,8 @@ report material uncertainty without expanding into speculative hardening.
   documentation, and team workflows. Supply language-depth findings as needed.
 - `effective-product`: product direction and durable decisions recorded as ADRs.
 - `effective-marketing`: positioning and public performance or reliability claims.
-- `effective-writing`: articles and explainers about the engineering work.
+- `effective-writing`: articles and explainers about the engineering work, and
+  the wording of design or proposal documents.
 
 New load, soak, and stress methodology is outside this collection. Escalate
 specialist security, regulatory, infrastructure, or production-operations
