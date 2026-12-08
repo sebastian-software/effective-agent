@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-CSS = (ROOT / "site" / "styles.css").read_text(encoding="utf-8")
+CSS = (ROOT / "site" / "public" / "styles.css").read_text(encoding="utf-8")
 
 
 def palette_block(palette: str) -> str:

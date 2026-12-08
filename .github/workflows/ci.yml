@@ -22,7 +22,9 @@ jobs:
       - name: Validate public docs and review-scenario schemas
         run: python3 scripts/validate-readmes.py
 
-      - name: Validate static website
+      - uses: ./.github/actions/build-site
+
+      - name: Validate website
         run: python3 scripts/validate-site.py
 
       - name: Validate the cross-discipline routing contract

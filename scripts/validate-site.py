@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Validate the dependency-free GitHub Pages site and its repository links."""
+"""Validate the built GitHub Pages site and its repository links.
+
+Build it first with `npm run build --prefix site`.
+"""
 
 from __future__ import annotations
 
@@ -15,7 +18,7 @@ from urllib.parse import unquote, urlparse
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = ROOT / "site"
+SITE = ROOT / "site" / "build" / "client"
 INDEX = SITE / "index.html"
 COMPARISONS = SITE / "comparisons.html"
 EXPECTED_DOMAIN = "effective-agent.dev"
@@ -631,6 +634,9 @@ def validate_comparison_json_ld(
 
 def main() -> int:
     failures: list[str] = []
+    if not INDEX.is_file():
+        print(f"ERROR: no built site in {SITE.relative_to(ROOT)}; run `npm run build --prefix site` first")
+        return 1
     required_files = (
         INDEX,
         COMPARISONS,
@@ -1033,7 +1039,7 @@ def main() -> int:
         return 1
 
     print(
-        f"Validated dependency-free site: {len(expected_skills)} skills, "
+        f"Validated built site: {len(expected_skills)} skills, "
         f"{len(expected_skills) + 2} pages with local links, assets, and skill metadata."
     )
     return 0

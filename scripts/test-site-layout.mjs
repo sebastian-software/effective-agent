@@ -1,16 +1,26 @@
 import assert from "node:assert/strict";
 import { existsSync, readdirSync } from "node:fs";
 import { dirname, resolve } from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { fileURLToPath } from "node:url";
 
 import { chromium } from "playwright-core";
 
+import { serveSite } from "./serve-site.mjs";
+
+// Runs against the built site (`npm run build --prefix site`), served the way
+// GitHub Pages serves it.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const pageUrl = (name) => pathToFileURL(resolve(root, "site", name)).href;
+const siteDirectory = resolve(root, "site", "build", "client");
+assert.ok(
+  existsSync(resolve(siteDirectory, "index.html")),
+  "No built site; run `npm run build --prefix site` first"
+);
+const server = await serveSite(siteDirectory);
+const pageUrl = (name) => `${server.url}/${name}`;
 const pages = [
   { name: "index.html", url: pageUrl("index.html"), isHome: true },
   { name: "comparisons.html", url: pageUrl("comparisons.html"), isHome: false },
-  ...readdirSync(resolve(root, "site", "skills")).map((skill) => ({
+  ...readdirSync(resolve(siteDirectory, "skills")).map((skill) => ({
     name: `skills/${skill}/index.html`,
     url: pageUrl(`skills/${skill}/index.html`),
     isHome: false,
@@ -223,4 +233,5 @@ try {
   await staticContext.close();
 } finally {
   await browser.close();
+  await server.close();
 }

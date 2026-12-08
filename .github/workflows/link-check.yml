@@ -4,7 +4,9 @@ on:
   pull_request:
     paths:
       - "**/*.md"
-      - "site/**/*.html"
+      - "site/app/**"
+      - "site/package-lock.json"
+      - ".github/actions/build-site/**"
       - ".lycheeignore"
       - "lychee.toml"
       - "scripts/check-links.py"
@@ -31,6 +33,8 @@ jobs:
           version: 2026.12.4
           install_args: --locked lychee
 
+      - uses: ./.github/actions/build-site
+
       - name: Verify checkout link mapping
         run: python3 -m unittest discover -s scripts/tests -p 'test_check_links.py'
 
@@ -39,4 +43,4 @@ jobs:
       - name: Check Markdown and site links
         run: >-
           python3 scripts/check-links.py lychee --config lychee.toml --config .github/lychee-ci.toml
-          './**/*.md' './site/**/*.html'
+          './**/*.md' './site/build/client/**/*.html'

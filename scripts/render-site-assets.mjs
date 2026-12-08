@@ -7,7 +7,7 @@ import { chromium } from "playwright-core";
 
 // Render the Field Guide product identity. The corporate master vectors remain separate.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const assets = resolve(root, "site/assets");
+const assets = resolve(root, "site/public/assets");
 const executablePath = [
   process.env.CHROME_BIN,
   "/usr/bin/google-chrome",
@@ -51,7 +51,7 @@ try {
     header.writeUInt32LE(offset, start + 12);
     offset += png.length;
   });
-  await writeFile(resolve(root, "site/favicon.ico"), Buffer.concat([header, ...entries.map(({ png }) => png)]));
+  await writeFile(resolve(root, "site/public/favicon.ico"), Buffer.concat([header, ...entries.map(({ png }) => png)]));
   await writeFile(resolve(assets, "apple-touch-icon.png"), await renderIcon(180, "#f4f6f9"));
 
   await page.setViewportSize({ width: 1200, height: 630 });
