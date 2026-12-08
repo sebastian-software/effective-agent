@@ -147,6 +147,17 @@ class SiteContrastTests(unittest.TestCase):
                 copyright_text = blend(white, panel, white_alpha(".copyright"))
                 self.assertGreaterEqual(contrast(copyright_text, panel), 4.5)
 
+    def test_berry_actions_keep_readable_white_text(self) -> None:
+        white = (1.0, 1.0, 1.0)
+        for palette in PALETTES:
+            for token in ("berry", "berry-deep"):
+                with self.subTest(palette=palette, token=token):
+                    self.assertGreaterEqual(contrast(white, color(token, palette)), 4.5)
+            with self.subTest(palette=palette, token="berry-bright"):
+                self.assertGreaterEqual(
+                    contrast(color("berry-bright", palette), color("panel", palette)), 4.5
+                )
+
     def test_flagship_copy_and_labels_meet_text_contrast(self) -> None:
         white = (1.0, 1.0, 1.0)
         for palette in PALETTES:

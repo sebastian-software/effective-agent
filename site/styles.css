@@ -127,6 +127,9 @@
       --sky-ink: #e8edf3;
       --panel: #172230;
       --accent-ink: #1b2636;
+      --berry: #c8175f;
+      --berry-deep: #a3124f;
+      --berry-bright: #ff5c9a;
       --shadow: 0 24px 70px rgb(0 0 0 / 45%);
     }
   }
