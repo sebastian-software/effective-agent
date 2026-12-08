@@ -7,7 +7,7 @@
 **Show your agent what good work looks like.**
 
 Effective Agent is a set of eight open-source Agent Skills for Claude Code,
-Codex, and other agents. Each guide covers one discipline and gives your agent
+Codex, Gemini CLI, and other agents. Each guide covers one discipline and gives your agent
 its decisions, common mistakes, and checks: for the product call, the code, the
 review, and the launch.
 
