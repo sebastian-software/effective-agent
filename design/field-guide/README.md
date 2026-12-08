@@ -16,8 +16,9 @@ preserve the corporate masthead.
 The hero illustration shows a contemporary technical workspace on a wide oak
 desk: a laptop with code, a few slim field guides, an open notebook with a
 checklist and wireframe, an architecture sketch, a phone, a pencil, and a mug.
-The oak is the one warm element against the cool objects. The desk fades out to
-the left so the homepage can run it behind the masthead copy.
+The oak is the one warm element against the cool objects. The desk runs off both
+edges; on wide screens a CSS mask fades it out behind the masthead copy, and
+phones get a compact crop without a fade.
 
 The collection is intentionally open-ended. No illustration assigns a named
 volume to every current skill or depends on having exactly eight volumes.
@@ -27,9 +28,10 @@ HTML.
 
 ## Asset provenance
 
-Generated with the built-in Imagegen tool in three steps: a new technical
+Generated with the built-in Imagegen tool in four steps: a new technical
 scene that used the earlier book-collection artwork only as a composition
-reference, then two targeted edits. The final asset is
+reference, then three targeted edits. Both shipped files are crops of the
+step 4 result. The final asset is
 [`field-guide-desk.png`](../../site/assets/illustrations/field-guide-desk.png),
 a 1536 × 1024 PNG with alpha transparency.
 
