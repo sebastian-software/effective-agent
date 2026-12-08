@@ -123,8 +123,9 @@ A sentence without such content gets no precision edit.
   [Revise translated prose](locale-shared-rules.md#revise-translated-prose) for
   translations.
 - Keep each claim at the evidence level its source or owning discipline
-  assigned: observed, proposed, or open, as the
-  [claim ledger](editorial-evidence-and-review.md#claim-ledger) tracks them.
+  assigned: observed, proposed, or open. In the
+  [claim ledger](editorial-evidence-and-review.md#claim-ledger), these are a
+  documented claim (D), a proposed modality, and an unresolved claim (U).
   Call a point open only when the source does. When the source leaves unclear
   whether something was decided, keep the claim as written and flag a question
   to the author. Never supply a missing mechanism, owner, or period.
@@ -267,7 +268,7 @@ surrounding article to retain its voice.
 
 Use these checks where the draft needs attention. For an article request,
 deliver the article itself in the publication's format. For a technical concept
-or design proposal, use steps 1-5 together with the
+or design proposal, use steps 1-5 and 7 together with the
 [precision pass](#run-a-precision-pass-on-concepts), and apply step 6 only to
 its title and heading hierarchy.
 
