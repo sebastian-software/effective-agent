@@ -14,11 +14,6 @@ technical concepts, design proposals, and comparable technical writing.
 - The output locale's default module from
   [Article Drafting](route-article-drafting.md) when the piece also needs
   angle, lead, and structure work.
-- [Technical Concept Precision](technical-concept-precision.md) for a
-  technical concept, a design proposal, or an article that describes one:
-  German examples of the
-  [precision pass](technical-articles.md#run-a-precision-pass-on-concepts),
-  which applies in any language.
 - [Bylined Voice](bylined-voice.md) when the post appears under the writer's
   name.
 - [Article Angles](article-angles.md) when the post needs a sharper angle,
@@ -36,12 +31,6 @@ technical concepts, design proposals, and comparable technical writing.
   Explain a material tradeoff briefly without requiring reconfirmation or
   substituting your preferred register. Use `effective-delivery` for a named
   controlled-language standard; claim conformance only when verified.
-- For a technical concept, a design proposal, or an article that describes
-  one, run the precision pass.
-- A long-form concept stored as an issue body or tracker document stays on
-  this route. Use the formal register of its repository or channel; a short
-  team comment about it belongs to the
-  [Conversational Register](route-conversational-register.md).
 
 ## Cross-links
 
@@ -50,10 +39,6 @@ technical concepts, design proposals, and comparable technical writing.
   artifact is technical documentation and belongs to `effective-delivery`.
   Keep the governing idea, editorial structure, and public voice here when
   the artifact remains an article or long-form page.
-- Only the wording of a concept or proposal belongs here. The content and
-  review of an application concept belong to `effective-product`; design
-  decisions and architecture-proposal reviews belong to
-  `effective-engineering`.
 - Page hierarchy, interface copy, accessibility, and browser implementation
   of the published page belong to `effective-web`.
 - Quotation marks, apostrophes, dashes, and localized catalog typography
