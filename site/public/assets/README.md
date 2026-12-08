@@ -3,7 +3,7 @@
 ## Effective Agent: Field Guide
 
 The product has an independent book-and-compass identity, selected from
-[the Field Guide direction](../../design/field-guide/README.md).
+[the Field Guide direction](../../../design/field-guide/README.md).
 It represents inspectable guidance and a useful direction, without encoding
 the number of skills. The SVGs are native vectors:
 
@@ -116,7 +116,7 @@ The few guides on the desk do not encode the collection size or assign one
 volume per skill. Screen content and diagrams are decorative; readable names,
 inventory, and claims stay in HTML.
 
-The [implementation notes and exact prompts](../../design/field-guide/README.md)
+The [implementation notes and exact prompts](../../../design/field-guide/README.md)
 record the generation and targeted edits. Keep the original alpha channel when
 exporting the scene. Generated detail is not source-authoritative instruction.
 

@@ -50,7 +50,7 @@ again after pulling a tooling change. Linked worktrees share the clone's hooks.
 | Job | Runs when the push changes | Command |
 | --- | --- | --- |
 | `readme` | `README.md.src`, `README.md`, or `mdtheme.yaml` | `mise run readme:check` |
-| `links` | Markdown, site HTML, `.lycheeignore`, or `lychee.toml` | `mise run links:check` |
+| `links` | Markdown, site pages in `site/app/`, `.lycheeignore`, or `lychee.toml` | `mise run links:check` |
 | `reference-audit` | Markdown under `skills/` or `instructions/`, or the audit prompt or script | `mise run references:audit` |
 
 The hook only checks. It never stages, commits, or pushes. Fix a README failure
@@ -64,7 +64,9 @@ Every Markdown and site link is checked on every run, not only the links a
 change touches.
 
 Both tasks call `scripts/check-links.py`, which maps URLs on
-`effective-agent.dev` to the corresponding files in this checkout.
+`effective-agent.dev` to the built site in `site/build/client`.
+`mise run links:check` builds the site first; run `npm ci --prefix site` once
+so it can.
 It also maps this repository's GitHub `blob/main/` links to files in the
 checkout. New skill pages and agent-instruction links are checked before
 deployment or merge, including links from READMEs. Missing files and anchors
