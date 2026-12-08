@@ -1,6 +1,6 @@
 #!/bin/sh
 # Mix a voice track over a score: duck the music under the voice, then
-# normalise the whole mix to -16 LUFS / -1.5 dBTP with two-pass loudnorm.
+# normalize the whole mix to -16 LUFS / -1.5 dBTP with two-pass loudnorm.
 #
 # usage: mix.sh <voice.wav> <music.wav> <out.wav> <total-seconds> [impulse.wav]
 #

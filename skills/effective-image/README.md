@@ -28,10 +28,11 @@ Example requests:
 - Create a warm travertine bathroom scene for our serum bottle that looks like
   an actual photograph, not an AI render.
 
-All routes use Imagegen; a batch script runs the retouch through the
-Images API at higher resolution. The skill does not cover illustration, photo
-publication, storage configuration, or commercial copy. Output resolution
-depends on the available tool and is reported with the delivery.
+All routes use the host's image editing and generation tool; an optional OpenAI
+Images API batch script runs the retouch at higher resolution. The skill does
+not cover illustration, photo publication, storage configuration, or commercial
+copy. Output resolution depends on the available tool and is reported with the
+delivery.
 
 ## Install
 

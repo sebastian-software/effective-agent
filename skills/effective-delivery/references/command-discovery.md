@@ -7,7 +7,7 @@ because it is common in the ecosystem.
 
 Inspect in this order and record the source for every selected command:
 
-1. Scoped `AGENTS.md`, `CLAUDE.md`, and explicit repository instructions.
+1. Scoped `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, and explicit repository instructions.
 2. CI workflows and established task-runner configuration.
 3. Manifests, lockfiles, workspace definitions, and declared scripts or tasks.
 4. Contribution, development, release, and package documentation.

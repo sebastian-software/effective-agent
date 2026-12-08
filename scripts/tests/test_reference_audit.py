@@ -4,6 +4,7 @@ import contextlib
 import importlib.util
 import io
 import json
+import os
 import subprocess
 import tempfile
 import unittest
@@ -31,8 +32,15 @@ HIGH = {
 }
 
 
+GIT_ENV = dict(
+    os.environ,
+    GIT_CONFIG_GLOBAL=os.devnull,
+    GIT_CONFIG_SYSTEM=os.devnull,
+)
+
+
 def git(root: Path, *args: str) -> None:
-    subprocess.run(["git", *args], cwd=root, check=True, capture_output=True)
+    subprocess.run(["git", *args], cwd=root, env=GIT_ENV, check=True, capture_output=True)
 
 
 class ReferenceAuditTests(unittest.TestCase):
@@ -153,6 +161,31 @@ class ReferenceAuditTests(unittest.TestCase):
         output = self.root / "last.json"
         output.write_text(json.dumps({"findings": []}), encoding="utf-8")
         self.assertEqual(AUDIT.parse_output("codex", "", output), {"findings": []})
+
+    def test_reads_gemini_json_output(self) -> None:
+        envelope = json.dumps({"response": json.dumps({"findings": [HIGH]}), "error": None})
+        self.assertEqual(
+            AUDIT.parse_output("gemini", envelope, self.root / "unused"),
+            {"findings": [HIGH]},
+        )
+
+    def test_reads_gemini_fenced_json_output(self) -> None:
+        envelope = json.dumps({"response": "```json\n{\"findings\": []}\n```", "error": None})
+        self.assertEqual(
+            AUDIT.parse_output("gemini", envelope, self.root / "unused"),
+            {"findings": []},
+        )
+
+    def test_reports_a_gemini_error_envelope(self) -> None:
+        envelope = json.dumps({"response": "", "error": {"message": "not authenticated"}})
+        with self.assertRaisesRegex(AUDIT.HarnessError, "not authenticated"):
+            AUDIT.parse_output("gemini", envelope, self.root / "unused")
+
+    def test_builds_read_only_gemini_command(self) -> None:
+        command = AUDIT.harness_command("gemini", "pro", self.root / "s.json", self.root / "o.json")
+        self.assertEqual(command[:5], ["gemini", "--output-format", "json", "--approval-mode", "plan"])
+        self.assertIn("--model", command)
+        self.assertIn("pro", command)
 
 
 if __name__ == "__main__":

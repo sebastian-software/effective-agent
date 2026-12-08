@@ -12,7 +12,7 @@ repository cannot answer:
 - format: one 16:9 1080p master by default; vertical and square cuts are
   separate deliverables;
 - target length as a range; a 45–75 s promo carries one idea per scene;
-- tone, and how much humour a hook may carry before the film turns serious;
+- tone, and how much humor a hook may carry before the film turns serious;
 - voice: language, accent, register ("keynote" vs. "advert"), gender if it
   matters to the requester;
 - music sourcing: an original composition, a licensed track, or none.
@@ -26,7 +26,7 @@ visual vocabulary rather than inventing a new one for the film.
 Write the script as beats: one spoken line, one visual action, one purpose
 each. A useful promo arc:
 
-1. hook: a recognisable problem in a few seconds, concrete rather than abstract;
+1. hook: a recognizable problem in a few seconds, concrete rather than abstract;
 2. introduction: name the product and its core promise;
 3. demonstration: the product doing the job, request to result;
 4. scale or team value;

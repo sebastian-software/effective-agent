@@ -1,7 +1,7 @@
 ---
 name: effective-image
 description: >-
-  Edit real photos and generate new photoreal images with Imagegen: cleanup,
+  Edit real photos and generate new photoreal images: cleanup,
   backgrounds, product composites, natural business portrait retouch across a
   shoot, and new scenes or brand visuals that look like real photographs.
   Commercial copy belongs to effective-marketing; browser implementation to

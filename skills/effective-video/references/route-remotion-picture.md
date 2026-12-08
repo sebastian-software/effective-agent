@@ -41,7 +41,7 @@ repository.
   read tsconfig paths. Pin every dependency the CLI adds to an exact version
   matching the project's Remotion version.
 - **Theming:** Wrap the composition in the snapcn theme provider with concrete
-  brand values (hex colours, font family). CSS variables do not exist in a
+  brand values (hex colors, font family). CSS variables do not exist in a
   render.
 - **What it's good at:** generic, well-crafted beats such as prompt typing,
   kinetic headlines, logo stings, captions, and device frames.
@@ -61,9 +61,10 @@ repository.
 
 ## Frame Checks
 
-You cannot judge motion from code. After each render, extract contact sheets
-with ffmpeg: one frame per scene for composition, and dense strips across
-transitions, the hook, and the ending. Look for clipped text, empty
-backgrounds, wrong fonts, demo content, mesh or gradient edges exposed by
+You cannot judge motion from code. After each render, inspect the rendered video
+directly when your runtime supports video input, and extract contact sheets with
+ffmpeg for frame-accurate checks: one frame per scene for composition, and dense
+strips across transitions, the hook, and the ending. Look for clipped text,
+empty backgrounds, wrong fonts, demo content, mesh or gradient edges exposed by
 rotation, and doubled cuts. Render a half-scale preview for iteration and the
 full master only at checkpoints.

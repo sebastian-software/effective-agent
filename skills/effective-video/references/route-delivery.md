@@ -51,7 +51,7 @@ settings, the checks, and what to report back (IDs and URLs).
 - **Archive:** store the originals in private storage with no public pull
   zone. Verify size and checksum after upload.
 - **Metadata:** reuse one title, description, tag set, and credit block across
-  platforms. Attribution licences such as CC BY for a soundfont travel with
+  platforms. Attribution licenses such as CC BY for a soundfont travel with
   every publication.
 
 ## Privacy Text

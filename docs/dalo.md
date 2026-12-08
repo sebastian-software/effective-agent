@@ -23,8 +23,9 @@ dalo doctor
 ```
 
 Replace `effective-web` with another discipline name — `effective-product`,
-`effective-engineering`, `effective-delivery`, `effective-writing`, or
-`effective-marketing` — or select several names in one command. Catalog
+`effective-engineering`, `effective-delivery`, `effective-writing`,
+`effective-marketing`, `effective-image`, or `effective-video` — or select
+several names in one command. Catalog
 selections are pinned. New skills in the repository remain inactive until
 explicitly selected and approved. Review selected skills before granting the
 source-qualified approval.

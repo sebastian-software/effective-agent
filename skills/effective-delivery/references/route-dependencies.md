@@ -62,8 +62,8 @@ full PR bodies into chat unless the user asks for them.
 ## Operating Model
 
 1. **Load repository context first.**
-   - Read local instructions such as `AGENTS.md`, `CLAUDE.md`, contribution
-     docs, PR templates, CI workflows, package manifests, lockfiles, and release
+   - Read local instructions such as `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`,
+     contribution docs, PR templates, CI workflows, package manifests, lockfiles, and release
      notes.
    - Run [the dependency-context helper](../scripts/discover_dependency_context.py)
      when a quick dependency map is useful.

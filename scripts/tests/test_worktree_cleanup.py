@@ -35,7 +35,7 @@ class WorktreeCleanupTests(unittest.TestCase):
         self.report = base / "report.json"
         self.git("init", "-q", "-b", "main")
         (self.repo / "a.txt").write_text("a\n", encoding="utf-8")
-        (self.repo / ".gitignore").write_text(".env.local\n", encoding="utf-8")
+        (self.repo / ".gitignore").write_text(".env.local\n.gemini/\n", encoding="utf-8")
         self.git("add", ".")
         self.git("commit", "-q", "-m", "init")
 
@@ -177,6 +177,8 @@ class WorktreeCleanupTests(unittest.TestCase):
     def test_unique_ignored_file_blocks_removal_until_named(self) -> None:
         done = self.add_worktree("done")
         (done / ".env.local").write_text("SECRET=1\n", encoding="utf-8")
+        (done / ".gemini").mkdir()
+        (done / ".gemini" / "settings.json").write_text("{}\n", encoding="utf-8")
         found = self.scan()
         self.assertEqual(found["done"]["class"], "done")
         self.assertEqual(found["done"]["notable_ignored"], [".env.local"])

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the blind input for a cross-discipline routing review.
 
-Emits the six published skill descriptions verbatim followed by the shuffled
+Emits the published skill descriptions verbatim followed by the shuffled
 prompts from docs/activation-matrix.json, with no case names and no expected
 owners, so a reviewer can hand it to any model and compare the picks against the
 matrix afterwards. The shuffle is seeded, so two runs of this script produce the
