@@ -108,10 +108,10 @@ If reused, provide the applicable attribution on the surface where they appear.
 ## Desk illustration
 
 `illustrations/field-guide-desk.png` is original Imagegen artwork with a transparent
-background. The overlapping guides do not encode the collection size or assign
-one volume per skill. Miniature type and technical diagrams are decorative;
-readable names, inventory, and claims stay in HTML. Desk details use coffee,
-glasses, notes, a compass, and a pen rather than botanical decorations.
+background: a technical workspace on a wide oak desk that fades out to the left.
+The few guides on the desk do not encode the collection size or assign one
+volume per skill. Screen content and diagrams are decorative; readable names,
+inventory, and claims stay in HTML.
 
 The [implementation notes and exact prompts](../../design/field-guide/README.md)
 record the generation and targeted edits. Keep the original alpha channel when

@@ -48,6 +48,7 @@
   font-weight: 650;
   letter-spacing: 0.2em;
   text-transform: uppercase;
+  text-wrap: balance;
 }
 
 .masthead h1 {
@@ -74,9 +75,23 @@
   font-size: 0.95rem;
 }
 
+/* The desk runs off the right edge and fades out under the copy column. */
+.masthead-copy {
+  position: relative;
+  z-index: 1;
+  grid-column: 1;
+  grid-row: 1;
+}
+
 .masthead-plate {
-  margin: 0;
-  margin-inline-end: clamp(-6rem, -5vw, 0rem);
+  z-index: 0;
+  grid-column: 1 / -1;
+  grid-row: 1;
+  justify-self: end;
+  align-self: end;
+  width: min(61vw, 920px);
+  margin: 0 calc((100vw - var(--shell)) / -2) -2rem 0;
+  pointer-events: none;
 }
 
 .masthead-plate img {
@@ -754,8 +769,16 @@
 
 @media (max-width: 1000px) {
   .masthead-plate {
-    max-width: 40rem;
-    margin-inline: auto;
+    grid-row: auto;
+    justify-self: stretch;
+    width: auto;
+    margin: 0 calc((100vw - var(--shell)) / -2) -1rem 0;
+  }
+
+  .masthead-plate img {
+    aspect-ratio: 7 / 5;
+    object-fit: cover;
+    object-position: right bottom;
   }
 
   .flow-steps {
