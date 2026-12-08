@@ -37,10 +37,12 @@ description = "Check every Markdown and site link strictly from this machine"
 shell = "bash -c"
 env = { MISE_OFFLINE = "true" }
 run = '''
+test -d site/node_modules || { echo "Install the site's packages once: npm ci --prefix site" >&2; exit 1; }
+npm run -s build --prefix site > /dev/null &&
 binary=$(mise which lychee) && python3 scripts/check-links.py "$binary" --config lychee.toml \
   --cache --max-cache-age 1d --cache-exclude-status '300..' \
   --exclude 'https://oipc\.ab\.ca/' \
-  './**/*.md' './site/**/*.html'
+  './**/*.md' './site/build/client/**/*.html'
 '''
 
 # Review changed skill guidance with a local claude or codex CLI. Fails only on

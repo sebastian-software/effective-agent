@@ -8,15 +8,21 @@ on:
     paths:
       - "site/**"
       - "scripts/test-site-layout.mjs"
+      - "scripts/serve-site.mjs"
+      - "scripts/finalize-site-build.mjs"
       - "package.json"
       - "package-lock.json"
+      - ".github/actions/build-site/**"
       - ".github/workflows/site-layout.yml"
   pull_request:
     paths:
       - "site/**"
       - "scripts/test-site-layout.mjs"
+      - "scripts/serve-site.mjs"
+      - "scripts/finalize-site-build.mjs"
       - "package.json"
       - "package-lock.json"
+      - ".github/actions/build-site/**"
       - ".github/workflows/site-layout.yml"
 
 permissions:
@@ -27,6 +33,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: ./.github/actions/build-site
 
       - name: Install viewport regression dependencies
         run: npm ci --ignore-scripts

@@ -15,7 +15,7 @@ pre-push:
       glob:
         - "**/*.md"
         - "*.md"
-        - "site/**/*.html"
+        - "site/app/**"
         - ".lycheeignore"
         - "lychee.toml"
         - "scripts/check-links.py"

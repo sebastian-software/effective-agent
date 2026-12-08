@@ -23,7 +23,7 @@ class CheckoutLinkTests(unittest.TestCase):
         skill = self.root / "skills/new-skill"
         skill.mkdir(parents=True)
         (skill / "SKILL.md").write_text("# New Skill\n\n## Route by Intent\n", encoding="utf-8")
-        page = self.root / "site/skills/new-skill"
+        page = self.root / "site/build/client/skills/new-skill"
         page.mkdir(parents=True)
         (page / "index.html").write_text('<h1 id="install">Install</h1>', encoding="utf-8")
         (self.root / "lychee.toml").write_text('include_fragments = "anchor-only"\n', encoding="utf-8")

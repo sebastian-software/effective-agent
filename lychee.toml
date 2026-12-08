@@ -8,6 +8,9 @@ timeout = 40
 max_retries = 4
 retry_wait_time = 5
 no_progress = true
+# Installed packages and the site build's copy of site/public/assets/README.md
+# are not ours to check; the built pages are passed in explicitly.
+exclude_path = ['(^|/)node_modules/', '^(\./)?site/build/.*\.md$']
 
 # 2026-10-09: the FTC's bot protection answers scripted requests with a
 # "Page Not Found" 404, even for its home page, while browsers get the page.

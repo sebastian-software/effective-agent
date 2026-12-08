@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 // Self-contained SVGs in the Field Guide palette: opaque white substrates, system sans-serif lettering,
 // and unchanged provider artwork. No external fonts, images, scripts, or filters; the Gemini sparkle
 // keeps the inline raster fill of Google's original asset.
-const assets = resolve(dirname(fileURLToPath(import.meta.url)), "../site/assets");
+const assets = resolve(dirname(fileURLToPath(import.meta.url)), "../site/public/assets");
 const models = [
   { file: "claude", label: "Claude", provider: "claude-spark", size: 66,
     icon: { x: 189, y: 130, width: 102, height: 102 } },
