@@ -1,0 +1,13 @@
+{
+  "name": "effective-agent-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "ardo dev",
+    "build": "ardo build && node ../scripts/finalize-site-build.mjs",
+    "preview": "ardo preview"
+  },
+  "devDependencies": {
+    "ardo": "^6.10.0"
+  }
+}
