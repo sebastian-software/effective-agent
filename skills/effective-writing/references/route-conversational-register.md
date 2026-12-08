@@ -1,22 +1,26 @@
-# Route: Metro English
+# Route: Conversational Register
 
 Use this route by default when drafting or revising short communication to
 teammates: Slack and chat messages, GitHub, GitLab, Linear, and Jira comments,
 PR reviews and approvals, async updates, and internal announcements. It applies
 when another workflow produces the message, even without a rewrite or style
-request. The default register is relaxed US professional English; preserve the
-repository's language and the channel's required formality.
+request. The register is relaxed, professional, and close to how people talk,
+in the language of the destination channel: German in a German thread,
+English in an English repository. Preserve the repository's language and the
+channel's required formality.
 
-Metro English names a specific register within this discipline, not a
-separate discipline. Resolve the former name "metro-english" to this route.
+The Conversational Register names a register within this discipline, not a
+separate discipline. It was formerly called Metro English; resolve "Metro
+English" and "metro-english" to this route.
 
 ## Read
 
-[Metro English](metro-english.md) — voice target, rewrite rules, patterns to
-avoid, per-channel presets, worked examples, and the output contract.
+[Conversational Register](conversational-register.md) — voice target with
+English and German notes, rewrite rules, patterns to avoid, per-channel
+presets, worked examples, and the output contract.
 
-The long-form [nonfiction assignment contract](nonfiction-assignment.md) does
-not apply here. A Slack message has no thesis, evidence register, or revision
+The long-form [editorial evidence and review contract](editorial-evidence-and-review.md)
+does not apply here. A Slack message has no thesis, claim ledger, or revision
 sequence; loading it would slow the rewrite down without improving it.
 
 ## Apply
@@ -37,7 +41,7 @@ sequence; loading it would slow the rewrite down without improving it.
 ## Cross-links
 
 - General, public, and long-form prose audits belong to
-  [Human voice editing](route-voice-audit.md).
+  [Generic prose audit](route-pattern-audit.md).
 - Locale-specific punctuation and spacing belong to
   [Locale typography](route-locale-typography.md).
 - A durable communication direction established by this work is recorded as an

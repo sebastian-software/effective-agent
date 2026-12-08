@@ -74,7 +74,7 @@ force-push without the required authority and `--force-with-lease` protection.
 ## Voice
 
 For review text addressed to an author, including approval bodies and replies,
-use `effective-writing` and its Metro English route by default when available,
+use `effective-writing` and its Conversational Register route by default when available,
 before drafting.
 Reuse it after the first read in a conversation. Preserve repository language,
 review judgment, and required versus optional meaning. The [PR review

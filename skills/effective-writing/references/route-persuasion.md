@@ -4,16 +4,16 @@ Use this route for thought leadership, content marketing, editorial case
 studies, professional narratives, objections, proof, and proportionate calls to
 action — persuasion carried by editorial prose rather than by a commercial page.
 
-## Guidance
+## Read
 
-[Persuasive nonfiction](persuasive-nonfiction.md) covers argument, proof,
-case studies, and proportionate calls to action.
-
-For a signed column whose argument needs a scene, a sharper judgment, or
-the author's humor, consult the [editorial field guide](editorial-field-guide.md).
-
-Use [Assignment and evidence](nonfiction-assignment.md) only when a substantial
-piece needs briefing or source planning.
+- [Persuasive nonfiction](persuasive-nonfiction.md) — argument, proof, case
+  studies, About pages, and proportionate calls to action. Default.
+- [Bylined Voice](bylined-voice.md) for a signed column or post.
+- [Evidence and Review](editorial-evidence-and-review.md) when results,
+  measurements, or customer claims carry the piece.
+- The output locale's opinion and analysis lessons in
+  [Article Drafting](route-article-drafting.md) when the argument needs a
+  sharper thesis or a fairer objection.
 
 ## Apply
 
@@ -24,6 +24,7 @@ piece needs briefing or source planning.
   around it.
 - Keep the call to action proportionate to what the piece earned.
 - Never invent testimonials, customer stories, measured outcomes, or citations.
+  A case without measured results or permission becomes a project narrative.
 
 ## Cross-links
 

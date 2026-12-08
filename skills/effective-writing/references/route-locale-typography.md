@@ -47,6 +47,11 @@ ask for it. For low-risk work, state the assumed locale briefly and continue.
 The language list is for selection. One matching profile normally suffices;
 load shared or implementation guidance only for the issues involved.
 
+For languages or major regional variants without a bundled profile (such as
+`pt-BR`, `es-419`/`es-MX`, or CJK locales like `ja-JP`), consult CLDR delimiter
+data and the target project's house style rather than silently falling back to
+`en-US` or `es-ES`; confirm visibly consequential choices before publication.
+
 ## Boundaries
 
 - Correct typography and locale-sensitive presentation, not spelling, grammar,

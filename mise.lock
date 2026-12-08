@@ -3,71 +3,76 @@
 lockfile_version = 1
 
 [[tools."github:sebastian-software/mdtheme"]]
-version = "0.4.0"
+version = "0.4.1"
 backend = "github:sebastian-software/mdtheme"
-specifiers = ["0.4.0"]
+specifiers = ["0.4.1"]
 
 [tools."github:sebastian-software/mdtheme".options]
 version_prefix = "mdtheme-v"
 
 [tools."github:sebastian-software/mdtheme"."platforms.linux-arm64"]
-checksum = "sha256:1b3757e23cc189dbd59bbad7bbfc25f772ac117cd559f29b27e77af538ca9d5c"
-url = "https://github.com/sebastian-software/mdtheme/releases/download/mdtheme-v0.4.0/mdtheme-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/sebastian-software/mdtheme/releases/assets/558019910"
+checksum = "sha256:f777c142655701e2bfb6251a0b06410ae20a4f64d8b3ae8161cf773949c87f85"
+url = "https://github.com/sebastian-software/mdtheme/releases/download/mdtheme-v0.4.1/mdtheme-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/sebastian-software/mdtheme/releases/assets/732755871"
+provenance = "github-attestations"
 
 [tools."github:sebastian-software/mdtheme"."platforms.linux-x64"]
-checksum = "sha256:b6c6ef4376833c415794850e4a0e9d6d1fafa0d5877d0a14832eee3ea6d086fc"
-url = "https://github.com/sebastian-software/mdtheme/releases/download/mdtheme-v0.4.0/mdtheme-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/sebastian-software/mdtheme/releases/assets/558019918"
+checksum = "sha256:2ae310bff86f32721c72c54f94614dd2b7e6793e0aaef4d6b501011cfe290bcb"
+url = "https://github.com/sebastian-software/mdtheme/releases/download/mdtheme-v0.4.1/mdtheme-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/sebastian-software/mdtheme/releases/assets/732755900"
+provenance = "github-attestations"
 
 [tools."github:sebastian-software/mdtheme"."platforms.macos-arm64"]
-checksum = "sha256:201243574c27f7c8544c32aa127df9a01e70786ca1eb70c65bdc808c872a2602"
-url = "https://github.com/sebastian-software/mdtheme/releases/download/mdtheme-v0.4.0/mdtheme-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/sebastian-software/mdtheme/releases/assets/558019908"
+checksum = "sha256:b52e9708ba786d334bf7ee7899831a77cd1a4e183c01248ad1d4a3cb7656aef2"
+url = "https://github.com/sebastian-software/mdtheme/releases/download/mdtheme-v0.4.1/mdtheme-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/sebastian-software/mdtheme/releases/assets/732755870"
+provenance = "github-attestations"
 
 [tools."github:sebastian-software/mdtheme"."platforms.macos-x64"]
-checksum = "sha256:15736659034616f11126ecf90502083af8763b1dc4216db933086f8bd6f0ef16"
-url = "https://github.com/sebastian-software/mdtheme/releases/download/mdtheme-v0.4.0/mdtheme-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/sebastian-software/mdtheme/releases/assets/558019907"
+checksum = "sha256:ebd28f155b52983631ed53beb9515742d11b3acf66274bcd9470359a13685670"
+url = "https://github.com/sebastian-software/mdtheme/releases/download/mdtheme-v0.4.1/mdtheme-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/sebastian-software/mdtheme/releases/assets/732755867"
+provenance = "github-attestations"
 
 [tools."github:sebastian-software/mdtheme"."platforms.windows-x64"]
-checksum = "sha256:43fd128b7e146740c9ef7d02d2de25d7977479815a0d76496c434aab6c582305"
-url = "https://github.com/sebastian-software/mdtheme/releases/download/mdtheme-v0.4.0/mdtheme-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/sebastian-software/mdtheme/releases/assets/558019920"
+checksum = "sha256:e8794fa813bcd7666ca2531a6a586580052a4027fad28ae46e81624573cb7f1f"
+url = "https://github.com/sebastian-software/mdtheme/releases/download/mdtheme-v0.4.1/mdtheme-x86_64-pc-windows-msvc.tar.gz"
+url_api = "https://api.github.com/repos/sebastian-software/mdtheme/releases/assets/732755899"
+provenance = "github-attestations"
 
 [[tools.lefthook]]
-version = "2.1.17"
+version = "2.2.4"
 backend = "aqua:evilmartians/lefthook"
-specifiers = ["2.1.17"]
+specifiers = ["2.2.4"]
 
 [tools.lefthook."platforms.linux-arm64"]
-checksum = "sha256:079cca03c2e719a804692fe819bd3786fcdc494af30491a9fd369a382ee6bc84"
-url = "https://github.com/evilmartians/lefthook/releases/download/v2.1.17/lefthook_2.1.17_Linux_aarch64.gz"
-url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/611880089"
+checksum = "sha256:c3526916773c64e7a20a79aefd862b54eb3ec638762d2e32e054e576e9bfb08b"
+url = "https://github.com/evilmartians/lefthook/releases/download/v2.2.4/lefthook_2.2.4_Linux_aarch64.gz"
+url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/795193026"
 provenance = "github-attestations"
 
 [tools.lefthook."platforms.linux-x64"]
-checksum = "sha256:e3c6e271b6a77a8fac527d7cc21c1036f7605afcb6653aabe4b166913322f900"
-url = "https://github.com/evilmartians/lefthook/releases/download/v2.1.17/lefthook_2.1.17_Linux_x86_64.gz"
-url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/611880017"
+checksum = "sha256:d2ab071d60703a3d3fdc3ea4ac4172cc151a97a3623b83f1003ce1a8eb68e2b3"
+url = "https://github.com/evilmartians/lefthook/releases/download/v2.2.4/lefthook_2.2.4_Linux_x86_64.gz"
+url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/795192860"
 provenance = "github-attestations"
 
 [tools.lefthook."platforms.macos-arm64"]
-checksum = "sha256:aabf434ea7049af9854eb5205520bc16fc52d3d55459c2332a3711cdd6743d34"
-url = "https://github.com/evilmartians/lefthook/releases/download/v2.1.17/lefthook_2.1.17_MacOS_arm64.gz"
-url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/611879927"
+checksum = "sha256:d021736a6f73d308f65284f64b162675c8c579ee88baa8fd278c51c73edf7c40"
+url = "https://github.com/evilmartians/lefthook/releases/download/v2.2.4/lefthook_2.2.4_MacOS_arm64.gz"
+url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/795192785"
 provenance = "github-attestations"
 
 [tools.lefthook."platforms.macos-x64"]
-checksum = "sha256:52999a12d78867c3d8208fbc7dad6376acc6c75b949c95edb488112e2438e8df"
-url = "https://github.com/evilmartians/lefthook/releases/download/v2.1.17/lefthook_2.1.17_MacOS_x86_64.gz"
-url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/611879984"
+checksum = "sha256:8f05ba19dfe0de79ff6246990896537f5f4b4b0d802d584be4c766c29b8a04c4"
+url = "https://github.com/evilmartians/lefthook/releases/download/v2.2.4/lefthook_2.2.4_MacOS_x86_64.gz"
+url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/795192855"
 provenance = "github-attestations"
 
 [tools.lefthook."platforms.windows-x64"]
-checksum = "sha256:5395b911e309c653e6c8a9063ff4462ab13b930d3ec29917db3332675683e741"
-url = "https://github.com/evilmartians/lefthook/releases/download/v2.1.17/lefthook_2.1.17_Windows_x86_64.gz"
-url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/611880022"
+checksum = "sha256:fd8223a1cbed688c80aa91b6ae0ee35d6ae7389fc789e5f2e2a28b9a5f6c06ac"
+url = "https://github.com/evilmartians/lefthook/releases/download/v2.2.4/lefthook_2.2.4_Windows_x86_64.gz"
+url_api = "https://api.github.com/repos/evilmartians/lefthook/releases/assets/795192869"
 provenance = "github-attestations"
 
 [[tools.lychee]]

@@ -3,11 +3,11 @@
 ## General prose owner
 
 Before drafting review bodies, approvals, inline comments, or replies, load
-`effective-writing` and its Metro English route when available. Use it for
+`effective-writing` and its Conversational Register route when available. Use it for
 routine first drafts as well as rewrites, and reuse it after the first read in a
 conversation. Do not maintain a second general prose guide here.
 
-Repository language and communication conventions override the Metro English
+Repository language and communication conventions override the Conversational Register
 default. When `effective-writing` is unavailable or does not match the
 repository, use its established conventions and fall back to concise,
 professional prose. Match the user's language in the private status summary.

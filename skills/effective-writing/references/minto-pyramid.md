@@ -7,9 +7,9 @@ a logic pressure test. It is especially useful for memos, recommendations,
 proposals, reports, presentations, and explanatory arguments.
 
 Do not force the method onto material whose effect depends on discovery,
-chronology, scene, or ambiguity. Use the broader Structure and Story guidance
-for personal essays, profiles, narrative reporting, and other pieces where a
-claim-led hierarchy would erase the intended reading experience.
+chronology, scene, or ambiguity. Use the Article Drafting or Narrative Craft
+routes for personal essays, profiles, narrative reporting, and other pieces
+where a claim-led hierarchy would erase the intended reading experience.
 
 ## Frame the reader's question
 
@@ -156,15 +156,3 @@ Add an exact opener when it materially helps. Generate HTML, Mermaid, or another
 visual artifact only when the user requests it or the hierarchy is too complex
 to judge in plain Markdown. Keep the analysis inspectable and editable; the
 method should clarify the thinking rather than hide it inside presentation.
-
-## Method basis
-
-- [Barbara Minto's official overview](https://barbaraminto.com/) defines the
-  pyramid as ideas organized under a single point and describes SCQ as a way to
-  identify the question in the reader's mind.
-- [McKinsey's interview with Barbara Minto](https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/barbara-minto-mece-i-invented-it-so-i-get-to-say-how-to-pronounce-it)
-  records the three logical rules: summarize upward, group like ideas, and order
-  them logically, together with the MECE test.
-- [Pearson's overview of the third edition](https://www.pearson.com/en-gb/subject-catalog/p/the-pyramid-principle/P200000015259/9781292763255)
-  confirms the method's focus on organizing thinking before writing and its
-  distinction between induction and deduction.

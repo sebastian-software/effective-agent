@@ -83,9 +83,9 @@ Prefer installed GitHub/Linear integrations; use authenticated repository CLIs o
 when an integration is unavailable. Never guess issue, project, repository, or
 account identity.
 
-## Write collaboration text with Metro English
+## Write collaboration text with the Conversational Register
 
-Load `effective-writing` and take its Metro English route, when available, before posting
+Load `effective-writing` and take its Conversational Register route, when available, before posting
 team-facing GitHub or Linear text.
 Use it for:
 
@@ -102,7 +102,7 @@ Repository house style and mandated title/commit/documentation formats take
 precedence. Use English for these collaboration artifacts unless the user or
 repository explicitly requires another language.
 
-Include the `effective-writing` Metro English route in every implementation or
+Include the `effective-writing` Conversational Register route in every implementation or
 repair agent's assignment so the agent applies it before posting, rather than
 leaving the language pass to the orchestrator after publication.
 
@@ -206,7 +206,7 @@ the context it needs:
 - repository instructions and required domain skills/architecture records;
 - branch/worktree path and the explicit prohibition on unrelated changes;
 - required TDD, validation, documentation, and PR/finalization workflow;
-- an explicit instruction to load `effective-writing` and its Metro English route
+- an explicit instruction to load `effective-writing` and its Conversational Register route
   for PR descriptions, issue
   comments, review replies, fix confirmations, and handoff notes;
 - permission to push and make this issue's PR non-draft, but not to merge;

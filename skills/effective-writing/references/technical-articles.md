@@ -1,4 +1,4 @@
-# Technical Subject-Matter Writing
+# Technical Articles
 
 Use this reference for technical writing such as engineering blog posts,
 technical articles, explainers, technical case studies, public technical project
@@ -19,7 +19,7 @@ Choose the narrowest contract that fits the artifact:
 Do not infer a controlled-language requirement from a general request for
 clarity. For public German prose, prefer precise, natural technical German
 rather than Einfache Sprache. For public English prose, prefer natural
-editorial English rather than internal-team Metro English.
+editorial English rather than the internal-team conversational register.
 
 An explicit user request establishes the desired style, including short
 sentences, no metaphors, or a controlled-language profile. Apply it on the first
@@ -38,6 +38,17 @@ Do not describe German prose as ASD-STE100 compliant: ASD-STE100 controls
 English. State that mismatch before drafting when the requested assurance is
 invalid. Do not describe prose as universally tekom-compliant: a project adopts
 specific rules from a named guide and editorial profile.
+
+## Take a first-party stance honestly
+
+Engineering blogs, release notes, project pages, and technical thought
+leadership are written by an interested party. The handbooks' independent
+reporter stance for business and technology writing does not apply: the
+writer is not assessing the product from outside. Say whose work or product
+it is where a reader could otherwise mistake the piece for an independent
+assessment, keep every capability and result inside the supplied evidence,
+and do not borrow the authority of a neutral report. A vendor's own
+measurement stays a vendor measurement even when the vendor is the author.
 
 ## Establish the source and ownership chain
 
@@ -196,6 +207,20 @@ An opinion can be emphatic while its factual basis stays precise.
 Read the piece on its own. A new reader should have enough context to
 understand the observation and enough room to reach a different verdict.
 
+Weave source links into the sentence that uses them instead of appending
+research-note citations (`[Source](url) · [Source](url)`) after the closing
+period. Reserve inline bold for deliberate lead-ins that help readers scan
+parallel items; do not bold a product or company name mid-paragraph after it
+has already appeared in plain text.
+
+When drafting from spoken interviews or rough notes, clean transcription slips
+and spoken filler without inventing crisp verbatim quotes the author never
+said. Verify the author's off-the-cuff claims about third-party tools,
+versions, or timelines against their primary sources, and reframe unsupported
+claims cleanly so the underlying point stands without sounding defensive. Check
+sweeping spoken side remarks against the intended readership, cutting or
+qualifying anything that narrows the audience without advancing the thesis.
+
 An unsigned explainer or project page has room for humor, varied sentence
 length, and a firsthand observation when its source is clear.
 
@@ -210,7 +235,7 @@ operational instructions. Apply documentation discipline to commands,
 prerequisites, steps, expected results, and recovery while allowing the
 surrounding article to retain its voice.
 
-## Adapt without losing the contract
+## Locale notes
 
 ### German
 
@@ -234,7 +259,7 @@ surrounding article to retain its voice.
   and personality when the channel supports them.
 - Do not claim ASD-STE100 conformance or apply its dictionary and rule set
   unless the artifact is explicitly governed by it.
-- Use the Metro English route for internal team communication about the work, not as
+- Use the Conversational Register route for internal team communication about the work, not as
   the default voice for a public technical article or project page.
 
 ## Review an article
@@ -257,6 +282,10 @@ its title and heading hierarchy.
    transitions where precision editing made the prose mechanical.
 6. **Channel fit** - Check the title, lead, editorial hierarchy, call to action,
    and handoffs without changing the technical proposition.
+7. **Consistency and publication mechanics** - Verify that incremental edits did
+   not mix straight and typographic quotation marks or apostrophes, break
+   house-style list punctuation (such as serial commas), leave trailing
+   note-style link clusters, or let paired language versions drift apart.
 
 Report a controlled-language conformance level only through the governing
 technical-documentation workflow. For editorial prose, describe the result as
