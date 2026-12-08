@@ -27,11 +27,11 @@ Report a finding only when the repository itself shows the defect:
   override, not a contradiction.
 - **Model- or history-relative phrasing.** The changed text describes the
   reading agent's own model behavior instead of the requirement ("models tend
-  to…", "models with stale training…"); behavior of a model the skill operates,
-  such as an image or speech model, is domain content, or is written as a diff against an earlier version the reader
-  never saw ("keeps its name", "now works differently", "no longer" about a
-  rule rather than about the domain).
-
+  to…", "models with stale training…"), or is written as a diff against an
+  earlier version the reader never saw ("keeps its name", "now works
+  differently", "no longer" about a rule rather than about the domain).
+  Behavior of a model the skill operates, such as an image or speech model, is
+  domain content.
 - **Scope growth.** The change adds guidance that the skill already states in
   general form elsewhere, or adds process machinery that the existing rules do
   not call for: a trigger that makes a step mandatory for one situation, a
