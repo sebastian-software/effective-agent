@@ -57,7 +57,12 @@ SCHEMA = {
                     "quote": {"type": "string"},
                     "kind": {
                         "type": "string",
-                        "enum": ["stale-pointer", "contradiction", "relative-phrasing"],
+                        "enum": [
+                            "stale-pointer",
+                            "contradiction",
+                            "relative-phrasing",
+                            "scope-growth",
+                        ],
                     },
                     "confidence": {"type": "string", "enum": ["high", "medium", "low"]},
                     "related": {"type": "string"},

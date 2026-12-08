@@ -32,6 +32,17 @@ Report a finding only when the repository itself shows the defect:
   never saw ("keeps its name", "now works differently", "no longer" about a
   rule rather than about the domain).
 
+- **Scope growth.** The change adds guidance that the skill already states in
+  general form elsewhere, or adds process machinery that the existing rules do
+  not call for: a trigger that makes a step mandatory for one situation, a
+  recording duty, a check ladder, a checklist, a status vocabulary, or a new
+  cross-skill handoff. See
+  [Earn Every Addition](authoring-skills.md#earn-every-addition). Quote the
+  existing rule that already covers the point, if there is one. Rate a
+  restatement of an existing rule `high` only when both texts say the same
+  thing; rate new process machinery `medium` at most, because whether it is
+  needed is the reviewer's call.
+
 Do not report domain judgment you disagree with, external facts you cannot
 verify in this repository, style preferences, or duplicated text that agrees.
 A clean change is a valid result: return an empty list.
