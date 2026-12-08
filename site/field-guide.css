@@ -839,7 +839,7 @@
   .site-footer {
     padding-block: 4rem 2.5rem;
     background: var(--panel);
-    color: #e9e4d6;
+    color: #e4e9f0;
   }
 
   .footer-top {
@@ -851,7 +851,7 @@
   .footer-product > p {
     max-width: 22rem;
     margin-top: 1.25rem;
-    color: rgb(233 228 214 / 72%);
+    color: rgb(228 233 240 / 72%);
     font-size: 0.9rem;
     line-height: 1.6;
   }
@@ -865,7 +865,7 @@
 
   .footer-heading {
     margin-bottom: 0.35rem;
-    color: #e7d4ad;
+    color: #c8dcf2;
     font-size: 0.7rem;
     font-weight: 650;
     letter-spacing: 0.14em;
@@ -874,7 +874,7 @@
 
   .footer-column a,
   .footer-legal a {
-    color: #f4f0e6;
+    color: #f1f4f8;
     text-decoration: none;
   }
 
@@ -884,7 +884,7 @@
   }
 
   .footer-column address {
-    color: rgb(233 228 214 / 78%);
+    color: rgb(228 233 240 / 78%);
     font-style: normal;
     line-height: 1.7;
   }
@@ -897,7 +897,7 @@
     margin-top: 3rem;
     padding-top: 1.5rem;
     border-top: 1px solid rgb(255 255 255 / 16%);
-    color: rgb(233 228 214 / 62%);
+    color: rgb(228 233 240 / 62%);
     font-size: 0.8rem;
   }
 

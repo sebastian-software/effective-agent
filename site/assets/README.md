@@ -7,7 +7,7 @@ The product has an independent book-and-compass identity, selected from
 It represents inspectable guidance and a useful direction, without encoding
 the number of skills. The SVGs are native vectors:
 
-- `brand/field-guide.svg`: forest and terracotta on a light surface.
+- `brand/field-guide.svg`: slate and blue on a light surface.
 - `brand/field-guide-reverse.svg`: reversed for dark surfaces.
 - `brand/field-guide-mono.svg`: a single-color version using `currentColor`.
 - `favicon.svg`: the light product mark.
@@ -16,7 +16,7 @@ Use the product mark with the live-text name **Effective Agent**, without an
 issuer subtitle. It can sit inside an Effective Agent feature on the Sebastian
 Software OSS site; it does not replace that site's masthead.
 
-The product palette uses warm ivory, forest green, and terracotta, with explicit
+The product palette uses cool gray, slate ink, pastel blue, and a mid-blue accent, with explicit
 light and dark surface/text tokens in `styles.css`. The editorial layout lives
 in `field-guide.css`; shared interactions and accessibility remain in the base
 stylesheet. Inventory and skill names stay in HTML, separate from the artwork.
@@ -61,8 +61,8 @@ or offset sticker shadows on interface controls.
 ## Model seals
 
 `seals/claude.svg`, `seals/codex.svg`, and `seals/gemini.svg` implement the
-Precision Seals design in the Field Guide palette: an opaque ivory substrate, a forest-ink upper ring,
-a terracotta accent, sans-serif labels, and unchanged provider artwork. The
+Precision Seals design in the Field Guide palette: an opaque white substrate, a slate upper ring,
+a blue accent, sans-serif labels, and unchanged provider artwork. The
 homepage shows them in the seal band below the masthead and explains what
 “tuned for” means in its Quality section. Keep the issuer and that explanation
 whenever the seals appear. These are our tuning labels, not provider

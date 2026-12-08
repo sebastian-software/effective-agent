@@ -81,23 +81,23 @@
 
   :root {
     color-scheme: light dark;
-    --paper: #f8f5ec;
-    --paper-soft: #eee9dd;
-    --white: #fffdf7;
-    --ink: #18372b;
-    --muted: #4c5b50;
-    --line: #d4d7ca;
-    --line-strong: #637462;
-    --blue: #774021;
-    --blue-dark: #18372b;
-    --blue-surface: #274333;
-    --signal: #e7d4ad;
-    --coral: #a54e2c;
-    --coral-deep: #793c25;
-    --sky: #e0e8dc;
-    --sky-ink: #18372b;
-    --panel: #12251d;
-    --accent-ink: #1c3023;
+    --paper: #f4f6f9;
+    --paper-soft: #e7ecf2;
+    --white: #ffffff;
+    --ink: #1e2a3a;
+    --muted: #536173;
+    --line: #d3dae3;
+    --line-strong: #738196;
+    --blue: #2d5f96;
+    --blue-dark: #1e2a3a;
+    --blue-surface: #25344a;
+    --signal: #c8dcf2;
+    --coral: #2f66a3;
+    --coral-deep: #1f4a7a;
+    --sky: #e2ebf5;
+    --sky-ink: #1e2a3a;
+    --panel: #172230;
+    --accent-ink: #1b2636;
     --display: "Sebastian Slab", "Sebastian Slab Fallback", Rockwell, ui-serif, Georgia, serif;
     --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
@@ -107,23 +107,23 @@
 
   @media (prefers-color-scheme: dark) {
     :root {
-      --paper: #1a211c;
-      --paper-soft: #232e25;
-      --white: #1f2922;
-      --ink: #ede9dd;
-      --muted: #c0c7bd;
-      --line: #425046;
-      --line-strong: #b1bdad;
-      --blue: #dca27c;
-      --blue-dark: #dce5d5;
-      --blue-surface: #274333;
-      --signal: #ded5bb;
-      --coral: #e8b28e;
-      --coral-deep: #673f2b;
-      --sky: #28362b;
-      --sky-ink: #ede9dd;
-      --panel: #12251d;
-      --accent-ink: #1c3023;
+      --paper: #14191f;
+      --paper-soft: #1d242d;
+      --white: #1a2028;
+      --ink: #e8edf3;
+      --muted: #b6c0cc;
+      --line: #3a4552;
+      --line-strong: #a3b0bf;
+      --blue: #9ec5ec;
+      --blue-dark: #dbe5f0;
+      --blue-surface: #25344a;
+      --signal: #c3d6ec;
+      --coral: #a9cbef;
+      --coral-deep: #2c4a6d;
+      --sky: #222c38;
+      --sky-ink: #e8edf3;
+      --panel: #172230;
+      --accent-ink: #1b2636;
       --shadow: 0 24px 70px rgb(0 0 0 / 45%);
     }
   }
