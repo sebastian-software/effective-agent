@@ -65,7 +65,7 @@ Photographs rarely need inversion. Slightly reduce brightness to stop them "glow
 }
 ```
 
-Research showed "the majority of the surveyed people prefer slightly less vibrant and brilliant images when dark mode is active."
+Thomas Steiner reports on web.dev that most people he surveyed preferred slightly less vibrant images in dark mode. Treat the filter values as a starting point to test.
 
 ### Strategy 3: Invert + hue-rotate for diagrams and line art
 
@@ -211,7 +211,7 @@ See `colour.md` for the 3-level Background/Fill/Overlay pattern. This section ex
 
 ### Avoid pure white text
 
-Pure white (`oklch(100% 0 0)`) on dark backgrounds causes "halation" -- the text appears to glow and blur, particularly for users with astigmatism (approximately 33% of the population).
+Pure white (`oklch(100% 0 0)`) on dark backgrounds can cause "halation" -- the text appears to glow and bleed into the dark surface. A slightly dimmed off-white reads more calmly.
 
 ```css
 /* Don't: pure white */

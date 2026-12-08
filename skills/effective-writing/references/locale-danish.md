@@ -9,8 +9,7 @@ Support `da-DK`.
   the standard forms in Retskrivningsordbogen.
 - Danish typography also commonly uses `„Eksempel“` or the CLDR `da` default
   `”Eksempel”`; follow a documented house style rather than defaulting to
-  English-style `“Eksempel”`, which the cited Danish authorities do not
-  present as a standard form.
+  English-style `“Eksempel”`.
 - Put no space before `, . : ; ? !`.
 - Place a comma or period relative to quotation marks according to the Danish
   sentence structure, not US mechanical-inside punctuation.

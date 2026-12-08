@@ -294,7 +294,9 @@ element.scrollIntoView({
 | **Back button** | Breaks -- position lost on return | Breaks unless state preserved | Works -- URL bookmarkable |
 | **Use case** | Social feeds, image browsing | Search results, product listings | Data-heavy tables, documentation, search results |
 
-### UX Research Findings
+### When Infinite Scroll Fits
+
+Nielsen Norman Group (Loranger, 2014) recommends infinite scroll for streaming content with a flat structure and advises against it for goal-oriented finding tasks.
 
 **When infinite scroll works:**
 - Content is homogeneous and exploratory (social media feeds, image galleries)

@@ -871,7 +871,7 @@ Anticipatory animation helps users mentally prepare. For example, hovering over 
 
 ### Respect Reduced Motion Preferences
 
-Vestibular disorders affect ~35% of adults over 40. Seizure-triggering animations can be dangerous — never flash elements more than twice per second.
+Vestibular dysfunction is common: about 35% of US adults aged 40 and older showed it on a standing-balance test (Agrawal et al., 2009, NHANES data). Seizure-triggering animations can be dangerous — never flash elements more than twice per second.
 
 **Static-first is the standard approach:** author the non-animated state as the default, and gate all motion inside `@media (prefers-reduced-motion: no-preference)` (see [motion and interaction](motion-interaction.md) and [Motion route](route-motion.md)). Motion then never reaches users who opted out, and there is nothing to undo.
 

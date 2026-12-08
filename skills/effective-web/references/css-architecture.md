@@ -710,7 +710,7 @@ Overriding styles with ever-more-specific selectors instead of refactoring. Casc
 
 ### Unused CSS
 
-Shipping CSS that applies to no elements on the page increases file size and slows parsing. Common in utility-first frameworks without purging. Average web page ships 50-80% unused CSS.
+Shipping CSS that applies to no elements on the page increases file size and slows parsing. Common in utility-first frameworks without purging.
 
 **Tools:** Chrome DevTools Coverage panel, PurgeCSS, Lightning CSS.
 
@@ -753,7 +753,7 @@ Every byte of CSS is render-blocking -- the browser cannot paint until CSSOM is 
 
 ### Unused CSS
 
-Average web page ships 50-80% unused CSS, especially with frameworks. Use the Chrome DevTools Coverage panel to identify unused rules. PurgeCSS or Lightning CSS can strip unused selectors at build time.
+Frameworks make unused CSS easy to ship. Use the Chrome DevTools Coverage panel to identify unused rules. PurgeCSS or Lightning CSS can strip unused selectors at build time.
 
 ### Render-Blocking
 

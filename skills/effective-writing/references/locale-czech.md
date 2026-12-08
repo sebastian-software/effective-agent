@@ -14,9 +14,11 @@ whether it belongs to the quotation or the surrounding Czech sentence.
 ## Dashes and line breaking
 
 - Distinguish the hyphen (`spojovník`) from the dash (`pomlčka`). Use the dash
-  for an interruption, relationship, or range according to Czech rules.
-- Put spaces around a parenthetical dash. Keep a range dash unspaced where the
-  chosen style requires it.
+  for an interruption, relationship, or range, as the Internetová jazyková
+  příručka (ÚJČ AV ČR) describes.
+- Put spaces around a parenthetical dash. Keep a range dash unspaced between
+  one-word terms (`23–26`) and spaced when either side has several words
+  (`22. 3. – 25. 6.`).
 - In carefully typeset Czech, prevent a line break after one-letter
   prepositions and conjunctions such as `k`, `s`, `v`, `z`, `o`, `u`, `a`, and
   `i`. Use a non-breaking space.

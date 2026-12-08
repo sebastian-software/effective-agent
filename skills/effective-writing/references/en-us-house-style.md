@@ -89,7 +89,7 @@ The default US magazine and digital profile: spelling, punctuation, headlines, d
 ## U08 — Avoid grammar myths and copyediting overreach
 
 - **Principle:** A rule should serve clarity, accuracy, convention, or rhythm, not an editor's inherited superstition.
-- **Method:** English permits split infinitives, sentence-final prepositions, sentence-initial conjunctions, and other constructions sometimes treated as forbidden. Judge the actual sentence and register. Use a modern usage reference for disputed forms. Distinguish errors that change meaning from legitimate variation and profile preferences.
+- **Method:** English permits split infinitives, sentence-final prepositions, sentence-initial conjunctions, and other constructions sometimes treated as forbidden. Judge the actual sentence and register. Check disputed forms in Merriam-Webster's usage guides. Distinguish errors that change meaning from legitimate variation and profile preferences.
 - **Flawed:** To properly test the system is what the engineers wanted, which they did with a method that they had confidence in.
 - **Competent:** The engineers wanted to test the system properly and used a method in which they had confidence.
 - **Stronger:** The engineers wanted to test the system properly, so they used a method they trusted.
