@@ -6,11 +6,12 @@ study in this directory.
 
 ## Identity and composition
 
-Use warm ivory, forest ink, and terracotta actions. The book-and-compass mark
-represents guidance and direction; it contains no skill count. Product lockups
-use **Effective Agent** without an issuer subtitle. Corporate attribution lives
-in the About copy and legal footer. On the Sebastian Software OSS site, place
-this mark inside the product feature and preserve the corporate masthead.
+Use cool gray paper, slate ink, pastel blue surfaces, and mid-blue actions.
+The book-and-compass mark represents guidance and direction; it contains no
+skill count. Product lockups use **Effective Agent** without an issuer
+subtitle. Corporate attribution lives in the About copy and legal footer. On
+the Sebastian Software OSS site, place this mark inside the product feature and
+preserve the corporate masthead.
 
 The collection is intentionally open-ended. No illustration assigns a named
 volume to every current skill or depends on having exactly eight volumes.

@@ -1,17 +1,19 @@
 /* Homepage layout. Unlayered so it refines the shared layers; light scheme only. */
 .home {
   color-scheme: light;
-  --paper: #f8f5ec;
-  --paper-soft: #eee9dd;
-  --white: #fffdf7;
-  --ink: #18372b;
-  --muted: #4c5b50;
-  --line: #d4d7ca;
-  --line-strong: #637462;
-  --signal: #e7d4ad;
-  --coral: #a54e2c;
-  --coral-deep: #793c25;
-  --panel: #12251d;
+  --paper: #f4f6f9;
+  --paper-soft: #e7ecf2;
+  --white: #ffffff;
+  --ink: #1e2a3a;
+  --muted: #536173;
+  --line: #d3dae3;
+  --line-strong: #738196;
+  --signal: #c8dcf2;
+  --coral: #2f66a3;
+  --coral-deep: #1f4a7a;
+  --panel: #172230;
+  --pastel: #dce8f6;
+  --pastel-soft: #ebf1f9;
   background: var(--paper);
   color: var(--ink);
 }
@@ -88,23 +90,23 @@
   width: min(38rem, 100%);
   margin-top: 1.8rem;
   overflow: hidden;
-  border: 1px solid #2c4537;
+  border: 1px solid #2c3a4d;
   border-radius: 10px;
   background: var(--panel);
-  box-shadow: 0 30px 60px -32px rgb(18 37 29 / 55%);
-  color: #e9e4d6;
+  box-shadow: 0 30px 60px -32px rgb(23 34 48 / 55%);
+  color: #e4e9f0;
 }
 
 .installer-tabs {
   display: flex;
-  border-bottom: 1px solid #2c4537;
+  border-bottom: 1px solid #2c3a4d;
 }
 
 .installer-tabs [role="tab"] {
   padding: 0.85rem 1.2rem;
   border: 0;
   background: transparent;
-  color: #a9b4a6;
+  color: #a6b1bf;
   cursor: pointer;
   font: 600 0.88rem/1 var(--sans);
 }
@@ -131,7 +133,7 @@
 
 .installer-command code {
   min-width: 0;
-  color: #f4f0e6;
+  color: #f1f4f8;
   font-size: 0.82rem;
   line-height: 1.7;
   overflow-wrap: break-word;
@@ -140,31 +142,32 @@
 
 .installer-command code::before {
   content: "$ ";
-  color: #7f9a86;
+  color: #7f93ab;
 }
 
 .installer-note {
   margin-top: 0.9rem;
-  color: #a9b4a6;
+  color: #a6b1bf;
   font-size: 0.85rem;
 }
 
 .installer-note a {
-  color: #f4f0e6;
+  color: #f1f4f8;
 }
 
 .installer-note code {
   padding: 0.05rem 0.3rem;
   border-radius: 3px;
   background: rgb(255 255 255 / 9%);
-  color: #f4f0e6;
+  color: #f1f4f8;
 }
 
 /* Seal band: the model-tuning seals and the collection facts. */
 .seal-band {
   padding-block: 2.4rem;
-  background: var(--ink);
-  color: #e9e4d6;
+  border-block: 1px solid #c5d6ea;
+  background: var(--pastel);
+  color: var(--ink);
 }
 
 .seal-band-grid {
@@ -189,13 +192,13 @@
 
 .seal-band-seals p {
   grid-column: 1 / -1;
-  color: #c9d1c5;
+  color: var(--muted);
   font-size: 0.82rem;
   text-align: center;
 }
 
 .seal-band-seals a {
-  color: #f4f0e6;
+  color: var(--ink);
 }
 
 .home .proof-row {
@@ -210,17 +213,17 @@
   justify-content: flex-end;
   gap: 0.45rem;
   padding: 0.4rem 1.4rem;
-  border-left: 1px solid rgb(255 255 255 / 16%);
+  border-left: 1px solid rgb(30 42 58 / 14%);
 }
 
 .home .proof-row dd {
   margin: 0;
-  color: #ffffff;
+  color: var(--ink);
   font: 500 clamp(2rem, 3.4vw, 2.7rem)/1 var(--display);
 }
 
 .home .proof-row dt {
-  color: #b7c1b3;
+  color: var(--muted);
   font-size: 0.86rem;
   line-height: 1.45;
 }
@@ -286,7 +289,7 @@
 }
 
 .guide-table tbody tr:hover {
-  background: var(--paper-soft);
+  background: var(--pastel-soft);
 }
 
 .guide-stage {
@@ -397,7 +400,7 @@
   padding: 1rem 1.1rem;
   border-radius: 6px;
   background: var(--panel);
-  color: #e9e4d6;
+  color: #e4e9f0;
   font-size: 0.88rem;
   line-height: 1.55;
 }
@@ -408,7 +411,7 @@
 
 .flow-artifact-label {
   margin-bottom: 0.55rem;
-  color: #a9b4a6;
+  color: #a6b1bf;
   font-size: 0.78rem;
 }
 
@@ -431,7 +434,7 @@
 
 .flow-artifact-checks li::before {
   content: "✓ ";
-  color: #9fd3a8;
+  color: #a8cdf2;
   font-weight: 700;
 }
 
@@ -532,27 +535,27 @@
   display: grid;
   gap: 1rem;
   padding: clamp(1.6rem, 3vw, 2.2rem);
-  background: var(--ink);
-  color: #e9e4d6;
+  background: var(--pastel);
+  color: var(--ink);
 }
 
 .tuning-note h3 {
-  color: #ffffff;
+  color: var(--ink);
   font-size: 1.7rem;
 }
 
 .tuning-note p {
-  color: #c9d1c5;
+  color: #34445a;
   line-height: 1.65;
 }
 
 .tuning-note .tuning-fine {
-  color: #9fab9c;
+  color: var(--muted);
   font-size: 0.85rem;
 }
 
 .tuning-note .text-link {
-  color: #f4f0e6;
+  color: var(--ink);
 }
 
 .quality-list {
@@ -588,7 +591,7 @@
 
 /* Install. */
 .install {
-  background: var(--paper-soft);
+  background: var(--pastel-soft);
 }
 
 .install-columns {
