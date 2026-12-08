@@ -60,8 +60,8 @@ or offset sticker shadows on interface controls.
 
 ## Model seals
 
-`seals/gpt-6.svg` and `seals/opus-5-5.svg` implement the Precision Seals design
-in the Field Guide palette: an opaque ivory substrate, a forest-ink upper ring,
+`seals/claude.svg`, `seals/codex.svg`, and `seals/gemini.svg` implement the
+Precision Seals design in the Field Guide palette: an opaque ivory substrate, a forest-ink upper ring,
 a terracotta accent, sans-serif labels, and unchanged provider artwork. The
 homepage shows them in the seal band below the masthead and explains what
 “tuned for” means in its Quality section. Keep the issuer and that explanation
@@ -76,7 +76,7 @@ assets. They are approved for light backgrounds only: always place them on a
 light surface, also when a page offers a dark scheme, and do not recolor them.
 `brand/dalo-mark.svg` is the DALO product mark used beside the managed install.
 
-Regenerate both self-contained vectors after changing the shared layout:
+Regenerate the self-contained vectors after changing the shared layout:
 
 ```sh
 node scripts/render-model-seals.mjs
@@ -96,6 +96,7 @@ the repository's MIT/Apache licenses.
 | --- | --- |
 | `providers/openai-blossom.svg` | `OpenAI-black-monoblossom.svg` from [OpenAI's official asset pack](https://cdn.openai.com/brand/OpenAI-Logos-2025.zip), linked by its [brand guidelines](https://openai.com/brand/) |
 | `providers/claude-spark.svg` | `Claude Spark - Clay.svg` from [Anthropic's press kit](https://www.anthropic.com/press-kit) |
+| `providers/gemini-sparkle.svg` | [`gemini_sparkle_aurora_33f86dc0c0257da337c63.svg`](https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg), the sparkle that the Gemini web app loads; we found no standalone Gemini asset pack |
 | `technology/typescript.svg` | `ts-logo-512.svg` from the [TypeScript branding asset pack](https://www.typescriptlang.org/branding/typescript-design-assets.zip) |
 | `technology/rust.svg`, `technology/rust-on-dark.svg` | `rust-logo.svg` and `rust-logo-white-outline.svg` from [Rust's official artwork](https://github.com/rust-lang/rust-artwork/tree/main/logo) |
 

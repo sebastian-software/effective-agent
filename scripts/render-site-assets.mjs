@@ -62,14 +62,14 @@ try {
     header{display:flex;align-items:center;gap:14px}header img{width:60px;height:60px}
     .brand{font:500 30px/1.2 "Sebastian Slab",Georgia,serif}
     .eyebrow{margin:55px 0 18px;font-size:13px;letter-spacing:2px;color:#774021}
-    h1{position:relative;z-index:1;font:500 70px/1.06 "Sebastian Slab",Georgia,serif;letter-spacing:-2px;margin:0;max-width:560px}
+    h1{position:relative;z-index:1;font:500 60px/1.06 "Sebastian Slab",Georgia,serif;letter-spacing:-2px;margin:0;max-width:560px}
     .intro{position:relative;z-index:1;font-size:20px;line-height:1.5;max-width:430px;color:#4c5b50;margin:24px 0}
     .art{position:absolute;right:-12px;top:140px;width:640px;height:auto}
     footer{position:absolute;bottom:34px;left:60px;right:60px;padding-top:20px;border-top:1px solid #d4d7ca;color:#18372b;font-size:18px}
   </style><main><header><img src="${icon}" alt=""><div class="brand">Effective Agent</div></header>
-  <p class="eyebrow">OPEN-SOURCE SKILLS FOR AI AGENTS</p>
-  <h1>Practical skills.<br>Better work.</h1>
-  <p class="intro">A small library for bigger work.<br>Install the skill your next task needs.</p>
+  <p class="eyebrow">OPEN-SOURCE AGENT SKILLS</p>
+  <h1>Show your agent what good work looks like.</h1>
+  <p class="intro">Eight field guides for Claude Code, Codex, and Gemini CLI.</p>
   <img class="art" src="${hero}" alt="An illustrated collection of field guides">
   <footer>effective-agent.dev</footer></main></html>`);
   await page.locator("img").evaluateAll((images) => Promise.all(images.map((image) => image.decode())));

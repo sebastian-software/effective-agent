@@ -27,49 +27,54 @@
   text-underline-offset: 0.25em;
 }
 
-/* Masthead: centered title, the field-guide plate, and the installer. */
+/* Masthead: the promise and installer beside the field-guide plate. */
 .masthead {
-  padding-block: clamp(3.5rem, 7vw, 5.5rem) clamp(3rem, 6vw, 4.5rem);
+  padding-block: clamp(2.5rem, 5vw, 4rem) clamp(3rem, 6vw, 4.5rem);
+  overflow: clip;
 }
 
-.masthead-copy {
-  text-align: center;
+.masthead-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 4vw, 3.5rem);
 }
 
 .masthead-kicker {
   color: var(--coral-deep);
   font-size: 0.72rem;
   font-weight: 650;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
 }
 
 .masthead h1 {
-  margin: 1.4rem auto 1.6rem;
-  font-size: clamp(3.3rem, 8.4vw, 7.4rem);
-  line-height: 0.95;
+  max-width: 13ch;
+  margin: 1.1rem 0 1.3rem;
+  font-size: clamp(2.8rem, 5.4vw, 5rem);
+  line-height: 0.98;
   letter-spacing: -0.035em;
+  text-wrap: balance;
 }
 
 .masthead-intro {
-  max-width: 40rem;
-  margin-inline: auto;
+  max-width: 34rem;
   color: var(--muted);
-  font-size: clamp(1.08rem, 1.6vw, 1.25rem);
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
   line-height: 1.6;
 }
 
 .masthead-actions {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.8rem;
-  margin-top: 2.2rem;
+  gap: 0.6rem 1.8rem;
+  margin-top: 1.4rem;
+  font-size: 0.95rem;
 }
 
 .masthead-plate {
-  width: min(1000px, calc(100vw - 32px));
-  margin: clamp(1.5rem, 4vw, 2.5rem) auto 0;
+  margin: 0;
+  margin-inline-end: clamp(-6rem, -5vw, 0rem);
 }
 
 .masthead-plate img {
@@ -80,8 +85,8 @@
 
 /* Installer: tabbed commands for the full set, one skill, and DALO. */
 .installer {
-  width: min(46rem, 100%);
-  margin: -0.5rem auto 0;
+  width: min(38rem, 100%);
+  margin-top: 1.8rem;
   overflow: hidden;
   border: 1px solid #2c4537;
   border-radius: 10px;
@@ -127,9 +132,9 @@
 .installer-command code {
   min-width: 0;
   color: #f4f0e6;
-  font-size: 0.9rem;
+  font-size: 0.82rem;
   line-height: 1.7;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
   white-space: pre-wrap;
 }
 
@@ -171,14 +176,15 @@
 
 .seal-band-seals {
   display: grid;
-  grid-template-columns: auto auto;
-  gap: 0.9rem 1rem;
+  grid-template-columns: repeat(3, auto);
+  gap: 0.9rem 0.8rem;
   justify-items: center;
 }
 
 .seal-band-seals img {
-  width: 112px;
-  height: 112px;
+  width: clamp(76px, 22vw, 104px);
+  height: auto;
+  aspect-ratio: 1;
 }
 
 .seal-band-seals p {
@@ -331,39 +337,183 @@
   font: italic 400 0.98rem/1.55 Georgia, "Times New Roman", serif;
 }
 
-/* Search visibility connects the marketing and web guides. */
-.search-visibility {
+/* How it works: request, route, and verification as three steps. */
+.flow {
   border-top: 1px solid var(--line);
 }
 
-.search-visibility-grid {
+.flow-steps {
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  counter-reset: none;
+  list-style: none;
+}
+
+.flow-step {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 0.7rem;
+  padding: clamp(1.4rem, 2.5vw, 1.9rem);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--ink);
+  background: var(--white);
+}
+
+.flow-step + .flow-step::before {
+  content: "→";
+  position: absolute;
+  top: 1.45rem;
+  left: -1.05rem;
+  display: grid;
+  place-items: center;
+  width: 0.85rem;
+  color: var(--coral);
+  font-size: 1.1rem;
+}
+
+.flow-number {
+  color: var(--coral-deep);
+  font: 500 0.95rem/1 var(--mono);
+  letter-spacing: 0.08em;
+}
+
+.flow-step h3 {
+  font-size: 1.45rem;
+  line-height: 1.15;
+}
+
+.flow-step > p:not(.flow-number) {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.flow-artifact {
+  margin-top: 0.6rem;
+  padding: 1rem 1.1rem;
+  border-radius: 6px;
+  background: var(--panel);
+  color: #e9e4d6;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.flow-artifact-prompt p {
+  font: italic 400 1rem/1.55 Georgia, "Times New Roman", serif;
+}
+
+.flow-artifact-label {
+  margin-bottom: 0.55rem;
+  color: #a9b4a6;
+  font-size: 0.78rem;
+}
+
+.flow-artifact-label code {
+  color: var(--signal);
+}
+
+.flow-artifact ul {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.flow-artifact-routes li::before {
+  content: "→ ";
+  color: var(--signal);
+}
+
+.flow-artifact-checks li::before {
+  content: "✓ ";
+  color: #9fd3a8;
+  font-weight: 700;
+}
+
+.flow-note {
+  margin-top: 1.2rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Handoffs: one request shared by two guides. */
+.handoff {
+  border-top: 1px solid var(--line);
+}
+
+.handoff-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   gap: clamp(2rem, 5vw, 4.5rem);
   align-items: start;
 }
 
-.search-visibility-brief h3 {
-  font-size: 1.7rem;
+.handoff-label {
+  color: var(--coral-deep);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
-.search-visibility-brief blockquote {
-  margin: 1.3rem 0;
+.handoff-brief blockquote {
+  margin: 0.9rem 0 1.8rem;
   padding-inline-start: 1.2rem;
   border-inline-start: 2px solid var(--coral);
-  font: italic 400 1.15rem/1.65 Georgia, "Times New Roman", serif;
+  font: italic 400 1.2rem/1.6 Georgia, "Times New Roman", serif;
 }
 
-.search-visibility-brief > p {
+.handoff-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.handoff-guide {
+  display: grid;
+  align-content: start;
+  gap: 0.35rem;
+  padding: 1.1rem 1.2rem 1.2rem;
+  border: 1px solid var(--line-strong);
+  background: var(--white);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 160ms ease-out, background-color 160ms ease-out;
+}
+
+.handoff-guide:hover {
+  border-color: var(--ink);
+  background: #ffffff;
+}
+
+.handoff-guide strong {
+  font: 500 1.3rem/1.15 var(--display);
+}
+
+.handoff-guide span:last-child {
   color: var(--muted);
-  line-height: 1.65;
+  font-size: 0.88rem;
+  line-height: 1.5;
 }
 
-.search-visibility-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem 1.5rem;
-  margin-top: 1.5rem;
+.handoff-role {
+  color: var(--coral-deep);
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.handoff-arrow {
+  align-self: center;
+  color: var(--coral);
+  font-size: 1.4rem;
 }
 
 /* Quality. */
@@ -581,7 +731,8 @@
     row-gap: 1.4rem;
   }
 
-  .search-visibility-grid,
+  .masthead-grid,
+  .handoff-grid,
   .quality-grid,
   .install-columns,
   .makers-grid {
@@ -595,6 +746,24 @@
 
   .chapter-head .eyebrow {
     padding-top: 0;
+  }
+}
+
+@media (max-width: 1000px) {
+  .masthead-plate {
+    max-width: 40rem;
+    margin-inline: auto;
+  }
+
+  .flow-steps {
+    grid-template-columns: 1fr;
+    gap: 2.2rem;
+  }
+
+  .flow-step + .flow-step::before {
+    content: "↓";
+    top: -1.85rem;
+    left: 1.6rem;
   }
 }
 
@@ -647,6 +816,15 @@
 }
 
 @media (max-width: 560px) {
+  .handoff-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .handoff-arrow {
+    justify-self: center;
+    transform: rotate(90deg);
+  }
+
   .installer-tabs [role="tab"] {
     flex: 1;
     padding-inline: 0.5rem;

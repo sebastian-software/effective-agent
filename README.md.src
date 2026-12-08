@@ -3,38 +3,51 @@
 <!-- mdtheme:badges:start -->
 <!-- mdtheme:badges:end -->
 
-**Eight practical skills for AI agents, from product decisions to software
-delivery, growth, image, and video workflows.**
+**Show your agent what good work looks like.**
 
-Install the skills your work needs. Each skill combines a short entry point
-with focused references to help your agent make decisions, avoid common
-mistakes, and verify its work.
+Effective Agent is a set of eight open-source Agent Skills for Claude Code,
+Codex, and other agents. Each guide covers one discipline and gives your agent
+its decisions, common mistakes, and checks: for the product call, the code, the
+review, and the launch.
 
-**[Explore the collection →](https://effective-agent.dev/)**
-Use cases, example prompts, strengths, and the full scope live on the homepage.
+```sh
+npx skills add sebastian-software/effective-agent --all
+```
 
-## What's Included
+**[See how the guides work →](https://effective-agent.dev/)**
 
-| Skill | Use it for |
+## Why These Guides
+
+- **Focused context.** A short entry point matches each request to a route and
+  loads only the references that route names.
+- **Clear handoffs.** Each guide owns one discipline and names the guide that
+  takes over next.
+- **Defined behavior.** Written scenarios describe what a good answer does.
+  Routing cases, a reference audit, and link checks keep the guides current.
+- **Yours to inspect.** Plain Markdown under MIT or Apache-2.0.
+
+## The Guides
+
+| Guide | Use it for |
 | --- | --- |
 | [`effective-product`](https://effective-agent.dev/skills/effective-product/) | Research, product strategy and design, pricing, and naming |
 | [`effective-web`](https://effective-agent.dev/skills/effective-web/) | Browser experiences: UI, React, CSS, accessibility, performance, and testing |
 | [`effective-engineering`](https://effective-agent.dev/skills/effective-engineering/) | Architecture, APIs, data systems, Rust, backend TypeScript, and focused tests |
 | [`effective-delivery`](https://effective-agent.dev/skills/effective-delivery/) | Repository improvements, PR reviews, dependencies, technical docs, and team delivery |
-| [`effective-writing`](https://effective-agent.dev/skills/effective-writing/) | Articles, essays, editing, technical concepts, team communication, and locale typography |
 | [`effective-marketing`](https://effective-agent.dev/skills/effective-marketing/) | Positioning, commercial copy, conversion, launches, social content, sales, and CRM |
-| [`effective-image`](https://effective-agent.dev/skills/effective-image/) | Photo editing and photoreal generation; natural business portrait retouch, cleanup and composites, and AI scenes that look like real photographs |
+| [`effective-writing`](https://effective-agent.dev/skills/effective-writing/) | Articles, technical concepts, team communication, and locale typography in English and German |
+| [`effective-image`](https://effective-agent.dev/skills/effective-image/) | Natural portrait retouch, cleanup and composites, and AI scenes that look like real photographs |
 | [`effective-video`](https://effective-agent.dev/skills/effective-video/) | Product films in code: Remotion picture, synthetic voiceover, original score, mix, and streaming delivery |
 
-Optional [instruction packs](https://effective-agent.dev/#install)
-add standing guidance for request completion, documentation accuracy, and
-automatic Conversational Register routing for team communication. Enable them separately;
-every skill works without them.
+Optional [instruction packs](https://effective-agent.dev/#install) add standing
+guidance for request completion, documentation accuracy, and automatic
+Conversational Register routing for team communication. Every guide works
+without them.
 
 ## Installation
 
-With Node.js installed and an agent that supports Agent Skills, add the skill
-for your next task. For example, use `effective-web` for frontend work:
+With Node.js installed and an agent that supports Agent Skills, install the
+full set with the command above, or add only the guide your next task needs:
 
 ```sh
 npx skills add sebastian-software/effective-agent --skill effective-web
@@ -45,13 +58,13 @@ Then ask your agent for an outcome:
 > Audit this dashboard, fix the highest-impact accessibility and responsive
 > issues, and verify the result.
 
-Replace `effective-web` with any skill from the table. Omit `--skill effective-web`
-to choose interactively, or use `--all` to install the collection.
+Replace `effective-web` with any guide from the table, or omit `--skill` to
+choose interactively.
 
-See [installation options](https://effective-agent.dev/#install) or the
-[DALO setup guide](docs/dalo.md) for pinned selections, multiple agent targets,
-and optional instruction packs. For older skill names, see the
-[migration guide](MIGRATION.md).
+For pinned versions, several agent targets, and the optional instruction
+packs, use the [DALO setup guide](docs/dalo.md) or the
+[installation options](https://effective-agent.dev/#install). For older skill
+names, see the [migration guide](MIGRATION.md).
 
 ## Contributing
 
