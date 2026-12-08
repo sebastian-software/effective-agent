@@ -3,13 +3,16 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 // Self-contained SVGs in the Field Guide palette: opaque ivory substrates, system sans-serif lettering,
-// and unchanged provider paths. No external fonts, images, scripts, or filters.
+// and unchanged provider artwork. No external fonts, images, scripts, or filters; the Gemini sparkle
+// keeps the inline raster fill of Google's original asset.
 const assets = resolve(dirname(fileURLToPath(import.meta.url)), "../site/assets");
 const models = [
-  { file: "gpt-6", label: "GPT-6", provider: "openai-blossom", size: 68,
-    icon: { x: 162, y: 103, width: 156, height: 156 } },
-  { file: "opus-5-5", label: "Opus 5.5", provider: "claude-spark", size: 57,
+  { file: "claude", label: "Claude", provider: "claude-spark", size: 66,
     icon: { x: 189, y: 130, width: 102, height: 102 } },
+  { file: "codex", label: "Codex", provider: "openai-blossom", size: 68,
+    icon: { x: 162, y: 103, width: 156, height: 156 } },
+  { file: "gemini", label: "Gemini", provider: "gemini-sparkle", size: 64,
+    icon: { x: 183, y: 124, width: 114, height: 114 } },
 ];
 
 const ticks = Array.from({ length: 60 }, (_, index) =>
@@ -46,4 +49,4 @@ ${ticks}
 `;
   await writeFile(resolve(assets, `seals/${model.file}.svg`), svg);
 }
-console.log("Rendered GPT-6 and Opus 5.5 model seals.");
+console.log(`Rendered ${models.map((model) => model.label).join(", ")} model seals.`);
