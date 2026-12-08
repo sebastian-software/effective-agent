@@ -108,7 +108,10 @@ If reused, provide the applicable attribution on the surface where they appear.
 ## Desk illustration
 
 `illustrations/field-guide-desk.png` is original Imagegen artwork with a transparent
-background: a technical workspace on a wide oak desk that fades out to the left.
+background: a technical workspace on a wide oak desk that runs off both edges.
+The homepage fades the desk out under the masthead copy with a CSS mask, so the
+artwork itself stays solid. `illustrations/field-guide-desk-compact.png` is a
+crop of the same artwork around the objects for phones, shown without a fade.
 The few guides on the desk do not encode the collection size or assign one
 volume per skill. Screen content and diagrams are decorative; readable names,
 inventory, and claims stay in HTML.

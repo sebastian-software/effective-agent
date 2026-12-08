@@ -64,13 +64,13 @@ try {
     .eyebrow{margin:55px 0 18px;font-size:13px;letter-spacing:2px;color:#2d5f96}
     h1{position:relative;z-index:1;font:500 60px/1.06 "Sebastian Slab",Georgia,serif;letter-spacing:-2px;margin:0;max-width:560px}
     .intro{position:relative;z-index:1;font-size:20px;line-height:1.5;max-width:430px;color:#536173;margin:24px 0}
-    .art{position:absolute;right:-12px;top:140px;width:640px;height:auto}
+    .art{position:absolute;right:-12px;top:150px;width:660px;height:auto;-webkit-mask-image:linear-gradient(to right,transparent 4%,rgb(0 0 0/35%) 16%,rgb(0 0 0/80%) 26%,#000 34%);mask-image:linear-gradient(to right,transparent 4%,rgb(0 0 0/35%) 16%,rgb(0 0 0/80%) 26%,#000 34%)}
     footer{position:absolute;bottom:34px;left:60px;right:60px;padding-top:20px;border-top:1px solid #d3dae3;color:#1e2a3a;font-size:18px}
   </style><main><header><img src="${icon}" alt=""><div class="brand">Effective Agent</div></header>
   <p class="eyebrow">OPEN-SOURCE AGENT SKILLS</p>
   <h1>Show your agent what good work looks like.</h1>
   <p class="intro">Eight field guides for Claude Code, Codex, and Gemini CLI.</p>
-  <img class="art" src="${hero}" alt="An illustrated collection of field guides">
+  <img class="art" src="${hero}" alt="A technical workspace on an oak desk">
   <footer>effective-agent.dev</footer></main></html>`);
   await page.locator("img").evaluateAll((images) => Promise.all(images.map((image) => image.decode())));
   await page.evaluate(() => document.fonts.ready);
