@@ -5,8 +5,9 @@
 **Make the thinking clear. Keep the voice yours.**
 
 Effective Writing turns supplied ideas and evidence into prose a particular
-reader can use. It works at article length in German and American English, at
-team-message length, and down to the punctuation a locale expects. Structure,
+reader can use. It works on articles and technical concepts in German and
+American English, on team messages, and down to the punctuation a locale
+expects. Structure,
 facts, qualifications, and the author’s voice stay connected through the edit,
 and a claim the material only asserts is never passed off as checked.
 
