@@ -21,7 +21,7 @@ Write the smallest useful frame before proposing a structure:
 | Outcome | User or business outcome, critical flows, and failure impact |
 | Constraints | Existing contracts, data residency, budget, deadline, team skills, supported platforms, and accepted ADRs |
 | Quality attributes | Concrete scenarios for latency, availability, recovery, consistency, throughput, security, privacy, operability, and changeability |
-| Current shape | Entry points, deployable units, dependencies, data stores, external systems, and ownership |
+| Current shape | Entry points, deployable units, process boundaries (shared, separate, or undecided), dependencies, data stores, external systems, and ownership |
 | Unknowns | Missing load, incident, cost, compliance, or ownership evidence that could change the recommendation |
 
 Phrase quality attributes as observable scenarios. Prefer “a payment submission
