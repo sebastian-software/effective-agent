@@ -26,7 +26,7 @@ Keep: at most one small muted coral accent; no aged, yellowed, or antique look; 
 Output: 1536 x 1024 PNG with a real transparent alpha background, no vignette, no rectangular backdrop.
 
 
-Step 3 (edit of the chosen step 2 result; the shipped asset)
+Step 3 (edit of the chosen step 2 result)
 
 Use case: precise-object-edit. Edit the provided Effective Agent hero illustration, a calm technical workspace drawn in fine ink linework with clean watercolor washes on a wooden desk. Keep that style, the three-quarter view, the laptop with terminal and code as minute line texture, the three slim field-guide notebooks at the back left, the open notebook with a checklist and a small wireframe, the mechanical pencil, the engineering grid sheet with the simple architecture diagram, and the cool slate, powder blue, and silver palette of the objects.
 
@@ -39,3 +39,12 @@ Requested changes:
 Keep the arrangement calm with clear space between objects; do not add other objects. At most one small muted coral accent. All screen and paper text stays minute illegible texture. No logos, brand names, named skills, numbered volumes, or large titles.
 
 Output: 1536 x 1024 PNG with a real transparent alpha background above and around the desk, no vignette, no rectangular backdrop.
+
+
+Step 4 (edit of the step 3 result; both shipped crops come from this image)
+
+Use case: precise-object-edit. Edit the provided Effective Agent hero illustration. Keep every object exactly as it is, in the same position, size, and style: the laptop, the three field guides, the open notebook, the pencil, the grid sheet, the phone, and the mug, and keep the warm oak wood tone and grain.
+
+Requested change: the oak desk must run fully opaque off BOTH the left and the right image edges, as one continuous surface with a straight back edge and a straight front edge across the whole width. Remove the soft fade on the left completely; the wood stays solid and evenly lit all the way to the left edge. Remove any orange haze, glow, or blur above or beside the desk. Everything above the desk's back edge and below its front edge is fully transparent with a clean edge.
+
+Output: 1536 x 1024 PNG with a real transparent alpha background around the desk, no vignette, no rectangular backdrop.

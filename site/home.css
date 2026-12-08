@@ -75,7 +75,8 @@
   font-size: 0.95rem;
 }
 
-/* The desk runs off the right edge and fades out under the copy column. */
+/* The desk runs off the right edge and fades out under the copy column.
+   The fade is a mask, so the artwork itself keeps a solid desk. */
 .masthead-copy {
   position: relative;
   z-index: 1;
@@ -90,7 +91,7 @@
   justify-self: end;
   align-self: end;
   width: min(61vw, 920px);
-  margin: 0 calc((100vw - var(--shell)) / -2) -2rem 0;
+  margin: 0 calc((100vw - var(--shell)) / -2) 1rem 0;
   pointer-events: none;
 }
 
@@ -98,6 +99,8 @@
   display: block;
   width: 100%;
   height: auto;
+  -webkit-mask-image: linear-gradient(to right, transparent 4%, rgb(0 0 0 / 35%) 16%, rgb(0 0 0 / 80%) 26%, #000 34%);
+  mask-image: linear-gradient(to right, transparent 4%, rgb(0 0 0 / 35%) 16%, rgb(0 0 0 / 80%) 26%, #000 34%);
 }
 
 /* Installer: tabbed commands for the full set, one skill, and DALO. */
@@ -772,13 +775,12 @@
     grid-row: auto;
     justify-self: stretch;
     width: auto;
-    margin: 0 calc((100vw - var(--shell)) / -2) -1rem 0;
+    margin: 0 calc((100vw - var(--shell)) / -2) -1rem;
   }
 
   .masthead-plate img {
-    aspect-ratio: 7 / 5;
-    object-fit: cover;
-    object-position: right bottom;
+    -webkit-mask-image: none;
+    mask-image: none;
   }
 
   .flow-steps {
