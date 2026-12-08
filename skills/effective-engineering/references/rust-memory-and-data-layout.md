@@ -21,7 +21,7 @@ compiler profiles see [Performance and profiling](rust-performance-and-memory.md
 - [Binary size and build artifacts](#binary-size-and-build-artifacts)
 - [Safety, portability, and review](#safety-portability-and-review)
 - [Diagnostic checklist](#diagnostic-checklist)
-- [Sources and currency](#sources-and-currency)
+- [Currency](#currency)
 
 ## Working contract: measure, then lay out
 
@@ -366,18 +366,9 @@ document the release step. [min-sized-rust – Compressing](https://github.com/j
 - Are unsafe, FFI, and CPU-feature contracts and fallbacks documented and
   tested?
 
-## Sources and currency
+## Currency
 
-Use the [Rust Reference](https://doc.rust-lang.org/stable/reference/type-layout.html)
-for layout guarantees and the [Rustonomicon](https://doc.rust-lang.org/stable/nomicon/)
-for unsafe foundations. The [Rust Performance Book](https://nnethercote.github.io/perf-book/)
-provides practice-oriented heuristics on allocations, type sizes, standard
-containers, and hashing. Complement it with
-[Data-Oriented Design in Rust](https://jamesmcm.github.io/blog/intro-dod/) for
-data-layout questions, [DHAT-rs](https://docs.rs/dhat/latest/dhat/) for heap
-regressions, and [min-sized-rust](https://github.com/johnthagen/min-sized-rust)
-for binary-size questions.
-
-Verify all CLI flags, crate versions, and platform assumptions against the
-current toolchain. Numbers and thresholds from blog posts are starting points
-for measurements, not stable Rust guarantees.
+The [Rust Reference](https://doc.rust-lang.org/stable/reference/type-layout.html)
+defines layout guarantees. Verify CLI flags, crate versions, and platform
+assumptions against the current toolchain. Numbers and thresholds from blog
+posts are starting points for measurements, not stable Rust guarantees.

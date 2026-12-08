@@ -138,8 +138,3 @@ Ordinary print styling does not require this diagnostic path.
 5. **Native Firefox:** use its print-to-PDF path too when cross-engine physical
    parity is a requirement, then compare vector measurements and pagination.
 6. **Actual printers** — laser and inkjet render differently.
-
-## Production Sources
-
-- [CSS Values and Units Level 4: absolute lengths and resolution units](https://www.w3.org/TR/css-values-4/#absolute-lengths) — CSS reference units, including `px`, `pt`, and `dpi`
-- [CSS Paged Media Module Level 3](https://www.w3.org/TR/css-page-3/) — page-based media rules and the `@page` model

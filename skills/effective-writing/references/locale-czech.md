@@ -32,9 +32,3 @@ whether it belongs to the quotation or the surrounding Czech sentence.
 - Preserve Czech diacritics and capitalization.
 - Use `cs-CZ` locale APIs for numbers, Czech koruna, percentages, dates, times,
   units, lists, collation, and plurals.
-
-## Sources
-
-- [Czech Language Institute: quotation marks](https://prirucka.ujc.cas.cz/?id=162)
-- [Czech Language Institute: dash](https://prirucka.ujc.cas.cz/?id=165)
-- [Internetová jazyková příručka](https://prirucka.ujc.cas.cz/)

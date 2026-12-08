@@ -30,8 +30,3 @@ not mix high quotes, guillemets, and straight ASCII quotes arbitrarily.
 Apply Italian punctuation to `it-CH`, but use the Swiss locale for regional
 numbers, currency, dates, and time. Do not copy German- or French-Swiss quote
 rules into Italian text without a publisher requirement.
-
-## Sources
-
-- [Accademia della Crusca: punctuation](https://accademiadellacrusca.it/it/consulenza/la-punteggiatura/143)
-- [Unicode CLDR: delimiters](https://cldr.unicode.org/translation/core-data/characters)

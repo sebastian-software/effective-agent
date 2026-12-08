@@ -23,10 +23,3 @@ according to whether it belongs to the quotation or the surrounding sentence.
 - Keep numbers with adjacent units and symbols when required by the output.
 - Delegate numbers, Swedish kronor, dates, times, units, and lists to `sv-SE`
   locale APIs.
-
-## Sources
-
-- [Institutet för språk och folkminnen: Snabba skrivregler](https://www.isof.se/utforska/publikationer/publikationer/2024-01-22-snabba-skrivregler) (publication landing page; the rules are in the print/PDF edition)
-- [Språkrådet Frågelådan: citattecken](https://frageladan.isof.se/faqs/23562)
-- [Språkrådet: Myndigheternas skrivregler](https://www.isof.se/utforska/publikationer/publikationer/2014-01-01-myndigheternas-skrivregler)
-- [Unicode CLDR: delimiters](https://cldr.unicode.org/translation/core-data/characters)

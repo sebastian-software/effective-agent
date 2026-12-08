@@ -4,8 +4,10 @@ Safari/WebKit can enlarge a **narrow** fixed-format document even when the
 native dialog shows the expected paper and 100% scale. Do not diagnose that
 result as a font-size, paper-size, or `@page` margin error before measuring it:
 WebKit retains a legacy automatic print-scale heuristic for narrow layouts.
-Its current source retains a 1.25 minimum print shrink factor; the resulting
-automatic scale still depends on the content width and printable area.
+Its
+[current source](https://github.com/WebKit/WebKit/blob/main/Source/WebCore/page/PrintContext.h#L93-L104)
+retains a 1.25 minimum print shrink factor; the resulting automatic scale
+still depends on the content width and printable area.
 
 Keep these independent layers separate:
 
@@ -65,11 +67,3 @@ settings. Measure a known vector length; a raster screenshot cannot separate
 content scaling from display scaling. Compare native Firefox output when
 cross-engine physical parity is required. Chromium PDF generation does not
 emulate Safari printing.
-
-## Production Sources
-
-- [CSS Values and Units Level 4: absolute lengths and resolution units](https://www.w3.org/TR/css-values-4/#absolute-lengths) — CSS reference units, including `px`, `pt`, and `dpi`
-- [CSS Paged Media Module Level 3](https://www.w3.org/TR/css-page-3/) — page-based media rules and the `@page` model
-- [WebKit print shrink factors](https://github.com/WebKit/WebKit/blob/main/Source/WebCore/page/PrintContext.h#L93-L104) and [automatic-scale calculation](https://github.com/WebKit/WebKit/blob/main/Source/WebCore/page/PrintContext.cpp#L218-L253) — current legacy layout and scale behavior
-- [WebKit bug 29042](https://bugs.webkit.org/show_bug.cgi?id=29042) — historical request for predictable custom print shrink factors
-- [Chromium's inherited-heuristic correction](https://chromium.googlesource.com/chromium/src/+/f6529c7990744370869e4ab2794caae6c46ba044%5E%21/) — 96px/72pt conversion and replacement of the old 1.25 factor

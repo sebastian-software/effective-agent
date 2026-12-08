@@ -31,9 +31,3 @@ Follow the Croatian source convention for adjacent punctuation:
   requires one.
 - Delegate numbers, euro, percentages, dates, times, units, lists, collation,
   and plurals to `hr-HR` locale APIs.
-
-## Sources
-
-- [Institut za hrvatski jezik: official orthography guidance](https://matura.ihjj.hr/)
-- [Hrvatski pravopis](https://pravopis.hr/)
-- [Unicode CLDR: locale data](https://cldr.unicode.org/)

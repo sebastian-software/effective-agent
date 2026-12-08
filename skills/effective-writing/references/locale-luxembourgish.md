@@ -17,12 +17,8 @@ Luxembourg is multilingual.
 - Format dates, times, numbers, currency, and units with `lb-LU`, not `de-LU`
   or `fr-LU`.
 
-The official rulebook covers punctuation as part of Luxembourgish orthography.
+The
+[official Luxembourgish orthography](https://portal.education.lu/Portals/79/Documents/WEB_LetzOrtho_Oplo6_v01.pdf)
+covers punctuation as part of the spelling rules.
 When a specialized publishing question is not covered here, consult it rather
 than borrowing a neighboring language's convention.
-
-## Sources
-
-- [Zenter fir d’Lëtzebuerger Sprooch](https://portal.education.lu/zls)
-- [Official Luxembourgish orthography](https://portal.education.lu/Portals/79/Documents/WEB_LetzOrtho_Oplo6_v01.pdf)
-- [Lëtzebuerger Online Dictionnaire](https://lod.lu/)

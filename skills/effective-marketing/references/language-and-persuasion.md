@@ -266,13 +266,3 @@ Before returning profile copy, check:
   traceable to their originals, and free of known reuse restrictions?
 - Does the profile show personality and boundaries where they improve trust?
 - Would a reader remember at least one clear reason to hire this consultant?
-
-## Source Notes
-
-Supporting public guidance:
-
-- Digital.gov / PlainLanguage.gov, "Plain language guide series" - https://digital.gov/guides/plain-language
-- Purdue OWL, "Resume Workshop" - https://owl.purdue.edu/owl/job_search_writing/resumes_and_vitas/resume_workshop/index.html
-- Harvard FAS Mignone Center for Career Success, "Create a Strong Resume" - https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/
-- Guardian, "How to persuade people (hint: not by telling them they're stupid)" - https://www.theguardian.com/business-to-business/2018/mar/09/how-to-persuade-people-hint-not-by-telling-them-theyre-stupid
-- Local skill: `effective-writing`

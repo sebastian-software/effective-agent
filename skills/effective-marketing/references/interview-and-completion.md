@@ -149,8 +149,10 @@ from **Referenzen**. The latter often means people a buyer may contact. Use
 `Stimmen aus der Zusammenarbeit` for attributed quotes in a consultant profile
 and reserve `Referenzen` or `Referenzkontakte` for contactable people.
 
-At last review (2026-07-24), LinkedIn stated that received recommendations are
-fully visible only to signed-in first-, second-, and third-degree connections.
+At last review (2026-07-24),
+[LinkedIn stated](https://www.linkedin.com/help/linkedin/answer/a544830) that
+received recommendations are fully visible only to signed-in first-, second-,
+and third-degree connections.
 A public profile shows the number of recommenders and at most two received
 recommendations. Do not rely on a LinkedIn link as the only proof layer.
 
@@ -198,8 +200,10 @@ With a large collection, create one record per recommendation:
   appendix, or source-only
 - **Last verified**
 
-LinkedIn's account-data download can include received recommendations with
-name, associated company, description, and published date; check the current
+LinkedIn's
+[account-data download](https://www.linkedin.com/help/linkedin/answer/a1339364)
+can include received recommendations with name, associated company,
+description, and published date; check the current
 export before relying on that field set. Prefer that export or
 user-supplied copies for inventory work; do not scrape profiles.
 
@@ -346,16 +350,3 @@ Return:
 - Do not scrape LinkedIn; work from user-provided material or account exports.
 
 The best interview mode feels like a senior editor helping the user remember and organize the evidence they already have.
-
-## Source Notes
-
-- LinkedIn Help,
-  [visibility of recommendations](https://www.linkedin.com/help/linkedin/answer/a544830),
-  [hide and unhide recommendations](https://www.linkedin.com/help/linkedin/answer/a542730),
-  [recommend someone](https://www.linkedin.com/help/linkedin/answer/a543723),
-  [download account data](https://www.linkedin.com/help/linkedin/answer/a1339364),
-  and [public profile visibility](https://www.linkedin.com/help/linkedin/answer/a518980)
-- Chicago Manual of Style,
-  [acknowledging one's own translation](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/Documentation/faq0174.html)
-- MLA Style Center,
-  [local attribution for quoted material](https://style.mla.org/quotation-in-title-or-heading/)

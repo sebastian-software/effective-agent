@@ -16,7 +16,7 @@ The strongest sources converge on the same point: a consulting profile is not a 
 - PrepLounge distinguishes traditional CVs from consulting CVs: the former list responsibilities, while the latter prove fit through results, impact, strategic thinking, and value creation. It recommends making top achievements easy to see and writing bullets in a result/action/metric pattern where possible.
 - Europass represents the institutional EU baseline: CVs should be tailored to the specific opportunity, highlight matching skills and experiences, avoid a full detailed history, stay readable, use strong verbs, and usually preserve reverse chronology. Europass also treats a profile as a structured repository from which tailored CVs can be generated in many EU languages.
 - LinkedIn frames the profile as a professional landing page and personal storyboard rather than a static CV. Its own guidance emphasizes a custom headline, short About section, relevant experience, skills, recommendations, media samples, public URL, and ongoing activity.
-- LinkedIn supports profiles in multiple languages. Whether each language version is maintained manually or translated automatically changes over time; verify current behavior before planning multilingual upkeep. LinkedIn shows viewers the profile language that matches their interface when that language exists; verify current behavior in LinkedIn Help.
+- LinkedIn supports profiles in multiple languages. Whether each language version is maintained manually or translated automatically changes over time; verify current behavior before planning multilingual upkeep. LinkedIn shows viewers the profile language that matches their interface when that language exists; verify current behavior in [LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a541878).
 - Public career-advice sources for LinkedIn converge on a similar pattern: make the headline descriptive, keep the summary concise, add external proof/media, prioritize visible skills, request recommendations, consider multilingual profiles, and post selectively to show perspective.
 - German, Austrian, and Swiss university and public-employment guidance converges on relevance, clear hierarchy, concrete language, reverse chronology for formal CVs, and evidence for claimed skills. It does not converge on one universal "DACH CV": page length, references, personal data, and photo conventions differ by country and channel.
 - The University of Cologne, ETH Zurich, and the University of Graz all treat the application as an argument for fit rather than a complete archive. Their guides support inventorying capabilities, analyzing the target opportunity, promoting relevant proof, and letting the intended reader's decision determine section order and detail.
@@ -245,7 +245,7 @@ Generate channel-specific outputs from that model:
 - LinkedIn headline/About/experience snippets
 - XING or marketplace snippets
 
-For LinkedIn automation, assume caution. At last review (2026-07-22), official LinkedIn APIs supported authenticated member actions such as sharing posts (the `w_member_social` scope); scope names and availability shift frequently, and profile editing is a different capability. Re-check both against the current official API and terms before building anything that writes directly to a profile. A safer first version is "generate suggested diffs and copy-ready snippets" rather than unattended profile updates.
+For LinkedIn automation, assume caution. At last review (2026-07-22), [official LinkedIn APIs](https://learn.microsoft.com/en-us/linkedin/consumer/integrations/self-serve/share-on-linkedin) supported authenticated member actions such as sharing posts (the `w_member_social` scope); scope names and availability shift frequently, and profile editing is a different capability. Re-check both against the current official API and terms before building anything that writes directly to a profile. A safer first version is "generate suggested diffs and copy-ready snippets" rather than unattended profile updates.
 
 ## Project Prominence Model
 
@@ -380,34 +380,3 @@ Check whether the profile:
 - uses LinkedIn recommendations and references as proof/perception signals rather than dumping long testimonials into the profile
 - removes weak, generic, or duplicate bullets
 - flags claims that need permission or fact-checking
-
-## Source Notes
-
-Sources consulted for this reference:
-
-- Management Consulted, "Consulting Resume: Complete Guide (2026)" - https://managementconsulted.com/consulting-resume/
-- IGotAnOffer, "Consulting Resume Guide (REAL McKinsey, BCG, Bain examples)" - https://igotanoffer.com/blogs/mckinsey-case-interview-blog/consulting-resume
-- McKinsey Careers, "Interviewing at McKinsey" - https://www.mckinsey.com/careers/interviewing
-- Harvard FAS Mignone Center for Career Success, "Harvard College Guide to Creating a Strong Resume" - https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/
-- University of Cologne Career Service, "Guide für deinen Lebenslauf" (2025) - https://career.phil-fak.uni-koeln.de/sites/career_service/Guides/Guide_Lebenslauf_012025_CS_PhilFakUzK.pdf
-- Technical University of Munich, "Present Your Skills" / Career Guide preview - https://www.community.tum.de/wp-content/uploads/2023/01/TUM_2209_career_guide_PREVIEW.pdf
-- University of Graz Career Center, "Bewerbungsleitfaden 2026/27" - https://static.uni-graz.at/fileadmin/_files/_administrative_sites/_careercenter/Karriere_Guide_und_Bewerbungsvorlagen/2026/Bewerbungsleitfaden_CareerCenter_2026-27_NR2.pdf
-- Austrian Public Employment Service (AMS), "Ansprechender Lebenslauf" - https://www.ams.at/arbeitsuchende/richtig-bewerben/ansprechender-lebenslauf
-- ETH Zurich Career Center, "Application Guide" - https://ethz.ch/content/dam/ethz/main/industry/career-center/Bewerbungsratgeber/2024_BRG_DE.pdf
-- work.swiss, "Bewerbungstipps" - https://www.arbeit.swiss/de/stellensuchende/bewerbungstipps
-- Make it in Germany, "Application" - https://www.make-it-in-germany.com/en/working-in-germany/job/application
-- German Federal Anti-Discrimination Agency, "Anonymised application procedures" - https://www.antidiskriminierungsstelle.de/SharedDocs/faqs/DE/Projekte_ADS/01_Was_bedeutet.html
-- Nielsen Norman Group, "F-Shaped Pattern of Reading on the Web" and "How People Read Online" - https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/ and https://www.nngroup.com/articles/how-people-read-online/
-- PrepLounge, "Your Consulting CV Guide 2026" - https://www.preplounge.com/en/blog/consulting/interview/resume
-- Europass, "Create your Europass CV" - https://europass.europa.eu/en/create-europass-cv
-- Europass, "The Europass profile" - https://europass.europa.eu/en/europass-tools/europass-profile
-- LinkedIn Help, "Create a good LinkedIn profile" - https://www.linkedin.com/help/linkedin/answer/a554351
-- LinkedIn Help, "Create or delete a profile in another language" - https://www.linkedin.com/help/linkedin/answer/a541878
-- LinkedIn Help, "Find your LinkedIn public profile URL" - https://www.linkedin.com/help/linkedin/answer/a522735
-- LinkedIn API Documentation, "LinkedIn API Overview" - https://learn.microsoft.com/en-us/linkedin/
-- LinkedIn API Documentation, "Share on LinkedIn" - https://learn.microsoft.com/en-us/linkedin/consumer/integrations/self-serve/share-on-linkedin
-- WIRED, "How to Polish Your LinkedIn Profile" - https://www.wired.com/story/how-to-polish-improve-linkedin-profile
-- Wikipedia, "Xing (Job-Plattform)" - https://de.wikipedia.org/wiki/Xing_%28Job-Plattform%29
-- Freelancermap, "Der Leitfaden zum perfekten Freelancer-Profil" (commercial practice signal) - https://www.freelancermap.de/blog/der-leitfaden-zum-perfekten-freelancer-profil/
-- Randstad Professional/GULP, "Freelancer-Profil optimieren" (commercial practice signal) - https://www.gulp.de/freelancing/wissen/freelancer-profil/optimieren-10-schritte
-- Language and persuasion sources are listed in `language-and-persuasion.md`

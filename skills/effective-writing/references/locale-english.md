@@ -39,9 +39,3 @@ currency, grouping, decimal punctuation, measurement conventions, and time.
 Treat the serial comma, title capitalization, abbreviation periods, and the
 spelling of words such as `color/colour` as house-style or language-editing
 questions rather than automatic typography corrections.
-
-## Sources
-
-- [GOV.UK style guide](https://www.gov.uk/guidance/style-guide)
-- [Government of Canada: English and French punctuation spacing](https://www.noslangues-ourlanguages.gc.ca/writing-tips-plus/spacing)
-- [Unicode CLDR: delimiters](https://cldr.unicode.org/translation/core-data/characters)
