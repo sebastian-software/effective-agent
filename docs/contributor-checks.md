@@ -116,7 +116,9 @@ still true remains review work.
 section name resolves, and that "the X section above/below" points the right
 way. It cannot tell whether a pointer's target still contains what the
 sentence promises, or whether a changed rule now contradicts another rule in
-the same skill. The reference audit covers that before a push.
+the same skill, or whether a change restates an existing rule or adds process
+machinery the skill does not call for. The reference audit covers that before
+a push.
 
 `mise run references:audit` sends the prompt in
 [reference-audit.md](reference-audit.md) to a local coding harness: `claude`

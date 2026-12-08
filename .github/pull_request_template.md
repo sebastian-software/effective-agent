@@ -4,4 +4,7 @@ See https://github.com/sebastian-software/effective-agent/blob/main/docs/contrib
 
 ## Problem and change
 
+<!-- For skill guidance: which decision does an agent get wrong today, and why
+could an existing rule not be sharpened instead? -->
+
 ## Validation

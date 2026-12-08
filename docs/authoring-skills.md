@@ -63,6 +63,28 @@ instructions for other agents, or rules that turn a review into an edit. State
 what makes an artifact sound and which misreadings to avoid; leave the method
 to the agent and the user's request.
 
+### Earn Every Addition
+
+A skill improves by getting more accurate, not by collecting one contributor's
+workflow. Before adding guidance:
+
+- Name the decision an agent gets wrong today and the case that shows it.
+  Search the skill first. When an existing rule already covers the point in
+  general form, sharpen that rule instead of adding a scoped copy.
+- Prefer a sentence in an existing bullet to a new section, and a new section
+  to a new reference.
+- Do not add a trigger that makes a step mandatory for one situation ("when a
+  concept adds X, record Y"), a recording duty, a check ladder, a checklist,
+  or a new cross-skill handoff unless a reproducible failure shows that the
+  existing guidance cannot prevent it.
+- Generalize an example from one project or stack into the rule it teaches,
+  and drop the setup.
+- When a change adds more than a few lines, say in the pull request which
+  existing text it could not reuse.
+
+A reviewer may merge a smaller distillation of a contribution and close the
+original.
+
 These principles follow [Eric Provencher's guidance on skills and prompts](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra).
 Keep them model-neutral and verify behavior on the runtimes that use the skills.
 
