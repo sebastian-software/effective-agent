@@ -188,8 +188,8 @@ sibling skills inline in runtime guidance: selective installs do not include
 sibling files. Human-facing READMEs can link between skills.
 
 After README edits, run `python3 scripts/validate-readmes.py`. Skill inventory
-changes also require matching cards/metadata in `site/index.html` and
-`python3 scripts/validate-site.py`.
+changes also require matching cards/metadata in `site/app/routes/home.tsx` and
+`python3 scripts/validate-site.py` after `npm run build --prefix site`.
 
 ## `SKILL.md` Frontmatter
 
@@ -484,9 +484,10 @@ Before merging a change:
    or update unrun output and activation scenarios for consequential changes,
    and record a fresh-session activation or with/without-skill review when
    behavior evidence is needed.
-4. When adding a skill, add its `site/index.html` card and inventory metadata.
+4. When adding a skill, add its `site/app/routes/home.tsx` card and inventory
+   metadata.
 5. Run `python3 scripts/validate-readmes.py`,
-   `python3 scripts/validate-site.py`,
+   `npm run build --prefix site`, `python3 scripts/validate-site.py`,
    `python3 scripts/validate-activation-matrix.py`, and
    `python3 -m unittest discover -s scripts/tests -p 'test_*.py'`.
 6. Run the repository's DALO CI smoke test.

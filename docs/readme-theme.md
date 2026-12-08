@@ -5,11 +5,16 @@ installation example, and links for users and contributors. The homepage owns
 detailed use cases, positioning, and inventory counts; `docs/dalo.md` owns the
 managed setup guide. Link to these owners instead of repeating their content.
 
-Each `site/skills/<skill>/index.html` owns that discipline's human-facing
-explanation: coverage, workflow, example prompts, scope, and connections.
-Edit these static HTML pages directly; `site/skill.css` supplies their shared
-layout on top of the site's brand styles. Keep homepage skill links and
-structured data pointed at these pages. Include new pages in `site/sitemap.xml`.
+Each skill page, `site/app/routes/skills/<skill>.tsx`, owns that discipline's
+human-facing explanation: coverage, workflow, example prompts, scope, and
+connections. The route holds the page's copy as data; the shared
+`site/app/skills/SkillPage.tsx` template renders it, and
+`site/public/skill.css` supplies the layout on top of the site's brand styles.
+The site is built with [Ardo](https://github.com/sebastian-software/ardo): run
+`npm ci --prefix site` once, then `npm run dev --prefix site` to preview and
+`npm run build --prefix site` to write `site/build/client`. Keep homepage skill
+links and structured data pointed at these pages. Include new pages in
+`site/public/sitemap.xml`.
 
 Skill READMEs are compact repository entry points: a short introduction, a link
 to the skill's website page, installation, the agent interface, company links,

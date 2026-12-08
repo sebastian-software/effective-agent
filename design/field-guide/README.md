@@ -32,7 +32,7 @@ Generated with the built-in Imagegen tool in four steps: a new technical
 scene that used the earlier book-collection artwork only as a composition
 reference, then three targeted edits. Both shipped files are crops of the
 step 4 result. The final asset is
-[`field-guide-desk.png`](../../site/assets/illustrations/field-guide-desk.png),
+[`field-guide-desk.png`](../../site/public/assets/illustrations/field-guide-desk.png),
 a 1536 × 1024 PNG with alpha transparency.
 
 - [Technical desk prompts](technical-desk-prompt.txt)
@@ -42,12 +42,12 @@ surrounding interface to work.
 
 The SVG product marks are native vector artwork derived from the chosen
 book-and-compass concept. The Sebastian Software corporate marks remain
-unchanged. See [asset documentation](../../site/assets/README.md) for variants,
+unchanged. See [asset documentation](../../site/public/assets/README.md) for variants,
 font licensing, and repeatable favicon/social-preview rendering.
 
 ## Review surfaces
 
-- [`site/index.html`](../../site/index.html): implemented homepage.
+- [`site/app/routes/home.tsx`](../../site/app/routes/home.tsx): implemented homepage.
 - [`index.html`](index.html): identity variants and an OSS feature application.
 - All eight skill detail pages and the comparison page use the same product
   identity, typography, light/dark palettes, and simplified navigation.
