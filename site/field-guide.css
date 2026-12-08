@@ -53,10 +53,23 @@
   }
 
   .header-action {
-    border-color: var(--line-strong);
-    background: transparent;
-    color: var(--ink);
+    border-color: var(--berry);
+    background: var(--berry);
+    color: white;
     font-weight: 600;
+  }
+
+  .header-action:hover {
+    border-color: var(--berry-deep);
+    background: var(--berry-deep);
+    color: white;
+  }
+
+  /* Keep the underline continuous through the trailing arrow. */
+  .text-link {
+    display: inline-block;
+    text-decoration-line: underline;
+    text-underline-offset: 0.25em;
   }
 
   .hero {
@@ -106,9 +119,14 @@
   }
 
   .button-primary {
-    background: var(--coral-deep);
-    border-color: var(--coral-deep);
+    background: var(--berry);
+    border-color: var(--berry);
     color: white;
+  }
+
+  .button-primary:hover {
+    background: var(--berry-deep);
+    border-color: var(--berry-deep);
   }
 
   .button-secondary {
