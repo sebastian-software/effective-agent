@@ -52,20 +52,20 @@ try {
     offset += png.length;
   });
   await writeFile(resolve(root, "site/favicon.ico"), Buffer.concat([header, ...entries.map(({ png }) => png)]));
-  await writeFile(resolve(assets, "apple-touch-icon.png"), await renderIcon(180, "#f8f5ec"));
+  await writeFile(resolve(assets, "apple-touch-icon.png"), await renderIcon(180, "#f4f6f9"));
 
   await page.setViewportSize({ width: 1200, height: 630 });
   await page.setContent(`<!doctype html><html lang="en"><meta charset="utf-8"><style>
     @font-face{font-family:"Sebastian Slab";src:url("${headingFont}") format("woff2");font-weight:500;font-style:normal;font-display:swap}
-    *{box-sizing:border-box}body{margin:0;background:#f8f5ec;color:#18372b;font-family:system-ui,sans-serif}
+    *{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#1e2a3a;font-family:system-ui,sans-serif}
     main{height:630px;padding:48px 60px;position:relative;overflow:hidden}
     header{display:flex;align-items:center;gap:14px}header img{width:60px;height:60px}
     .brand{font:500 30px/1.2 "Sebastian Slab",Georgia,serif}
-    .eyebrow{margin:55px 0 18px;font-size:13px;letter-spacing:2px;color:#774021}
+    .eyebrow{margin:55px 0 18px;font-size:13px;letter-spacing:2px;color:#2d5f96}
     h1{position:relative;z-index:1;font:500 60px/1.06 "Sebastian Slab",Georgia,serif;letter-spacing:-2px;margin:0;max-width:560px}
-    .intro{position:relative;z-index:1;font-size:20px;line-height:1.5;max-width:430px;color:#4c5b50;margin:24px 0}
+    .intro{position:relative;z-index:1;font-size:20px;line-height:1.5;max-width:430px;color:#536173;margin:24px 0}
     .art{position:absolute;right:-12px;top:140px;width:640px;height:auto}
-    footer{position:absolute;bottom:34px;left:60px;right:60px;padding-top:20px;border-top:1px solid #d4d7ca;color:#18372b;font-size:18px}
+    footer{position:absolute;bottom:34px;left:60px;right:60px;padding-top:20px;border-top:1px solid #d3dae3;color:#1e2a3a;font-size:18px}
   </style><main><header><img src="${icon}" alt=""><div class="brand">Effective Agent</div></header>
   <p class="eyebrow">OPEN-SOURCE AGENT SKILLS</p>
   <h1>Show your agent what good work looks like.</h1>
