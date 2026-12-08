@@ -18,6 +18,7 @@ owners, or the preferred owner may not be installed.
 | Durable cross-functional decision | `effective-product` | Repository-native ADR lifecycle and drift control |
 | Port or compatibility migration | the porting route | Behavior contract, parity evidence, execution profile, and handoff |
 | Product, design, legal, locale, or communication concern | `effective-product`, `effective-web`, `effective-writing`, `effective-marketing`, or the matching communication owner | Domain outcome and evidence without expanding orchestration |
+| Image editing, photoreal generation, or coded product films | `effective-image` or `effective-video` | Source fidelity, timing, media verification, and explicit publication authority |
 
 The orchestrator selects and sequences owners. Each owner controls its own
 analysis, implementation guidance, evidence standard, and domain boundaries.

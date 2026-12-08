@@ -45,7 +45,7 @@ pairs first. Once a look is approved, apply it consistently to the authorized
 series while respecting indoor/outdoor lighting differences. Do not require
 another approval for each photograph.
 
-## Reusable Imagegen Prompt
+## Reusable Retouch Prompt
 
 Declare the reference role and append the photo-specific instruction after
 this prompt. Omit the Image 2 sentence when no second reference is supplied.
@@ -85,18 +85,18 @@ crisply ironed from shoulder to cuff; allow at most one soft, shallow fold at
 each inner elbow.
 ~~~
 
-## Batch Through the Images API
+## Batch Through the OpenAI Images API
 
-When built-in Imagegen returns too little resolution, or a whole folder needs
-the approved look, run `scripts/retouch_batch.py` with `OPENAI_API_KEY` set.
-It reads the prompt above, sends each original as Image 1 to the script's
-default image model (`--model` overrides it) at the largest size the script
-computes for the aspect ratio, using the limits documented for `gpt-image-2`
-(about 8.3 megapixels, partly experimental), and saves each result as
-`<source>-retouched.png` with a `.prompt.json` record of the prompt, size,
-and color reference. Rerun the same command after an interruption. It retries
-incomplete image and record pairs and skips completed photos. Use `--force`
-to redo completed photos as well.
+When the host's built-in image tool returns too little resolution, or a whole
+folder needs the approved look, you can run `scripts/retouch_batch.py` with
+`OPENAI_API_KEY` set. It reads the prompt above, sends each original as Image 1
+to the script's default OpenAI image model (`--model` overrides it) at the
+largest size the script computes for the aspect ratio (based on the documented
+`gpt-image-2` limits, up to about 8.3 megapixels, partly experimental), and
+saves each result as `<source>-retouched.png` with a `.prompt.json` record of
+the prompt, size, and color reference. Rerun the same command after an
+interruption. It retries incomplete image and record pairs and skips completed
+photos. Use `--force` to redo completed photos as well.
 Before any API call, the script rejects colliding image or prompt-record paths
 and destinations that would overwrite originals, color references, or notes,
 including path aliases. `--force` only replaces outputs; it never bypasses
@@ -124,6 +124,7 @@ dimensions and any material detail changes, following the
 curated selection should favor relaxed expressions and useful variety, not
 maximum retouch strength.
 
-If Imagegen is unavailable, preserve the prompt and explain the limitation
-rather than silently changing tools. Uploading, publication, or optimizer
-configuration remains a separate authorized task.
+If no image editing tool is available in the host, preserve the prompt and
+explain the limitation rather than silently substituting an unrelated tool or
+claiming an edit ran. Uploading, publication, or optimizer configuration remains
+a separate authorized task.

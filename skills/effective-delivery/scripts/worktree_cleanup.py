@@ -42,7 +42,7 @@ NOISE = {
     "node_modules", "target", "dist", "build", "out", "coverage", "tmp", "temp",
     ".next", ".nuxt", ".turbo", ".cache", ".parcel-cache", ".vite", ".svelte-kit",
     ".venv", "venv", "__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache",
-    ".tox", ".gradle", ".idea", ".vscode", ".DS_Store", ".claude", ".codex",
+    ".tox", ".gradle", ".idea", ".vscode", ".DS_Store", ".claude", ".codex", ".gemini",
     ".eslintcache", ".tsbuildinfo", "DerivedData", ".build", "Pods", ".terraform",
 }
 # Untracked entries that never hold work; a worktree with only these is clean.

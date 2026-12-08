@@ -7,7 +7,7 @@ balance or loudness of a film's soundtrack.
 
 "In the style of" a composer means an original piece with the same traits,
 not the composer's melodies, chord progressions quoted bar for bar, or
-recognisable motifs. Say so when a requester names a famous piece.
+recognizable motifs. Say so when a requester names a famous piece.
 
 One illustrative arc for a minimalist modern-classical promo score; derive
 instrumentation, key, and arc from the brief:
@@ -35,14 +35,14 @@ a scene's length means editing one list.
   number lands on the wrong harmony after a section changes length.
 - Split chords per half bar in every layer, strings included, or a pad sustains
   against a changing piano harmony.
-- Humanise timing and velocity by a few ticks or steps with a fixed random
+- Humanize timing and velocity by a few ticks or steps with a fixed random
   seed, so renders stay reproducible.
 - Pedal per chord. Fade the strings in with expression (CC 11) ramps instead
   of a hard entry.
 
 ## Render
 
-Render with fluidsynth from soundfonts whose licence allows the use, and record
+Render with fluidsynth from soundfonts whose license allows the use, and record
 the credit:
 
 - **Salamander Grand Piano V3 (CC BY 3.0):** attribution is required wherever
@@ -54,7 +54,7 @@ Disable fluidsynth's own reverb and chorus. Add a hall with a convolution
 reverb: a synthetic impulse response of decaying, low-passed noise with a short
 pre-delay is enough.
 
-Normalise the music by a **static** gain to its peak, with at most gentle
+Normalize the music by a **static** gain to its peak, with at most gentle
 compression. A single-pass `loudnorm` on the music flattens the arc you
 composed. Measure section loudness: the build should be clearly louder than the
 hook, by about 10 dB of mean level rather than 20.
@@ -68,7 +68,7 @@ hook, by about 10 dB of mean level rather than 20.
 - It ducks the music under the voice with sidechain compression keyed by the
   voice: a low threshold, a ratio around 8, about 40 ms attack and 500 ms
   release.
-- It normalises the whole mix with **two-pass** `loudnorm` in linear mode to
+- It normalizes the whole mix with **two-pass** `loudnorm` in linear mode to
   -16 LUFS integrated with a -1.5 dBTP ceiling, a sensible web and streaming
   target.
 
@@ -76,6 +76,6 @@ Level every take to the same speech loudness before mixing (the cue sheet does
 this). Check that speech sits about 10–12 dB above the ducked music during
 lines.
 
-You cannot hear the mix. Report measured values, such as integrated loudness,
-true peak, and section levels. Ask the requester to judge balance and tone by
-ear at the animatic checkpoint.
+Report measured values, such as integrated loudness, true peak, and section
+levels. Ask the requester to judge balance and tone by ear at the animatic
+checkpoint.

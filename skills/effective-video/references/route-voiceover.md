@@ -3,9 +3,9 @@
 Use for creating, replacing, or fixing a synthetic voiceover, including the
 pronunciation of product names.
 
-## Choose a Model by Licence First
+## Choose a Model by License First
 
-Check the licence of the **weights**, not only the code, before quality.
+Check the license of the **weights**, not only the code, before quality.
 Commercial marketing use excludes non-commercial weights even when the code is
 MIT.
 
@@ -17,10 +17,10 @@ MIT.
   It is useful on its own, and as a synthetic reference voice for Chatterbox.
 - **Exclude** weights under non-commercial terms, such as XTTS-v2 (CPML) and
   the F5-TTS checkpoints (CC BY-NC), unless the requester holds a commercial
-  licence.
+  license.
 - **Paid APIs** are an option only with the requester's own account and key.
 
-Recheck licences when choosing a newer model; this list reflects October 2026.
+Recheck licenses when choosing a newer model; this list reflects October 2026.
 
 ## Never Clone a Real Person
 
@@ -38,11 +38,12 @@ the target is a native accent, use a synthetic reference instead.
   settings. Calm keynote delivery came from about `exaggeration` 0.45,
   `cfg_weight` 0.4 and `temperature` 0.7.
 - Very short lines such as "Every version is pinned." or a single name
-  produce garbage onsets or dropped words. Merge them with a neighbouring
+  produce garbage onsets or dropped words. Merge them with a neighboring
   sentence and split the result at a pause, or regenerate with more seeds.
 - Screen every take with an ASR model (Whisper) for wrong or missing words,
-  repeated phrases, and trailing noise. Use a larger model when brand or
-  product names are involved: the small model hears "Codex" as "codecs".
+  repeated phrases, and trailing noise, and listen directly when your runtime
+  supports audio input. Use a larger model when brand or product names are
+  involved: the small model hears "Codex" as "codecs".
 - Pick takes by fit as well as correctness: pause positions that match the
   beat sheet, and a total length that fits its bars.
 - Archive the chosen takes. Generation is not reproducible bit for bit across
@@ -55,8 +56,8 @@ enforce it, spell the name phonetically in the text sent to the model (for
 example "Daylo"). Keep the correct spelling in captions and on screen.
 
 **ASR transcripts cannot verify pronunciation.** Whisper writes the same word
-as "Dalo", "Daylo" or "Dallow" regardless of the vowel spoken. Check the vowel
-acoustically instead, with
+as "Dalo", "Daylo" or "Dallow" regardless of the vowel spoken. Verify the vowel
+acoustically with
 [`scripts/pronunciation_check.py`](../scripts/pronunciation_check.py):
 
 - It tracks the second formant (F2) across the word.

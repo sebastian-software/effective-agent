@@ -122,7 +122,7 @@ a push.
 
 `mise run references:audit` sends the prompt in
 [reference-audit.md](reference-audit.md) to a local coding harness: `claude`
-when it is installed, otherwise `codex`. The harness can only read the
+when it is installed, otherwise `codex`, otherwise `gemini`. The harness can only read the
 repository. It reviews the commits being pushed (the diff against the branch's
 upstream, or against `main` for a new branch), plus the router, link targets,
 and linking files of each changed Markdown file.
@@ -135,7 +135,7 @@ and linking files of each changed Markdown file.
   blocks.
 - Results are cached per change in `.reference-audit-cache/` (ignored by Git),
   so pushing the same commits again costs nothing.
-- Choose the harness or model with `REFERENCE_AUDIT_HARNESS=claude|codex` and
+- Choose the harness or model with `REFERENCE_AUDIT_HARNESS=claude|codex|gemini` and
   `REFERENCE_AUDIT_MODEL=<model>`. `python3 scripts/reference-audit.py
   --print-prompt` shows exactly what would be sent.
 

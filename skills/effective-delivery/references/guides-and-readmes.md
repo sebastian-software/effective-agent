@@ -60,7 +60,7 @@ author's implementation context.
 ## Repository instruction files
 
 Use this section when a user explicitly asks to create, revise, or extend
-repository instruction files such as `AGENTS.md` or `CLAUDE.md`. Ordinary
+repository instruction files such as `AGENTS.md`, `CLAUDE.md`, or `GEMINI.md`. Ordinary
 implementation work does not authorize adding persistent guidance for future
 sessions.
 

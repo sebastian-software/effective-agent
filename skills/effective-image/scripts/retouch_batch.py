@@ -53,7 +53,7 @@ class Job:
 
 def load_template(route: Path = ROUTE) -> str:
     text = route.read_text(encoding="utf-8")
-    section = text.split("## Reusable Imagegen Prompt", 1)
+    section = text.split("## Reusable Retouch Prompt", 1)
     match = re.search(r"~~~text\n(.*?)\n~~~", section[1], re.DOTALL) if len(section) == 2 else None
     if match is None:
         raise SystemExit(f"No reusable prompt found in {route}")

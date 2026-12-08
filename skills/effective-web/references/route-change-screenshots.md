@@ -43,11 +43,11 @@ as an open menu or a validation error, only when the change is about that state.
 Pixel comparison at fixed coordinates, as in odiff, pixelmatch, or ImageMagick,
 suits baselines whose layout must not move. It is wrong for a change: inserted
 or removed content shifts everything below it, and the whole rest of the page
-reads as changed. Use the bundled dependency-free script instead (the path is
-relative to this skill):
+reads as changed. Use the bundled dependency-free script instead (replace
+`<skill-dir>` with this skill's directory):
 
 ```sh
-node scripts/visual-change-boxes.mjs before.png after.png --scale 2
+node <skill-dir>/scripts/visual-change-boxes.mjs before.png after.png --scale 2
 ```
 
 `--scale` is the device scale factor of the captures. The script aligns rows the

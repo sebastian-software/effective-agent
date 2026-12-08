@@ -17,8 +17,8 @@ padding the result with generic advice.
 
 Establish the repository's actual operating model before evaluating it:
 
-- Read scoped `AGENTS.md`, `CLAUDE.md`, contributing guidance, README files,
-  manifests, workspace configuration, and CI workflows.
+- Read scoped `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, contributing guidance,
+  README files, manifests, workspace configuration, and CI workflows.
 - Identify languages, frameworks, package managers, deploy targets, generated
   areas, and exact build, lint, typecheck, and test commands.
 - Read accepted ADRs and relevant product, architecture, security, design, and

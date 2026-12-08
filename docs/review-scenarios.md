@@ -19,7 +19,7 @@ grading.
 
 ## Review Cross-Discipline Routing
 
-`docs/activation-matrix.json` is the routing contract between the six
+`docs/activation-matrix.json` is the routing contract between the eight
 disciplines. Each case pairs a realistic request with the discipline that should
 own it, plus control cases that no discipline should claim. The cases preserve
 representative intents from the pre-consolidation catalog even though those old

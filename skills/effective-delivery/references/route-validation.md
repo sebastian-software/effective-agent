@@ -22,8 +22,8 @@ command proves only what that command observes.
 
 ## Workflow
 
-1. Read scoped `AGENTS.md`, `CLAUDE.md`, repository instructions, and the user's
-   requested validation boundary. Resolve the canonical repository root,
+1. Read scoped `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, repository instructions,
+   and the user's requested validation boundary. Resolve the canonical repository root,
    relevant package or workspace, changed contract, and current dirty and staged
    state before running anything.
 2. Read [Command discovery](command-discovery.md). Build a deduplicated plan

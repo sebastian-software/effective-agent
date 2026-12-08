@@ -2,7 +2,7 @@
 """Audit changed skill guidance with a local coding harness before a push.
 
 The deterministic validators check that links and named sections resolve. This
-audit asks `claude` or `codex` whether changed guidance still points at content
+audit asks `claude`, `codex`, or `gemini` whether changed guidance still points at content
 that exists and agrees with the rest of its skill. It reviews only the commits
 being pushed, caches results per change, and fails when a finding is
 high-confidence. A missing harness or a harness error never blocks a push.
@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PROMPT = ROOT / "docs" / "reference-audit.md"
 CACHE = ROOT / ".reference-audit-cache"
 SCOPE = ("skills/", "instructions/")
-HARNESSES = ("claude", "codex")
+HARNESSES = ("claude", "codex", "gemini")
 TIMEOUT_SECONDS = 900
 LINK = re.compile(r"\]\(([^)\s#]+\.md)(?:#[^)]*)?\)")
 
@@ -178,6 +178,16 @@ def harness_command(name: str, model: str | None, schema_path: Path, output_path
             "--no-session-persistence",
         ]
         return command + (["--model", model] if model else [])
+    if name == "gemini":
+        command = [
+            "gemini",
+            "--output-format", "json",
+            "--approval-mode", "plan",
+            "-p",
+            "Return only a single JSON object matching this schema with no markdown fences: "
+            + json.dumps(SCHEMA),
+        ]
+        return command + (["--model", model] if model else [])
     command = [
         "codex", "exec",
         "--sandbox", "read-only",
@@ -197,6 +207,19 @@ def parse_output(name: str, stdout: str, output_path: Path) -> dict:
                 raise HarnessError(str(envelope.get("result") or "claude reported an error"))
             result = envelope.get("structured_output")
             return result if isinstance(result, dict) else json.loads(envelope["result"])
+        if name == "gemini":
+            envelope = json.loads(stdout)
+            if envelope.get("error"):
+                error = envelope["error"]
+                detail = error.get("message") if isinstance(error, dict) else str(error)
+                raise HarnessError(str(detail or "gemini reported an error"))
+            response = envelope.get("response")
+            if isinstance(response, dict):
+                return response
+            text = str(response or "").strip()
+            if text.startswith("```"):
+                text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.DOTALL).strip()
+            return json.loads(text)
         return json.loads(output_path.read_text(encoding="utf-8"))
     except (json.JSONDecodeError, KeyError, OSError) as error:
         raise HarnessError(f"unreadable {name} output: {error}") from error
@@ -271,7 +294,7 @@ def main(argv: list[str] | None = None) -> int:
 
     harness = pick_harness(args.harness)
     if harness is None:
-        print("reference-audit: no claude or codex CLI found; skipping the audit")
+        print("reference-audit: no claude, codex, or gemini CLI found; skipping the audit")
         return 0
 
     key = hashlib.sha256(
