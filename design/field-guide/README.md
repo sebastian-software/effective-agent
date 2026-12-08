@@ -13,30 +13,30 @@ subtitle. Corporate attribution lives in the About copy and legal footer. On
 the Sebastian Software OSS site, place this mark inside the product feature and
 preserve the corporate masthead.
 
+The hero illustration shows a contemporary technical workspace on a wide oak
+desk: a laptop with code, a few slim field guides, an open notebook with a
+checklist and wireframe, an architecture sketch, a phone, a pencil, and a mug.
+The oak is the one warm element against the cool objects. The desk fades out to
+the left so the homepage can run it behind the masthead copy.
+
 The collection is intentionally open-ended. No illustration assigns a named
 volume to every current skill or depends on having exactly eight volumes.
-Tiny print, code-like passages, checklists, and diagrams make the books feel
-used. These details are decorative texture, not product instructions or content
-visitors need to read. Primary content and current inventory stay in HTML.
-
-The final desk scene replaces decorative plants and botanical drawings with
-coffee, glasses, index cards, paper clips, and technical diagrams. Books remain
-the primary subject; the compass and fountain pen keep the Field Guide theme.
+Screen and paper details are decorative texture, not product instructions or
+content visitors need to read. Primary content and current inventory stay in
+HTML.
 
 ## Asset provenance
 
-Generated with the built-in Imagegen tool using the selected board as a style
-reference, followed by targeted edits. The final asset is
+Generated with the built-in Imagegen tool in three steps: a new technical
+scene that used the earlier book-collection artwork only as a composition
+reference, then two targeted edits. The final asset is
 [`field-guide-desk.png`](../../site/assets/illustrations/field-guide-desk.png),
-a 1536 × 1024 PNG with alpha transparency. The scene uses overlapping books and incidental miniature content rather than
-a fixed set of labeled skill volumes.
+a 1536 × 1024 PNG with alpha transparency.
 
-- [Miniature typography prompt](hero-prompt.txt)
-- [Desk refinement prompt](desk-edit-prompt.txt)
+- [Technical desk prompts](technical-desk-prompt.txt)
 
-The prompts use actual skill principles as inspiration. Generated fine print
-is not a verbatim rendering of source references and does not need translation
-for the surrounding interface to work.
+Generated fine print is illegible texture and does not need translation for the
+surrounding interface to work.
 
 The SVG product marks are native vector artwork derived from the chosen
 book-and-compass concept. The Sebastian Software corporate marks remain
