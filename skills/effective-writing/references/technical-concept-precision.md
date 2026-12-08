@@ -1,7 +1,7 @@
 # Technical Concept Precision
 
 These examples apply the
-[precision pass](technical-subject-matter.md#run-a-precision-pass-on-concepts)
+[precision pass](technical-articles.md#run-a-precision-pass-on-concepts)
 to a fictional German integration concept. Every name in it is invented. Each
 "After" sentence restates a fact from the source concept below and adds none.
 The rows illustrate decisions, not a template to copy.

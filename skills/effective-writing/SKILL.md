@@ -4,13 +4,14 @@ description: >-
   Use by default whenever a task drafts or revises PR review text, approvals,
   issue comments, Slack messages, or team updates, including prose produced
   within technical workflows. The Conversational Register route (formerly
-  Metro English) owns natural team communication; the domain workflow retains technical
-  judgment and publication authority. Also draft, edit, critique, fact-check,
-  or localize German (de-DE) and American English (en-US) articles, essays,
-  explainers, features, and analysis; audit observable AI-writing patterns
+  Metro English) owns natural team communication; the domain workflow retains
+  technical judgment and publication authority. Also draft, edit, critique,
+  fact-check, or localize German (de-DE) and American English (en-US)
+  articles, essays, explainers, features, and analysis, and the text of
+  technical concepts or design proposals; audit observable AI-writing patterns
   without inferring authorship; and correct locale typography. Commercial copy
-  belongs to effective-marketing; repository documentation to
-  effective-delivery.
+  belongs to effective-marketing; design decisions to effective-engineering;
+  repository documentation to effective-delivery.
 ---
 
 # Effective Writing
@@ -74,7 +75,8 @@ route](references/route-conversational-register.md) by default, including
 first drafts created inside another workflow. An explicit rewrite or style
 request is not needed. Read the route once per conversation and reuse it. A
 workflow using the former names "Metro English" or "metro-english" selects
-this route.
+this route. A long-form technical concept addressed to teammates is not a
+short team message; it takes the Technical Articles route.
 
 ## Route by Intent
 
@@ -84,7 +86,7 @@ this route.
 | Build a narrative feature or reportage: scenes, chronology, perspective, quotations, pacing, endings | [Narrative Craft](references/route-narrative.md) |
 | Deepen analysis or opinion: insight, mechanisms, causation, numbers, counterarguments, uncertainty | [Argument and Depth](references/route-argument-and-depth.md) |
 | Write thought leadership, content marketing, editorial case studies, objections, proof, or a call to action | [Persuasive Nonfiction](references/route-persuasion.md) |
-| Write engineering blog posts, technical articles, explainers, or public technical project pages | [Technical Articles](references/route-technical-articles.md) |
+| Write or revise technical prose such as engineering blog posts, technical articles, explainers, public technical project pages, technical concepts, design proposals, or comparable technical writing | [Technical Articles](references/route-technical-articles.md) |
 | Run Minto Pyramid or MECE analysis, find the governing answer, or pressure-test the logic of a memo, proposal, or report | [Minto Pyramid](references/route-minto-pyramid.md) |
 | Line-edit for clarity, syntax, verbs, rhythm, rhetoric, tone, or length | [Line Editing](references/route-line-editing.md) |
 | Make prose less generic, or report observable AI-writing patterns without an authorship guess | [Generic Prose Audit](references/route-pattern-audit.md) |
@@ -104,8 +106,11 @@ this route.
   and explainers stay here.
 - `effective-web`: interface copy, page hierarchy, accessibility, localization
   UX, and browser implementation. Locale language conventions stay here.
-- `effective-product`: discovery, strategy, and durable communication decisions
-  recorded as ADRs.
+- `effective-product`: discovery, strategy, application-concept content and
+  review, and durable communication decisions recorded as ADRs. The wording of
+  the concept text stays here.
+- `effective-engineering`: design decisions and architecture-proposal reviews.
+  The wording of a design or proposal document stays here.
 
 Correct language without silently changing the underlying technical, legal,
 product, or documentation contract. Use controlled language only when the

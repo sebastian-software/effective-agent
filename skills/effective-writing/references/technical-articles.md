@@ -123,10 +123,11 @@ A sentence without such content gets no precision edit.
   [Revise translated prose](locale-shared-rules.md#revise-translated-prose) for
   translations.
 - Keep each claim at the evidence level its source or owning discipline
-  assigned: observed, proposed, or open. Call a point open only when the source
-  does. When the source leaves unclear whether something was decided, keep the
-  claim as written and flag a question to the author. Never supply a missing
-  mechanism, owner, or period.
+  assigned: observed, proposed, or open, as the
+  [claim ledger](editorial-evidence-and-review.md#claim-ledger) tracks them.
+  Call a point open only when the source does. When the source leaves unclear
+  whether something was decided, keep the claim as written and flag a question
+  to the author. Never supply a missing mechanism, owner, or period.
 
 The pass has no fixed template and bans no metaphor. It checks wording, not the
 product, design, or architecture behind it, and it applies in any language.
