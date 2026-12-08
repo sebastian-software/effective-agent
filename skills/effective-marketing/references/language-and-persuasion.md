@@ -36,7 +36,7 @@ supporting evidence. Remove an introductory phrase if it delays those facts.
 
 ### Plain Language
 
-Plain-language guidance emphasizes writing for the audience, organizing important information first, using familiar words, active voice, useful headings, and concise sentences. Apply that directly:
+US federal plain-language guidance (now on Digital.gov) emphasizes writing for the audience, organizing important information first, using familiar words, active voice, useful headings, and concise sentences. Apply that directly:
 
 - write for the actual buyer or reviewer, not for the consultant's self-image
 - front-load the reason this person is relevant

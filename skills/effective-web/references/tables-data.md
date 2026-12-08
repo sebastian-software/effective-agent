@@ -561,7 +561,7 @@ tbody tr:nth-child(even) {
 }
 ```
 
-**Research findings:** Empirical studies show mixed results. Zebra striping does not significantly improve speed or accuracy, but users perceive striped tables as easier to use. Striping is most beneficial for wide tables where the eye must travel far from left to right.
+**Evidence:** Jessica Enders' studies for A List Apart (2008) are mixed: a first test found no consistent gain in speed or accuracy, a larger follow-up found better accuracy on three of eight questions, and a preference survey rated single-color alternating rows most helpful. Table width was not tested, so treat the benefit for wide rows as an expectation, not a finding.
 
 **Guidelines:**
 - Use very subtle contrast (light grey on white, not bold colours)

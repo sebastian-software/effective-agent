@@ -291,7 +291,7 @@ Red + checkbox that must be selected before action can occur.
 
 ### Prefer Undo Over Confirmation Dialogs
 
-UX research shows confirmation dialogs are ineffective - users click through them automatically without reading. Undo is almost always better.
+Confirmation dialogs wear out through habituation: when they guard routine actions, users confirm automatically without reading (Nielsen Norman Group; Aza Raskin, "Never Use a Warning When You Mean Undo"). Undo is almost always better.
 
 Make undo the default for reversible destructive actions. It keeps users in
 flow, makes the result visible immediately, and gives them a real recovery path

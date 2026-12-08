@@ -33,8 +33,8 @@ one ratio or a viewport table to every text style.
 
 The interaction is real, but the exact optimum is not universal. Published
 recommendations range from roughly `1.2–1.45` for most text to `1.5–1.6` for
-long web-reading lines. Reading studies also report different outcomes by
-task, script, medium, and preference. Encode tolerances and role-specific
+long web-reading lines. Expect the best value to vary by task, script,
+medium, and reader preference. Encode tolerances and role-specific
 defaults rather than claiming one scientifically ideal table.
 
 ## Starting Ranges
