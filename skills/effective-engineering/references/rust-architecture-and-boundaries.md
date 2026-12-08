@@ -19,7 +19,6 @@ catalogue. Prefer repository evidence over generic thresholds.
 10. [Build testing and observability boundaries](#10-build-testing-and-observability-boundaries)
 11. [Design production workflows](#11-design-production-workflows)
 12. [Run the architecture review](#12-run-the-architecture-review)
-13. [Source map](#13-source-map)
 
 ## 1. Establish the architecture contract
 
@@ -845,12 +844,3 @@ convention:
 
 Keep the record stable and link it from the architecture map; do not turn the
 map into a changelog.
-
-## 13. Source map
-
-- [The Rust Programming Language](https://doc.rust-lang.org/stable/book/)
-- [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/)
-- [Rust Design Patterns](https://rust-unofficial.github.io/patterns/) and [PDF](https://rust-unofficial.github.io/patterns/rust-design-patterns.pdf)
-- [rust-analyzer Architecture](https://rust-analyzer.github.io/book/contributing/architecture.html)
-- [Large Rust Workspaces](https://matklad.github.io/2021/08/22/large-rust-workspaces.html)
-- [ARCHITECTURE.md](https://matklad.github.io/2021/02/06/ARCHITECTURE.md.html)

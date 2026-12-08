@@ -1,7 +1,8 @@
 # Polish
 
-Support `pl-PL`. Use the official Polish spelling and punctuation rules in
-force since 1 January 2026; do not reintroduce examples copied from an older
+Support `pl-PL`. Use the
+[official Polish spelling and punctuation rules](https://www.gov.pl/web/nauka/nowe-zasady-pisowni--prostsza-bardziej-spojna-ortografia)
+in force since 1 January 2026; do not reintroduce examples copied from an older
 rule set.
 
 ## Quotation marks
@@ -32,9 +33,3 @@ mark belonging to the quotation before the closing mark: `„Naprawdę?”.`
   add English possessive apostrophes.
 - Delegate numbers, złoty, percentages, dates, times, units, and plural
   selection to `pl-PL` locale APIs.
-
-## Sources
-
-- [Polish Ministry of Science: rules effective from 2026](https://www.gov.pl/web/nauka/nowe-zasady-pisowni--prostsza-bardziej-spojna-ortografia)
-- [Rada Języka Polskiego](https://rjp.pan.pl/)
-- [Polish government editorial recommendations](https://www.gov.pl/web/redakcyjne-abc/rekomendacje-jezykowe-redakcji-centralnej)

@@ -35,9 +35,3 @@ mark that requires preceding space.
 - Keep numbers with units, currency, and percent signs according to the exact
   locale's formatted output.
 - Do not hand-build dates, decimals, prices, or translated unit phrases.
-
-## Sources
-
-- [Government of Canada: English and French punctuation spacing](https://our-languages.canada.ca/en/writing-tips-plus/spacing)
-- [Office québécois de la langue française: Banque de dépannage linguistique](https://vitrinelinguistique.oqlf.gouv.qc.ca/)
-- [Unicode CLDR: delimiters](https://cldr.unicode.org/translation/core-data/characters)

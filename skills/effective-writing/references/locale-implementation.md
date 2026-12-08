@@ -87,9 +87,3 @@ Test representative values instead of snapshots copied from another locale:
 
 Record any deliberate deviation as a house-style rule close to the product,
 not as a silent override of platform locale data.
-
-## Sources
-
-- [ECMA-402: ECMAScript Internationalization API](https://tc39.es/ecma402/)
-- [Unicode Locale Data Markup Language](https://unicode.org/reports/tr35/)
-- [MDN: `lang` global attribute](https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/lang)

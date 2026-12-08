@@ -65,6 +65,9 @@ Record:
 
 Source: [Matklad, Conclusion](https://matklad.github.io/2023/04/09/can-you-trust-a-compiler-to-optimize-your-code.html#Conclusion);
 [SIMD Performance Guide, profiling](https://rust-lang.github.io/packed_simd/perf-guide/prof/profiling.html).
+The SIMD Performance Guide comes from the archived `packed_simd` project; its
+profiling, target-flag, and bounds-check guidance remains sound, but check crate
+and flag details against the current toolchain.
 
 ### 1.2 Separate codegen evidence from hardware evidence
 
@@ -636,18 +639,3 @@ Source: [Rustc Guide, parallelism](https://rustc-dev-guide.rust-lang.org/overvie
 - Is there only the intended number of thread pools?
 - Does the target provide std threading?
 - Is runtime polymorphism outside the non-dyn-compatible iterator pipeline?
-
-## Source map
-
-- [std::simd](https://doc.rust-lang.org/std/simd/index.html)
-- [portable-simd README](https://github.com/rust-lang/portable-simd)
-- [core::arch](https://doc.rust-lang.org/stable/core/arch/index.html)
-- [Matklad compiler optimization article](https://matklad.github.io/2023/04/09/can-you-trust-a-compiler-to-optimize-your-code.html)
-- [Rust SIMD Performance Guide](https://rust-lang.github.io/packed_simd/perf-guide/)
-  — published by the archived `packed_simd` project; its profiling, target
-  flag, and bounds-check guidance remains sound, but check crate and flag
-  details against the current toolchain
-- [Rust atomic memory model](https://doc.rust-lang.org/std/sync/atomic/index.html)
-- [Rayon API](https://docs.rs/rayon/latest/rayon/)
-- [Rust Compiler Development Guide](https://rustc-dev-guide.rust-lang.org/overview.html)
-- [Compiler Explorer Rust](https://rust.godbolt.org/)

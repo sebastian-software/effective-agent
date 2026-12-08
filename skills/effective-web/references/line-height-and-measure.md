@@ -13,7 +13,6 @@ one ratio or a viewport table to every text style.
 - [CSS Validity and Inheritance](#css-validity-and-inheritance)
 - [WCAG Requirements](#wcag-requirements)
 - [Verification](#verification)
-- [Sources](#sources)
 
 ## Decision Model
 
@@ -200,15 +199,3 @@ conformance requirement.
   component sits inside a wider shell, grid, sidebar, or nested container.
 - Revalidate after any font, weight, font-size, measure, language, or content
   density change.
-
-## Sources
-
-- [Tim Brown: Molten leading](https://tbrown.org/11/) - original size/leading/measure model.
-- [Oliver Schöndorfer: The ideal line length and line height](https://pimpmytype.com/line-length-line-height/) - typeface- and measure-sensitive web practice.
-- [Matthew Butterick: Line spacing](https://practicaltypography.com/line-spacing.html) and [line length](https://practicaltypography.com/line-length.html) - contrasting practical ranges.
-- [Aleksandr Hovhannisyan: Do not use a fixed line height](https://www.aleksandrhovhannisyan.com/blog/dont-use-a-fixed-line-height/) - size-aware ratios and the `ex` approximation with inheritance caveats.
-- [CSS Inline Layout Module Level 3](https://www.w3.org/TR/css3-linebox/#line-height-property) - accepted value types and inheritance behavior.
-- [CSS Values and Units Level 4](https://www.w3.org/TR/css-values-4/#calc-type-checking) - math-function type compatibility.
-- [CSS Containment Level 3](https://www.w3.org/TR/css-contain-3/#container-lengths) - container-unit resolution and fallback.
-- [WCAG 2.2 Understanding 1.4.12](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing) and [1.4.8](https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation) - actual accessibility obligations.
-- [Shaikh and Chaparro: Effects of line length on online news reading](https://doi.org/10.1177/154193120504900514) - evidence that speed, comprehension, and preference do not yield one universal optimum.

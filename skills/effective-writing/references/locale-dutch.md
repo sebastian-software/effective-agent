@@ -34,9 +34,3 @@ Do not treat Belgian Dutch as French. Apply Dutch punctuation to `nl-BE`, then
 use Belgian regional data for dates, numbers, and currency. Preserve Flemish or
 Netherlands terminology as written; vocabulary normalization is outside this
 skill.
-
-## Sources
-
-- [Taaladvies: quotation marks](https://taaladvies.net/aanhalingstekens-algemeen/)
-- [Taaladvies: spaces around punctuation and symbols](https://taaladvies.net/wel-of-geen-spaties-voor-en-na-leestekens-en-symbolen-algemeen/)
-- [Nederlandse Taalunie](https://taalunie.org/)

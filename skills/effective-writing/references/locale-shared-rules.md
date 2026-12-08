@@ -70,9 +70,3 @@ replacement over Markdown, HTML, JSX, templates, or structured data.
 - Keep user-entered values separate from their localized display strings.
 - Never parse a localized display string back into business data without a
   locale-aware parser and explicit validation.
-
-## Sources
-
-- [Unicode CLDR: delimiters](https://cldr.unicode.org/translation/core-data/characters)
-- [Unicode CLDR: number and currency patterns](https://cldr.unicode.org/translation/number-currency-formats/number-and-currency-patterns)
-- [W3C Internationalization: language declarations](https://www.w3.org/International/questions/qa-html-language-declarations)

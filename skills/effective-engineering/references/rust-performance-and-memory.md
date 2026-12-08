@@ -18,7 +18,7 @@ concrete memory layouts, containers, and binary-size details additionally read
 - [I/O, iterators, and bounds checks](#io-iterators-and-bounds-checks)
 - [Portability and safety boundaries](#portability-and-safety-boundaries)
 - [Diagnostic checklist](#diagnostic-checklist)
-- [Sources and currency](#sources-and-currency)
+- [Currency](#currency)
 
 ## Working contract and measurement workflow
 
@@ -386,17 +386,11 @@ safety proof and only after measured relevance.
 - Have `panic=abort`, `no_std`, `no_main`, `repr(packed)`, or nightly flags
   changed the safety or portability contract?
 
-## Sources and currency
+## Currency
 
-Use the [Rust Reference](https://doc.rust-lang.org/stable/reference/type-layout.html)
-for guarantees and the current [rustc codegen reference](https://doc.rust-lang.org/rustc/codegen-options/index.html).
-Treat the [Rustonomicon](https://doc.rust-lang.org/stable/nomicon/) as an
-advanced, explicitly incomplete companion; the Reference wins on conflicts.
-
-Verify version, platform, and toolchain before adopting any number or flag.
-The [Criterion book](https://criterion-rs.github.io/book/),
-[cargo-flamegraph](https://github.com/flamegraph-rs/flamegraph),
-[samply](https://github.com/mstange/samply),
-[`dhat`](https://docs.rs/dhat/latest/dhat/), and
-[min-sized-rust](https://github.com/johnthagen/min-sized-rust) keep evolving;
-current CLI and nightly details can deviate from the examples.
+The [Rust Reference](https://doc.rust-lang.org/stable/reference/type-layout.html)
+and the current [rustc codegen reference](https://doc.rust-lang.org/rustc/codegen-options/index.html)
+define guarantees; where the Rustonomicon disagrees, the Reference wins. Verify
+version, platform, and toolchain before adopting any number or flag. Profiling
+and benchmarking tools keep evolving, so current CLI and nightly details can
+deviate from the examples.

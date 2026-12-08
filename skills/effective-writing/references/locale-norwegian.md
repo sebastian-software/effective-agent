@@ -27,9 +27,3 @@ curly quotes for a quotation inside a quotation when needed.
 - Keep numeric values with adjacent units and symbols when required.
 - Format regional data with `nb-NO` or `nn-NO`; do not use a generic English or
   Danish formatter.
-
-## Sources
-
-- [Språkrådet: quotation marks](https://sprakradet.no/godt-og-korrekt-sprak/rettskriving-og-grammatikk/tegn/hermeteikn/)
-- [Språkrådet: quotation marks and adjacent punctuation](https://sprakradet.no/spraksporsmal-og-svar/anforselstegn-komma-og-punktum-rekkefolgen/)
-- [Språkrådet: comma rules](https://sprakradet.no/godt-og-korrekt-sprak/rettskriving-og-grammatikk/kommaregler/)

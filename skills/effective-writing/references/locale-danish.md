@@ -27,9 +27,3 @@ existing style unless the user requests grammatical editing.
 
 Use `da-DK` locale APIs for numbers, Danish kroner, dates, times, units, and
 lists.
-
-## Sources
-
-- [Dansk Sprognævn: the small punctuation marks](https://sproget.dk/typiske-problemer/de-smaa-tegn/)
-- [Dansk Sprognævn: creative punctuation](https://sproget.dk/typiske-problemer/kreativ-tegnsaetning/)
-- [Retskrivningsordbogen](https://ro.dsn.dk/)
