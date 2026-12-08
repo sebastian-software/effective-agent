@@ -4,3 +4,4 @@ node_modules/
 reports/
 .lycheecache
 .reference-audit-cache/
+/site/build/
