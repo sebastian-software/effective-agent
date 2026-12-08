@@ -1,12 +1,12 @@
 import { defineArdoConfig } from "ardo/config"
 
 // A hand-designed marketing site: every page brings its own markup, head tags, and CSS
-// (public/*.css), so Ardo adds no stylesheet, icons, or generated discovery files.
+// (public/*.css), so Ardo adds no icons or generated discovery files. Ardo's own stylesheet
+// still loads; public/styles.css ranks its `ardo` layer below the site's layers.
 export default defineArdoConfig({
   title: "Effective Agent",
   siteUrl: "https://effective-agent.dev",
   trailingSlash: true,
-  styles: false,
   icons: false,
   seo: {
     llms: false,

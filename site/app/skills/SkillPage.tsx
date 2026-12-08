@@ -4,7 +4,7 @@ import type { ArdoMetaDescriptor } from "ardo/runtime"
 import type { PageHandle } from "../page"
 
 const SITE = "https://effective-agent.dev"
-const ASSET_VERSION = "2026-12-08e"
+const ASSET_VERSION = "2026-12-08f"
 const SOCIAL_IMAGE_ALT =
   "Effective Agent — Show your agent what good work looks like. An illustrated collection of field guides."
 

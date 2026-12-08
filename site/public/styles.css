@@ -1,4 +1,4 @@
-@layer reset, base, layout, components, states, motion, responsive, field-guide;
+@layer ardo, reset, base, layout, components, states, motion, responsive, field-guide;
 
 @layer reset {
   *,
@@ -7,8 +7,24 @@
     box-sizing: border-box;
   }
 
+  /* Ardo's base styles sit in the lower `ardo` layer. Undo the ones the site
+     does not want: an anchor offset, a clipped body, and balanced headings. */
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: auto;
+  }
+
+  body {
+    overflow-x: visible;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    text-wrap: wrap;
   }
 
   body,

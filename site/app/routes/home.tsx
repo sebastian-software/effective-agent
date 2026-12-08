@@ -67,9 +67,9 @@ export const meta: ArdoMetaFunction = () => [
     type: "font/woff2",
     crossOrigin: "",
   },
-  { tagName: "link", rel: "stylesheet", href: "styles.css?v=2026-12-08e" },
-  { tagName: "link", rel: "stylesheet", href: "field-guide.css?v=2026-12-08e" },
-  { tagName: "link", rel: "stylesheet", href: "home.css?v=2026-12-08e" },
+  { tagName: "link", rel: "stylesheet", href: "styles.css?v=2026-12-08f" },
+  { tagName: "link", rel: "stylesheet", href: "field-guide.css?v=2026-12-08f" },
+  { tagName: "link", rel: "stylesheet", href: "home.css?v=2026-12-08f" },
   { title: "Effective Agent — Agent Skills for product, code, and launch" },
   {
     "script:ld+json": {
