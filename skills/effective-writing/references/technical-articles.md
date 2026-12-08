@@ -84,7 +84,6 @@ Extract the proposition before revising its language:
 - action or mechanism
 - object or affected surface
 - decision owner or authority
-- for a storage claim: data object, location, and retention
 - prerequisites and conditions
 - limits, versions, scale, or environment
 - result, side effect, and likely failure
@@ -92,48 +91,14 @@ Extract the proposition before revising its language:
 
 Keep qualifications next to the claim they constrain. Do not turn `can`,
 `supports`, `typically`, or `under these conditions` into an unconditional
-promise for a cleaner sentence or stronger hook.
+promise for a cleaner sentence or stronger hook. Keep a stated exclusion, such
+as what a component does not assess, as explicit as the claim it limits. When
+a metaphor or vague noun hides the actor, interface, or decision owner, name
+the one the source states; never supply one it lacks.
 
 Preserve literal code, commands, API names, configuration keys, UI labels,
 protocol names, identifiers, and quoted output. Route uncertain implementation
 details back to their technical source instead of smoothing over them.
-
-## Run a precision pass on concepts
-
-A technical concept can read fluently while hiding who acts, through which
-interface, and who decides. In a concept, a design proposal, or an article that
-describes one, mark each sentence that states a scope boundary, a request path,
-a decision, or a data lifecycle. Ask of it only the questions that matter:
-
-- Who does what, through which interface, and who decides?
-- For a storage claim: which data, where, for how long?
-
-A sentence without such content gets no precision edit.
-
-- Name the component, interface, or role that the source states but the
-  sentence hides, and keep a stated exclusion, such as what a component does
-  not assess, as explicit as the claim it limits.
-- Replace a metaphor, a vague noun, or a literal translation only when it hides
-  an actor, interface, decision, or data lifecycle. A joke, verdict, or image
-  that hides nothing stays, and so does an accurate
-  [analogy](#explain-for-the-selected-audience).
-- Keep established domain terms and abbreviations under the
-  [terminology rules](#control-terminology-without-flattening-the-prose). For
-  English calques, see [German](#german) for text written from scratch and
-  [Revise translated prose](locale-shared-rules.md#revise-translated-prose) for
-  translations.
-- Keep each claim at the evidence level its source or owning discipline
-  assigned: observed, proposed, or open. In the
-  [claim ledger](editorial-evidence-and-review.md#claim-ledger), these are a
-  documented claim (D), a proposed modality, and an unresolved claim (U).
-  Call a point open only when the source does. When the source leaves unclear
-  whether something was decided, keep the claim as written and flag a question
-  to the author. Never supply a missing mechanism, owner, or period.
-
-The pass has no fixed template and bans no metaphor. It checks wording, not the
-product, design, or architecture behind it, and it applies in any language.
-See [Technical concept precision](technical-concept-precision.md) for German
-examples.
 
 ## Control terminology without flattening the prose
 
@@ -267,10 +232,7 @@ surrounding article to retain its voice.
 ## Review an article
 
 Use these checks where the draft needs attention. For an article request,
-deliver the article itself in the publication's format. For a technical concept
-or design proposal, use steps 1-5 and 7 together with the
-[precision pass](#run-a-precision-pass-on-concepts), and apply step 6 only to
-its title and heading hierarchy.
+deliver the article itself in the publication's format.
 
 1. **Technical integrity** - Verify behavior, conditions, limits, examples, and
    comparisons against their owning sources.

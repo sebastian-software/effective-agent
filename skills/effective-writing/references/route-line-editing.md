@@ -26,6 +26,3 @@ without changing what the text claims.
   technical term when it is the most precise choice.
 - Keep the document's locale, register, and intentional voice. Do not import
   US idiom into German prose or German sentence architecture into English.
-- When the text is a technical concept, a design proposal, or an article that
-  describes one, also run the precision pass from the
-  [Technical Articles](route-technical-articles.md) route.
