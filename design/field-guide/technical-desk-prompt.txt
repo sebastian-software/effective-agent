@@ -1,0 +1,41 @@
+Step 1 (new scene; the previous book-collection artwork served only as composition and style reference)
+
+Use case: new illustration with the provided artwork as composition reference. Create the hero illustration for Effective Agent, open-source field guides that help AI coding agents do professional work. Show a contemporary technical workspace, not an antique library. Keep the reference's three-quarter view, its wide horizontal arrangement, the overlapping layered grouping, and the transparent background with feathered watercolor edges.
+
+Subject: an open laptop at the center whose screen shows a terminal and a code editor as minute line texture, with a small branching flow diagram beside it. Around it, a few slim modern field-guide notebooks with clean cloth covers and tab dividers, one open to a checklist and a wireframe sketch. Add an engineering grid sheet with a system architecture diagram of boxes and arrows, a tablet showing a UI wireframe, a few index cards and sticky notes with tiny diagrams, a mechanical pencil, a steel ruler, and a small silver compass as the one nod to the guide theme. Optional: a white mug and a pair of over-ear headphones. Books are supporting objects, not the subject; nothing looks aged, yellowed, or vintage.
+
+Style: precise technical illustration in fine ink linework with flat, clean watercolor washes; crisp edges, consistent line weight, light hatching; calm and editorial, not cartoonish, not photorealistic, no 3D render look.
+
+Palette: cool and light. Slate navy for linework and dark objects, powder and pastel blue, steel blue, soft blue-gray, light silver gray, and white. At most one small muted coral accent. No forest green, sage, terracotta, ochre, brass, gold, or tan.
+
+Text and marks: all screen and paper text is minute illegible texture. No logos, brand names, product names, named skills, numbered volumes, or large titles. The laptop has no logo.
+
+Output: 1536 x 1024 PNG with a real transparent alpha background, no vignette, no rectangular backdrop, no drop shadow box.
+
+
+Step 2 (edit of the chosen step 1 result)
+
+Use case: precise-object-edit. Edit the provided Effective Agent hero illustration, a technical workspace drawn in fine ink linework with clean watercolor washes. Keep that style, the three-quarter view, the laptop as the centerpiece, and the cool slate, powder blue, and silver palette of the objects.
+
+Requested change 1, warmth: place the whole arrangement on a section of warm oak desktop. Show honey to light-amber oak with a fine straight grain and a clean, slightly rounded front edge in the same three-quarter perspective. The oak is the only warm element; it balances the cool objects without turning the scene vintage. The desktop fades out softly at its far and side ends into transparency, with no legs, wall, or room.
+
+Requested change 2, breathing room: make the scene calmer and less crowded, with clear space between objects and around the edges. Keep only the laptop showing terminal and code as minute line texture, two or three slim field-guide notebooks standing at the back left, one open notebook in the foreground with a checklist and a small wireframe, the white mug, one engineering grid sheet with a simple architecture diagram, a mechanical pencil, and the small silver compass. Remove the tablet, the ruler, the floating flow-diagram card, and all sticky notes and loose index cards. Objects may overlap slightly, but nothing should feel stacked or cramped.
+
+Keep: at most one small muted coral accent; no aged, yellowed, or antique look; all screen and paper text as minute illegible texture; no logos, brand names, named skills, numbered volumes, or large titles; no logo on the laptop.
+
+Output: 1536 x 1024 PNG with a real transparent alpha background, no vignette, no rectangular backdrop.
+
+
+Step 3 (edit of the chosen step 2 result; the shipped asset)
+
+Use case: precise-object-edit. Edit the provided Effective Agent hero illustration, a calm technical workspace drawn in fine ink linework with clean watercolor washes on a wooden desk. Keep that style, the three-quarter view, the laptop with terminal and code as minute line texture, the three slim field-guide notebooks at the back left, the open notebook with a checklist and a small wireframe, the mechanical pencil, the engineering grid sheet with the simple architecture diagram, and the cool slate, powder blue, and silver palette of the objects.
+
+Requested changes:
+1. Move the white mug to the right side of the laptop, where a right-handed person keeps it.
+2. Remove the compass. In its place, lay a modern smartphone flat on the desk, face up, with a dark screen or a minimal interface as line texture. No logo, no brand-specific camera layout.
+3. Make the desk a wide, generous work desk instead of a small side table. Its surface spans the full width of the image: on the right it runs off the image edge; on the left it extends well beyond the objects, keeping roughly the left third of the desk empty, and fades softly into transparency over the last part so it can continue behind text on a web page. Keep the clean front edge in the same perspective across the full width. No legs, wall, or room.
+4. Use a darker, slightly warmer wood: warm medium oak with amber and cognac tones and a fine straight grain, still light enough that the cool objects stand out.
+
+Keep the arrangement calm with clear space between objects; do not add other objects. At most one small muted coral accent. All screen and paper text stays minute illegible texture. No logos, brand names, named skills, numbered volumes, or large titles.
+
+Output: 1536 x 1024 PNG with a real transparent alpha background above and around the desk, no vignette, no rectangular backdrop.
