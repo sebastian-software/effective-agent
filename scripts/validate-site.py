@@ -423,6 +423,15 @@ def ico_dimensions(path: Path) -> set[tuple[int, int]]:
     return dimensions
 
 
+# Dependency bumps do not change the published pages, so they leave the
+# sitemap lastmod alone.
+SITE_CHANGE_PATHS = [
+    "site",
+    ":(exclude)site/package.json",
+    ":(exclude)site/package-lock.json",
+]
+
+
 def expected_site_lastmod() -> str | None:
     shallow = subprocess.run(
         ["git", "rev-parse", "--is-shallow-repository"],
@@ -438,7 +447,7 @@ def expected_site_lastmod() -> str | None:
         )
 
     status = subprocess.run(
-        ["git", "status", "--porcelain", "--", "site"],
+        ["git", "status", "--porcelain", "--", *SITE_CHANGE_PATHS],
         cwd=ROOT,
         check=False,
         capture_output=True,
@@ -450,7 +459,7 @@ def expected_site_lastmod() -> str | None:
         return date.today().isoformat()
 
     latest_commit = subprocess.run(
-        ["git", "log", "-1", "--format=%cs", "--", "site"],
+        ["git", "log", "-1", "--format=%cs", "--", *SITE_CHANGE_PATHS],
         cwd=ROOT,
         check=False,
         capture_output=True,
