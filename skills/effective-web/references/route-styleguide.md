@@ -42,17 +42,16 @@ release.
      or optional `DESIGN.md`.
    - **Interface labels, error wording, and microcopy:** **Interface Copy**
      through [Route by Intent](../SKILL.md#route-by-intent).
-   - **Durable design direction, voice, and rationale:** ADRs via
-     `effective-product`.
-   - **Editorial house style and locale punctuation:** `effective-writing`.
-   - **Brand positioning, messaging, and commercial copy:** `effective-marketing`.
    - **Repository instruction files (`AGENTS.md`, `CLAUDE.md`):** only when
      explicitly requested, via `effective-delivery`.
+   - **Durable ADRs, editorial house style, and brand messaging:** follow
+     [Routing Boundaries](../SKILL.md#routing-boundaries).
 3. **Load only the reference modules the current mode needs** (below).
 4. **Verify against live evidence.** Resolve links, verify contrast and token
-   references, and trace at least one representative component or page pattern
-   from its usage rule through its semantic tokens to rendered light, dark,
-   narrow-viewport, and keyboard states.
+   references, and trace a realistic task using only the guide and its linked
+   sources — confirming a reader can choose semantic tokens and component
+   imports without guessing — through to rendered light, dark, narrow-viewport,
+   and keyboard states.
 
 ## Rules
 
