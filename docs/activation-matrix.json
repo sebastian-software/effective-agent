@@ -441,6 +441,11 @@
       "name": "review-architecture-proposal-against-system",
       "prompt": "Review this architecture proposal to split the Quillmark search indexer into its own service. Test it against our current load, operations, and delivery path.",
       "owner": "effective-engineering"
+    },
+    {
+      "name": "audit-and-maintain-design-system-styleguide",
+      "prompt": "Audit our DESIGN.md and living style guide against our CSS tokens, Storybook stories, and rendered light and dark pages, then consolidate drifted color roles and component rules.",
+      "owner": "effective-web"
     }
   ]
 }

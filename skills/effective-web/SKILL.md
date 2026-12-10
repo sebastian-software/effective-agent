@@ -1,10 +1,11 @@
 ---
 name: effective-web
 description: >-
-  Design, build, review, and test browser experiences: UI, CSS, React,
-  accessibility, technical SEO, performance, and print. Use also for
-  reference-site analysis, originality reviews, and web legal/consent disclosures.
-  General browsing, backend work, and repository audits are outside this skill.
+  Design, build, review, and test browser experiences: UI, style guides, design
+  systems, CSS, React, accessibility, technical SEO, performance, and print. Use
+  also for reference-site analysis, originality reviews, and web legal/consent
+  disclosures. General browsing, backend work, and repository audits are outside
+  this skill.
 ---
 
 # Effective Web
@@ -28,6 +29,7 @@ result; report material evidence gaps.
 | User intent | Read |
 | --- | --- |
 | Plan a new experience or AI-assisted feature: register, hierarchy, direction, and interaction model | [Design Planning](references/route-design-planning.md) |
+| Create, document, maintain, or audit a style guide, design-system doc, or `DESIGN.md` | [Style Guides and Design Systems](references/route-styleguide.md) |
 | Critique, redesign, modernize, polish, or quality-gate an existing experience | [Design Review and Modernization](references/route-design.md) |
 | Fix hierarchy, grids, spacing, responsive layout, or safe areas | [Layout and Spacing](references/route-layout.md) |
 | Improve type hierarchy, measure, rhythm, fallbacks, or font loading | [Typography](references/route-typography.md) |

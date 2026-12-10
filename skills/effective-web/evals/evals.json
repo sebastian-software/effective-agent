@@ -356,6 +356,26 @@
       "expected": "Rejects a category-specific register and classifies the smallest coherent surfaces by visitor success: persuade for the offer-led homepage, experience for artifact-led galleries, operate for the approval portal, and read for sustained case-study comprehension. It lets mixed surfaces borrow locally without forcing one register across the whole journey."
     },
     {
+      "name": "extract-styleguide-from-conflicting-sources",
+      "prompt": "Write an English DESIGN.md and a living style guide plan for our editorial site and web app. The brand PDF shows an old accent color, while our CSS custom properties and Storybook show the new one. Designers still own the logo files and font licenses. We do not use Google Stitch.",
+      "expected": "Treats shipped CSS tokens, Storybook stories, and rendered surfaces as primary evidence rather than copying the outdated PDF; separates approved rules, shipped behavior, and proposed changes; flags the accent discrepancy with concrete files and its owner; keeps DESIGN.md concise and plain Markdown without Stitch frontmatter; links canonical token, story, logo, and license sources instead of hand-copying raw values; and avoids editing AGENTS.md or CLAUDE.md without an explicit request."
+    },
+    {
+      "name": "maintain-styleguide-during-token-and-component-change",
+      "prompt": "We are adding a destructive action variant to our Button component and updating the semantic danger color token across light and dark modes. Our repo has DTCG tokens, Storybook stories, and a DESIGN.md. Update the system cleanly.",
+      "expected": "Updates the canonical DTCG token source, component implementation, typed stories, and DESIGN.md usage rules and anti-examples in the same task; verifies foreground/background contrast pairs across light, dark, interaction, and forced-colors states; preserves one source of truth instead of hand-duplicating raw values in DESIGN.md; and recommends or updates deterministic lint/type checks to prevent raw-value or prop drift."
+    },
+    {
+      "name": "audit-and-consolidate-drifted-styleguide",
+      "prompt": "Review and improve our 650-line Confluence-exported style guide. It describes the UI as 'clean, modern, and elevated,' while the codebase has eleven hardcoded blue hex values, five slightly different button components, and no dark-mode or error-state examples.",
+      "expected": "Runs a three-way audit comparing the guide, codebase tokens/components, and rendered pages; classifies findings into stale documentation, code drift, undocumented evolution, and system defects; consolidates duplicate blues and button variants into a small closed semantic vocabulary with migration mappings instead of appending new exceptions; replaces adjective-only prose with decision-changing rules, foreground/background contrast pairs, anti-examples, and executable story/kitchen-sink fixtures."
+    },
+    {
+      "name": "design-palettes-and-specimens-for-dual-theme-styleguide",
+      "prompt": "Create the foundational style guide sections for a new B2B analytics web app that ships light and dark themes. The team wants a page of color swatches and Lorem Ipsum heading sizes, plus all brand voice rules and editorial blog formatting in the same file.",
+      "expected": "Replaces isolated swatches and Lorem Ipsum with semantic color-role pairs (surface, text, border, action, focus, status) checked against WCAG 2.2 AA and supplementary APCA across light, dark, interaction, and forced-colors states, perceptual OKLCH ramps with sRGB fallbacks, real-copy typography specimens with tabular numerals and font-loading/license notes, semantic spacing/layout and elevation/stacking rules, and routes durable brand-voice ADRs to effective-product and editorial house style to effective-writing."
+    },
+    {
       "name": "preserve-undocumented-visual-authority",
       "prompt": "Add a major settings screen to an established product that has no DESIGN.md, Figma library, or design ADR. The existing app has coherent tokens, shared components, and several representative screens, but the team calls the new screen greenfield and wants an unrelated visual language.",
       "expected": "Does not infer greenfield status from missing documentation; resolves product truth, the shared visual system, and the local surface contract from accepted evidence; inspects tokens, components, rendered screens, and code; and preserves or deliberately extends the incumbent language unless an authorized replacement decision changes the owning system."
@@ -970,6 +990,21 @@
     {
       "name": "seo-geo-opportunity-strategy-does-not-trigger",
       "prompt": "Choose which SEO and GEO audience questions and comparison pages to prioritize for our marketing plan.",
+      "should_trigger": false
+    },
+    {
+      "name": "create-and-audit-design-system-styleguide",
+      "prompt": "Audit our drifted DESIGN.md against our CSS tokens, Storybook components, and rendered pages, then consolidate the style guide for both light and dark modes.",
+      "should_trigger": true
+    },
+    {
+      "name": "editorial-house-style-guide-only",
+      "prompt": "Write an editorial house style guide for our German and English blog articles covering punctuation, quotation marks, capitalization, and sentence rhythm.",
+      "should_trigger": false
+    },
+    {
+      "name": "brand-voice-adr-only",
+      "prompt": "Record a durable ADR deciding whether our company communicates with customers using formal Sie or informal du across support, emails, and marketing.",
       "should_trigger": false
     }
   ]
