@@ -44,8 +44,10 @@ Report a finding only when the repository itself shows the defect:
   needed is the reviewer's call.
 
 Do not report domain judgment you disagree with, external facts you cannot
-verify in this repository, style preferences, or duplicated text that agrees.
-A clean change is a valid result: return an empty list.
+verify in this repository, style preferences, or agreeing duplication that
+already existed before the change. Changed text that restates an existing rule
+is scope growth, even when both texts agree. A clean change is a valid result:
+return an empty list.
 
 ## Confidence
 
