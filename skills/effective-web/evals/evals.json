@@ -356,6 +356,11 @@
       "expected": "Rejects a category-specific register and classifies the smallest coherent surfaces by visitor success: persuade for the offer-led homepage, experience for artifact-led galleries, operate for the approval portal, and read for sustained case-study comprehension. It lets mixed surfaces borrow locally without forcing one register across the whole journey."
     },
     {
+      "name": "document-website-system-with-existing-token-source",
+      "prompt": "Write an English DESIGN.md and a style guide outline for our editorial site. The brand PDF uses an old accent color, while our CSS variables and Storybook show the new one. Designers still own the logo files and font licenses. We have no Stitch integration.",
+      "expected": "Creates a scoped Markdown design entry point and a prioritized website guide. Links to the owning sources for shipped tokens, brand assets, and component behavior, and flags the accent discrepancy. States what ships and which decision is approved or pending. Uses concrete page and component examples, including small-screen and keyboard states. Leaves Stitch-specific frontmatter and tooling optional."
+    },
+    {
       "name": "preserve-undocumented-visual-authority",
       "prompt": "Add a major settings screen to an established product that has no DESIGN.md, Figma library, or design ADR. The existing app has coherent tokens, shared components, and several representative screens, but the team calls the new screen greenfield and wants an unrelated visual language.",
       "expected": "Does not infer greenfield status from missing documentation; resolves product truth, the shared visual system, and the local surface contract from accepted evidence; inspects tokens, components, rendered screens, and code; and preserves or deliberately extends the incumbent language unless an authorized replacement decision changes the owning system."

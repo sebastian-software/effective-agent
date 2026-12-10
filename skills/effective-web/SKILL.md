@@ -28,6 +28,7 @@ result; report material evidence gaps.
 | User intent | Read |
 | --- | --- |
 | Plan a new experience or AI-assisted feature: register, hierarchy, direction, and interaction model | [Design Planning](references/route-design-planning.md) |
+| Create or review a website style guide or visual `DESIGN.md` | [Website Style Guides](references/route-styleguide.md) |
 | Critique, redesign, modernize, polish, or quality-gate an existing experience | [Design Review and Modernization](references/route-design.md) |
 | Fix hierarchy, grids, spacing, responsive layout, or safe areas | [Layout and Spacing](references/route-layout.md) |
 | Improve type hierarchy, measure, rhythm, fallbacks, or font loading | [Typography](references/route-typography.md) |
