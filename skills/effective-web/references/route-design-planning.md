@@ -16,7 +16,10 @@ modernization corpus.
 
 For an existing experience that needs critique, preservation-aware
 modernization, polish, or final quality gates, switch through [Route by
-Intent](../SKILL.md#route-by-intent) to Design Review and Modernization.
+Intent](../SKILL.md#route-by-intent) to Design Review and Modernization. To
+document or maintain a style guide, living pattern library, or `DESIGN.md` once
+direction is clear, use Style Guides and Design Systems through
+[Route by Intent](../SKILL.md#route-by-intent).
 
 ## Planning Workflow
 

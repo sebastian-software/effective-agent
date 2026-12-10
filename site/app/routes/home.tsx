@@ -18,7 +18,7 @@ export const meta: ArdoMetaFunction = () => [
   },
   {
     property: "og:description",
-    content: "8 practice-built skills, 427 focused references, and 3 optional instruction packs. Field guides for AI agents, from the product decision to the launch.",
+    content: "8 practice-built skills, 431 focused references, and 3 optional instruction packs. Field guides for AI agents, from the product decision to the launch.",
   },
   { property: "og:url", content: "https://effective-agent.dev/" },
   { property: "og:site_name", content: "Effective Agent" },
@@ -36,7 +36,7 @@ export const meta: ArdoMetaFunction = () => [
   },
   {
     name: "twitter:description",
-    content: "8 practice-built skills, 427 focused references, and 3 optional instruction packs. Field guides for AI agents, from the product decision to the launch.",
+    content: "8 practice-built skills, 431 focused references, and 3 optional instruction packs. Field guides for AI agents, from the product decision to the launch.",
   },
   { name: "twitter:image", content: "https://effective-agent.dev/assets/og-card.png" },
   {
@@ -201,11 +201,11 @@ export default function HomePage() {
               </div>
               <div>
                 <dt>references, loaded only when a task needs them</dt>
-                <dd>427</dd>
+                <dd>431</dd>
               </div>
               <div>
                 <dt>written scenarios that define a good answer</dt>
-                <dd>660</dd>
+                <dd>664</dd>
               </div>
               <div>
                 <dt>or Apache-2.0. Read every line.</dt>
@@ -235,7 +235,7 @@ export default function HomePage() {
               <li className="flow-step">
                 <p className="flow-number" aria-hidden="true">02</p>
                 <h3>The guide picks the chapters</h3>
-                <p>Effective Web reads its 78-line entry point and follows three of its 27 routes.</p>
+                <p>Effective Web reads its 80-line entry point and follows three of its 28 routes.</p>
                 <div className="flow-artifact flow-artifact-routes">
                   <p className="flow-artifact-label"><code>effective-web</code></p>
                   <ul>
@@ -289,7 +289,7 @@ export default function HomePage() {
                 </tr>
                 <tr data-skill="effective-web" data-stage="build">
                   <td className="guide-stage">Build</td>
-                  <th className="guide-name" scope="row"><a href="skills/effective-web/index.html">Effective Web</a><small>27 routes · 148 references</small></th>
+                  <th className="guide-name" scope="row"><a href="skills/effective-web/index.html">Effective Web</a><small>28 routes · 152 references</small></th>
                   <td className="guide-covers">Design, CSS, React, accessibility, performance, and browser verification</td>
                   <td className="guide-ask">“Improve this checkout on mobile. Fix keyboard access and verify the error states.”</td>
                 </tr>

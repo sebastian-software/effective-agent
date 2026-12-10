@@ -34,3 +34,7 @@ Use this route for reusable UI building blocks and the interaction rules attache
 - [component-development.md](component-development.md) - component API and implementation rules.
 - [platform-feature-radar.md](platform-feature-radar.md) - dated leads for recent
   native controls, state selectors, and positioning capabilities.
+
+For documenting component catalogs, composition recipes, or `DESIGN.md` rules
+across a system, switch through [Route by Intent](../SKILL.md#route-by-intent)
+to Style Guides and Design Systems.

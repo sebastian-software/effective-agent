@@ -17,7 +17,9 @@ load, preservation constraints, and whether the result is good enough to ship.
 ## Route Specific Work
 
 Use Design Planning from the **Route by Intent** table in
-[SKILL.md](../SKILL.md) for a greenfield direction or AI-assisted feature. When
+[SKILL.md](../SKILL.md) for a greenfield direction or AI-assisted feature, and
+Style Guides and Design Systems for creating, maintaining, or auditing a style
+guide or `DESIGN.md`. When
 a narrow problem (layout, typography, color, components, forms, tables,
 accessibility, motion, SEO, CSS, i18n, copy, states, auth, print, performance,
 React, or testing) becomes the primary task, hand off to the matching focused

@@ -25,3 +25,7 @@ Use this route for color decisions that affect usability, brand expression, acce
   for palette construction, tokens, and theming.
 - [dark-mode.md](dark-mode.md) - dark mode implementation and pitfalls.
 - [design-system-rules.md](design-system-rules.md) - token and design-system rules.
+
+For assembling or auditing a full style guide or `DESIGN.md` around these color
+roles, switch through [Route by Intent](../SKILL.md#route-by-intent) to Style
+Guides and Design Systems.

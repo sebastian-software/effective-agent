@@ -6,11 +6,11 @@ const skill: Skill = {
   discipline: "Web",
   lead: "Make the whole browser experience work.",
   intro: "A good interface needs more than a polished first screen. Effective Web connects visual design, implementation, accessibility, performance, and verification, so the result holds up when someone uses a keyboard, opens it on a phone, or encounters an error.",
-  references: 148,
+  references: 152,
   coverage: [
     {
       title: "Design and redesign",
-      body: "Design direction, critique, hierarchy, responsive layout, typography, color, and modernization that preserves existing brand and behavior.",
+      body: "Design direction, critique, living style guides, DESIGN.md contracts, hierarchy, responsive layout, typography, color, and modernization that preserves existing brand and behavior.",
     },
     {
       title: "Components and flows",

@@ -37,6 +37,7 @@ Use this route for making CSS maintainable, predictable, and compatible with the
   consumer boundaries, theming, governance, and system-wide review checks.
 
 If the primary concern becomes responsive layout, typography, component
-behavior, visibility semantics, accessibility, or final UI review, switch
+behavior, style-guide or `DESIGN.md` authoring, visibility semantics,
+accessibility, or final UI review, switch
 through [Route by Intent](../SKILL.md#route-by-intent). Add this CSS route only
 when cascade, token, ownership, support, or tooling decisions are also in scope.
