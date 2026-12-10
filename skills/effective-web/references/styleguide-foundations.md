@@ -30,40 +30,26 @@ Open every style guide with boundaries that change downstream decisions:
 
 ## 2. Palettes, Color Roles, and Contrast Matrices
 
-Isolated color swatches are the most common failure in style guides: they show
-what colors exist without saying which pairs are legal or legible.
+Isolated color swatches show what colors exist without saying which pairs are
+legal or legible:
 
-- **Separate primitive ramps from semantic roles:**
-  - *Primitive palette* (internal system scale): organize into neutral,
-    brand/accent, and status ramps (danger, warning, success, info), authored
-    in a perceptual space such as OKLCH where supported, with chroma tapered
-    near white and black to avoid garish extremes
-    ([Color System and Theming](colour-system.md#build-from-roles)).
-  - *Semantic role contract* (public API for product code): define roles by
-    job — `surface` (page, raised, sunken, inverse), `text` (primary, muted,
-    on-accent, on-status), `border` (subtle, default, strong), `action`
-    (primary, secondary, destructive), `link`, `focus`, and `status`.
-  - *Narrow component tokens:* document only where a component genuinely must
-    diverge across brands or themes
-    ([Design System Rules](design-system-rules.md#token-architecture-and-ownership)).
+- **Separate primitive ramps from semantic roles:** Organize internal primitive
+  ramps (neutral, brand/accent, status) separately from the public semantic
+  role contract (`surface`, `text`, `border`, `action`, `link`, `focus`,
+  `status`) following [Color System and Theming](colour-system.md#build-from-roles)
+  and [Token architecture and ownership](design-system-rules.md#token-architecture-and-ownership).
 - **Publish allowed foreground/background pairs, not lone swatches:** For every
   supported theme (light, dark, high-contrast, brand variants), specify which
-  text, icon, and border roles may sit on which surfaces, including interaction
-  states (`default`, `hover`, `active`, `focus`, `disabled`) and
-  `forced-colors` behavior.
+  text, icon, and border roles may sit on which surfaces across `default`,
+  `hover`, `active`, `focus`, `disabled`, and `forced-colors` states.
 - **Document coverage and hierarchy rules:** Document which coverage approach
   each register uses (focused accents, brand regions, or multiple role colors)
   and which cues must stay distinct, without imposing surface-percentage
   targets ([Choose Coverage by Purpose](colour-system.md#choose-coverage-by-purpose)).
-- **Record contrast targets and gamut policy:**
-  - Require WCAG 2.2 AA (`4.5:1` normal text, `3:1` large text and meaningful
-    non-text UI/borders/icons) as the compliance floor, and note APCA as a
-    supplementary perceptual check where used
-    ([Color Accessibility](colour-accessibility.md)).
-  - Document color format conventions (sRGB fallbacks, wide-gamut P3 gating
-    with `@supports` + `@media (color-gamut: p3)`, `oklch()` / `color-mix()`
-    interpolation space, and `light-dark()` vs. explicit theme attributes) so
-    contributors do not mix incompatible notations.
+- **Record contrast targets and gamut policy:** Follow
+  [Contrast and accessibility](design-system-rules.md#contrast-and-accessibility)
+  and [Theming architecture](design-system-rules.md#theming-architecture), and
+  record which notations the project uses so contributors do not mix them.
 - **State explicit color anti-examples and semantic references:** Avoid bare
   hex codes in prose — pair each color with its semantic token name and
   functional role (for example, `--color-text-primary` for primary body text),

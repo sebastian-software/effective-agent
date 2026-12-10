@@ -12,20 +12,20 @@ canonical tokens, components, and executable stories.
   product greenfield ([Design Planning Core](design-planning-core.md#use-existing-context)).
   Inspect shipped tokens, components, and rendered pages before creating or
   updating one.
-- **Keep it concise:** Target roughly 150–250 lines for a root `DESIGN.md`
-  entry point. Keep raw token dumps and full component API mirrors in their
-  owning files so the entry point stays readable and easy to maintain.
+- **Keep it concise:** Keep a root `DESIGN.md` short enough to read in one
+  pass. Keep raw token dumps and full component API mirrors in their owning
+  files so the entry point stays readable and easy to maintain.
 - **Scope accurately:** Preserve the repository's established location. In a
   monorepo, keep shared visual-system contracts at the design-system package
   root and app-specific overrides or surface registers in the app directory.
 
 ## Before Code vs. Code-Backed `DESIGN.md`
 
-- **Before code exists:** Keep frontmatter minimal (`name` and `description`
-  only), mark unbuilt direction as **proposed**
+- **Before code exists:** Mark unbuilt direction as **proposed**
   ([Style Guide Lifecycle](styleguide-lifecycle.md#greenfield-pilot-before-scaling)),
-  and omit nonexistent components or fabricated tokens. Never overwrite coherent
-  incumbent code with a pre-implementation draft.
+  keep Stitch frontmatter to `name` and `description`, and omit nonexistent
+  components or fabricated tokens. Never overwrite coherent incumbent code with
+  a pre-implementation draft.
 - **When code exists:** Capture only durable, reused tokens, incumbent names,
   formats, and component APIs verified from stylesheets, token files,
   components, and rendered surfaces. Preserve the project's existing scale keys
@@ -46,25 +46,26 @@ Select the format that matches the project's existing tooling and consumers:
 2. **Google Labs `DESIGN.md` / Stitch format:**
    Use this structured format when the workflow integrates with Google Stitch
    or runs `@google/design.md` tooling. As of December 2026, Google Labs
-   publishes the specification and Apache 2.0 CLI (`@google/design.md` /
-   `designmd`) in **alpha**, so field names and lint rules may change without a
-   major version bump — pin the CLI version in CI.
+   publishes the specification and CLI (`@google/design.md` / `designmd`) in
+   **alpha**, so field names and lint rules may change without a major version
+   bump — pin the CLI version in CI.
    - **Two-layer structure:** YAML frontmatter or interleaved YAML code blocks
      carry machine-readable tokens (inspired by W3C DTCG, supporting
      `{path.to.token}` references), while Markdown prose explains design intent,
      usage constraints, and component guardrails.
-   - **Canonical 8-section order:** Use up to eight standard headings in fixed
-     order and omit irrelevant sections instead of inventing filler:
-     `## Overview`, `## Colors`, `## Typography`, `## Layout`,
-     `## Elevation & Depth`, `## Shapes`, `## Components`, and
-     `## Do's and Don'ts`.
-   - **Schema limits to respect:** Components may reference primitive tokens
-     via `{path.to.token}`, while primitives may not reference each other.
-     Component sub-tokens support only eight properties (`backgroundColor`,
-     `textColor`, `typography`, `rounded`, `padding`, `size`, `height`,
-     `width`); document shadows, motion, focus rings, and backdrop effects in
-     the Markdown body or canonical CSS tokens rather than forcing them into
-     unsupported frontmatter fields.
+   - **Canonical section order:** Use the spec's standard `##` headings in its
+     fixed order (`Overview` through `Do's and Don'ts`, including `Motion` and
+     `Voice & Content Strategy`) and omit irrelevant sections instead of
+     inventing filler. Keep durable voice and communication direction owned by
+     ADRs in `effective-product`, linking or summarizing rather than turning
+     `DESIGN.md` into the voice authority.
+   - **Schema limits to respect:** Token references use `{path.to.token}` and
+     must point to a value, not a group. `motion` is its own frontmatter token
+     group (`duration`, `delay`, `timingFunction`). Component sub-tokens
+     validate a small property set (`backgroundColor`, `textColor`,
+     `typography`, `rounded`, `padding`, `size`, `height`, `width`); other
+     properties lint with a warning, so keep shadows, focus rings, and backdrop
+     effects in the Markdown body or canonical CSS tokens.
    - **CLI workflow:** use `lint` to validate schema structure, broken token
      references, and WCAG contrast pairs (with CI-friendly exit codes);
      `export` to emit Tailwind (v3/v4), CSS custom properties, or W3C DTCG

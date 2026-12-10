@@ -56,8 +56,6 @@ release.
 
 ## Rules
 
-- Never copy raw token tables by hand into prose when a canonical token file
-  exists; link to the owning source or derive embedded values mechanically.
 - Document color pairs, real-copy typography specimens, layout roles, states,
   and failure cases — never isolated swatches, Lorem Ipsum, or happy-path-only
   previews.

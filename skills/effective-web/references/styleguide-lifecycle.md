@@ -170,9 +170,6 @@ Run a structured **three-way triangulation**:
 
 | Failure mode | Symptom | Remedy |
 | --- | --- | --- |
-| Static wiki / PDF graveyard | Guide lives outside the repo with no link to code or CI | Move guidance next to code/stories; link canonical sources; require co-change |
-| Dual source of truth | Raw hex/px values hand-copied into Markdown, Figma, and CSS | Declare one canonical source; link or generate projections mechanically |
+| Static wiki / PDF graveyard | Guide lives outside the repo with no link to code or CI | Move guidance next to code/stories; link canonical sources; update in the same task |
 | Adjective-only prose | Rules say "crisp, generous, refined" without scales, pairings, or boundaries | Replace adjectives with semantic roles, concrete constraints, and anti-examples |
 | Happy-path-only specimens | Only default light-mode desktop states shown with short placeholder text | Add real copy, narrow viewports, dark/forced-colors, keyboard focus, and error/loading states |
-| Append-only bloat | New variants and tokens accumulate; old ones are never retired | Audit usage, consolidate duplicates, publish migration mappings, and remove dead entries |
-| Filename fetishism | Missing `DESIGN.md` treated as greenfield instead of inspecting shipped UI | Derive visual authority from shipped code and rendered surfaces; keep `DESIGN.md` optional |
