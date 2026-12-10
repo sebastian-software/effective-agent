@@ -99,7 +99,8 @@ why the two levels differ.
 
 `scripts/check-claim-freshness.py` finds verification dates in skill guidance
 and instruction packs (`as of October 2026`, `Snapshot date: **2026-10-14**`,
-`Last verified 2026-07-22`) and reports every one older than 180 days. With
+`Last verified 2026-07-22`), plus the comparison page's `reviewed 23 July 2026`
+date, and reports every one older than 180 days. With
 `--undated` it also lists support-status claims, such as "Limited
 availability" or "Chromium-only" next to a browser name or version, that carry
 no date. Run it locally with `mise run claims:freshness`.
