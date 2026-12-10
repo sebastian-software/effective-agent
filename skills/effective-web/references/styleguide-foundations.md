@@ -163,9 +163,8 @@ content:
   `forced-colors`, media captions/controls, and print output where supported.
 - **Copy boundaries:** Keep interface labels, empty-state phrasing, validation
   errors, and confirmation copy aligned with [Interface Copy](route-copy.md).
-  Link to `effective-writing` for editorial house style and locale punctuation,
-  `effective-marketing` for brand messaging and commercial copy, and
-  `effective-product` for durable voice and communication ADRs.
+  Route editorial house style, brand messaging, and durable voice ADRs per
+  [Routing Boundaries](../SKILL.md#routing-boundaries).
 
 ## Minimum Viable Guide vs. Full System
 

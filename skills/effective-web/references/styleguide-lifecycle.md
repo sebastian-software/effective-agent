@@ -82,11 +82,10 @@ Apply the same discipline to the remaining style-guide layers:
 
 ### 2. Enforce Deterministically Before Asking Readers to Remember
 
-Prose rules are advisory; automated checks prevent drift under deadline
-pressure:
+Use deterministic raw-value and undefined-token linting per
+[Agent-readable system contracts](design-system-rules.md#agent-readable-system-contracts),
+and pair it with style-guide-specific checks:
 
-- Add Stylelint, ESLint, or token-linter rules that flag raw hex/RGB values,
-  undefined custom properties, or unapproved utility classes in component code.
 - Keep component props strictly typed (union types over free-form strings) and
   type stories with `satisfies Meta` so prop drift breaks typecheck instead of
   silently rotting documentation.
@@ -154,17 +153,6 @@ Run a structured **three-way triangulation**:
    During a routine refresh without removal scope, preserve active tokens,
    intentional waivers, and unrelated custom sections rather than silently
    dropping them.
-4. **Test agent and human usability.** Trace a realistic task (such as building
-   a new settings panel, article page, or form flow) using only the guide and
-   its linked sources:
-   - Can a reader pick the exact semantic tokens and component imports without
-     inspecting unrelated screens or guessing hex codes?
-   - Does the guide name concrete **anti-examples** (what not to build or
-     combine) instead of vague adjectives ("clean," "elevated," "modern")?
-   - Are non-happy-path states (focus, disabled, error, loading, empty, long
-     text, dark mode, forced-colors) specified rather than left implicit?
-   - Is the entry point concise enough to scan quickly without loading hundreds
-     of lines of raw token dumps?
 
 ## Failure Modes to Reject
 
