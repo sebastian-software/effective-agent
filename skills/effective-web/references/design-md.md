@@ -56,9 +56,7 @@ Select the format that matches the project's existing tooling and consumers:
    - **Canonical section order:** Use the spec's standard `##` headings in its
      fixed order (`Overview` through `Do's and Don'ts`, including `Motion` and
      `Voice & Content Strategy`) and omit irrelevant sections instead of
-     inventing filler. Keep durable voice and communication direction owned by
-     ADRs in `effective-product`, linking or summarizing rather than turning
-     `DESIGN.md` into the voice authority.
+     inventing filler.
    - **Schema limits to respect:** Token references use `{path.to.token}` and
      must point to a value, not a group. `motion` is its own frontmatter token
      group (`duration`, `delay`, `timingFunction`). Component sub-tokens
@@ -108,14 +106,6 @@ Follow the ownership boundaries in
   communication ADRs maintained through `effective-product` rather than turning
   `DESIGN.md` into a decision log. Follow the refresh-preservation rule in
   [Style Guide Lifecycle](styleguide-lifecycle.md#audit-consolidate-and-improve-an-existing-guide).
-
-## Discovery Without Violating Instruction Boundaries
-
-Place `DESIGN.md` at the repository or app root without modifying `AGENTS.md`,
-`CLAUDE.md`, or other persistent repository instruction files during ordinary
-style-guide work. If the user explicitly asks to wire a persistent `DESIGN.md`
-pointer into repository instructions, route that edit through
-`effective-delivery`.
 
 ## Verify `DESIGN.md` Tooling
 
