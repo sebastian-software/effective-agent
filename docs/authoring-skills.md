@@ -72,7 +72,9 @@ workflow. Before adding guidance:
   Search the skill first. When an existing rule already covers the point in
   general form, sharpen that rule instead of adding a scoped copy.
 - Prefer a sentence in an existing bullet to a new section, and a new section
-  to a new reference.
+  to a new reference. A topic that no reference owns yet may get its own
+  reference; it links to the rules other references already own instead of
+  restating them.
 - Do not add a trigger that makes a step mandatory for one situation ("when a
   concept adds X, record Y"), a recording duty, a check ladder, a checklist,
   or a new cross-skill handoff unless a reproducible failure shows that the
