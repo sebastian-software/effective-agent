@@ -4,6 +4,7 @@
 Volatile guidance (browser support short of Baseline Widely available, vendor
 behavior, platform limits, tool pins) carries a date such as "as of October
 2026", a "Snapshot date: **YYYY-MM-DD**" header, or a "Last verified" field.
+The comparison page's "reviewed <day month year>" date counts the same way.
 This script finds those dates and reports every one older than the allowed
 age. With --undated it also lists support-status claims that name a browser
 engine or version but carry no date at all.
@@ -23,7 +24,7 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_PATHS = ("skills", "instructions")
+DEFAULT_PATHS = ("skills", "instructions", "site/app/routes/comparisons.html.tsx")
 DEFAULT_MAX_AGE_DAYS = 180
 
 MONTHS = {
@@ -51,6 +52,10 @@ AS_OF = re.compile(
 )
 CHECKED_IN = re.compile(
     r"\b(?:verified|checked|reviewed)\s+in\s+" + MONTH + r"\s+(\d{4})\b",
+    re.IGNORECASE,
+)
+CHECKED_ON = re.compile(
+    r"\b(?:verified|checked|reviewed)\s+(\d{1,2})\s+" + MONTH + r"\s+(\d{4})\b",
     re.IGNORECASE,
 )
 SUPPORT_STATUS = re.compile(
@@ -91,13 +96,19 @@ def marker_dates(line: str) -> list[date]:
     for match in CHECKED_IN.finditer(line):
         month, year = match.groups()
         found.append(date(int(year), MONTHS[month.lower()], 1))
+    for match in CHECKED_ON.finditer(line):
+        day, month, year = match.groups()
+        try:
+            found.append(date(int(year), MONTHS[month.lower()], int(day)))
+        except ValueError:
+            continue
     return found
 
 
 def markdown_files(paths: list[Path]) -> list[Path]:
     files: list[Path] = []
     for path in paths:
-        if path.is_file() and path.suffix == ".md":
+        if path.is_file():
             files.append(path)
         elif path.is_dir():
             files.extend(sorted(p for p in path.rglob("*.md") if "evals" not in p.parts))
@@ -134,7 +145,7 @@ def excerpt(text: str, limit: int = 140) -> str:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("paths", nargs="*", type=Path,
-                        help="files or directories to scan (default: skills, instructions)")
+                        help="files or directories to scan (default: skills, instructions, comparison page)")
     parser.add_argument("--max-age-days", type=int, default=DEFAULT_MAX_AGE_DAYS)
     parser.add_argument("--today", type=date.fromisoformat, default=date.today(),
                         help="reference date as YYYY-MM-DD (default: today)")
