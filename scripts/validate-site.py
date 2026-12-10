@@ -58,7 +58,6 @@ EXPECTED_COMPARISON_SOURCES = (
     ("JuliusBrussee/caveman", "https://github.com/JuliusBrussee/caveman"),
 )
 EXPECTED_COMPARISON_URLS = tuple(url for _, url in EXPECTED_COMPARISON_SOURCES)
-COMPARISON_REVIEW_MAX_STALENESS_DAYS = 90
 
 
 class SiteParser(HTMLParser):
@@ -423,16 +422,9 @@ def ico_dimensions(path: Path) -> set[tuple[int, int]]:
     return dimensions
 
 
-# Dependency bumps do not change the published pages, so they leave the
-# sitemap lastmod alone.
-SITE_CHANGE_PATHS = [
-    "site",
-    ":(exclude)site/package.json",
-    ":(exclude)site/package-lock.json",
-]
-
-
-def expected_site_lastmod() -> str | None:
+# Ardo dates each sitemap entry by the last commit of the page's route file,
+# which a shallow clone cannot see.
+def validate_full_history(failures: list[str]) -> None:
     shallow = subprocess.run(
         ["git", "rev-parse", "--is-shallow-repository"],
         cwd=ROOT,
@@ -440,59 +432,28 @@ def expected_site_lastmod() -> str | None:
         capture_output=True,
         text=True,
     )
-    if shallow.returncode == 0 and shallow.stdout.strip() == "true":
-        raise RuntimeError(
-            "shallow git clone detected; full history required "
-            "(fetch-depth: 0) to derive the expected sitemap lastmod"
-        )
-
-    status = subprocess.run(
-        ["git", "status", "--porcelain", "--", *SITE_CHANGE_PATHS],
-        cwd=ROOT,
-        check=False,
-        capture_output=True,
-        text=True,
+    require(
+        not (shallow.returncode == 0 and shallow.stdout.strip() == "true"),
+        "shallow git clone detected; full history required (fetch-depth: 0) "
+        "so Ardo can date each sitemap entry by its page's last commit",
+        failures,
     )
-    if status.returncode != 0:
-        return None
-    if status.stdout.strip():
-        return date.today().isoformat()
-
-    latest_commit = subprocess.run(
-        ["git", "log", "-1", "--format=%cs", "--", *SITE_CHANGE_PATHS],
-        cwd=ROOT,
-        check=False,
-        capture_output=True,
-        text=True,
-    )
-    if latest_commit.returncode != 0:
-        return None
-    return latest_commit.stdout.strip() or None
 
 
-def validate_sitemap_lastmod(
-    sitemap: str,
-    expected_lastmod: str | None,
-    failures: list[str],
-) -> None:
-    match = re.search(r"<lastmod>(\d{4}-\d{2}-\d{2})</lastmod>", sitemap)
-    require(match is not None, "sitemap must include an ISO lastmod date", failures)
-    if match is None:
-        return
-
-    lastmod = match.group(1)
-    try:
-        date.fromisoformat(lastmod)
-    except ValueError:
-        failures.append("sitemap lastmod must be a valid calendar date")
-        return
-
-    if expected_lastmod is not None:
-        require(
-            lastmod == expected_lastmod,
-            f"sitemap lastmod must match the latest site change: {expected_lastmod}",
-            failures,
-        )
+def validate_sitemap_lastmod(sitemap: str, failures: list[str]) -> None:
+    entries = re.findall(r"<url>(.*?)</url>", sitemap, re.DOTALL)
+    require(bool(entries), "sitemap must list at least one URL", failures)
+    for entry in entries:
+        loc = re.search(r"<loc>([^<]+)</loc>", entry)
+        name = loc.group(1) if loc else "sitemap entry"
+        lastmod = re.search(r"<lastmod>([^<]+)</lastmod>", entry)
+        if lastmod is None:
+            failures.append(f"{name}: missing sitemap lastmod")
+            continue
+        try:
+            datetime.fromisoformat(lastmod.group(1).replace("Z", "+00:00"))
+        except ValueError:
+            failures.append(f"{name}: sitemap lastmod is not an ISO date: {lastmod.group(1)}")
 
 
 def comparison_review_date(comparisons_html: str, failures: list[str]) -> date | None:
@@ -508,52 +469,6 @@ def comparison_review_date(comparisons_html: str, failures: list[str]) -> date |
             f"comparison review date is not a valid calendar date: {match.group(1)!r}"
         )
         return None
-
-
-def comparison_sitemap_lastmod(sitemap: str, failures: list[str]) -> date | None:
-    """Return the sitemap lastmod for the comparison page entry."""
-    match = re.search(
-        rf"<loc>https://{re.escape(EXPECTED_DOMAIN)}/comparisons\.html</loc>\s*"
-        r"<lastmod>(\d{4}-\d{2}-\d{2})</lastmod>",
-        sitemap,
-    )
-    require(
-        match is not None,
-        "sitemap must include a lastmod for the comparison page",
-        failures,
-    )
-    if match is None:
-        return None
-    try:
-        return date.fromisoformat(match.group(1))
-    except ValueError:
-        failures.append("comparison sitemap lastmod must be a valid calendar date")
-        return None
-
-
-def validate_comparison_review_freshness(
-    comparisons_html: str,
-    sitemap: str,
-    failures: list[str],
-) -> None:
-    """Tie the hard-coded review date to the comparison page's sitemap lastmod.
-
-    Prevents the 'reviewed <date>' line from silently going stale: if the page is
-    changed (its sitemap lastmod advances) but the review date is not refreshed,
-    the drift is flagged once it exceeds the allowed window.
-    """
-    reviewed = comparison_review_date(comparisons_html, failures)
-    lastmod = comparison_sitemap_lastmod(sitemap, failures)
-    if reviewed is None or lastmod is None:
-        return
-    staleness = (lastmod - reviewed).days
-    require(
-        staleness <= COMPARISON_REVIEW_MAX_STALENESS_DAYS,
-        f"comparison review date {reviewed.isoformat()} is {staleness} days older "
-        f"than its sitemap lastmod {lastmod.isoformat()}; re-review the page and "
-        f"update the date (limit {COMPARISON_REVIEW_MAX_STALENESS_DAYS} days)",
-        failures,
-    )
 
 
 def validate_json_ld_inventory(
@@ -1034,13 +949,10 @@ def main() -> int:
         "sitemap must reference the comparison page",
         failures,
     )
-    try:
-        expected_lastmod = expected_site_lastmod()
-    except RuntimeError as error:
-        failures.append(str(error))
-        expected_lastmod = None
-    validate_sitemap_lastmod(sitemap, expected_lastmod, failures)
-    validate_comparison_review_freshness(comparisons_html, sitemap, failures)
+    validate_full_history(failures)
+    validate_sitemap_lastmod(sitemap, failures)
+    # The monthly claim-freshness check owns the review date's age.
+    comparison_review_date(comparisons_html, failures)
 
     if failures:
         for failure in failures:

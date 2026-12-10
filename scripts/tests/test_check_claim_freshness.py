@@ -35,6 +35,11 @@ class MarkerDateTests(unittest.TestCase):
         self.assertEqual(freshness.marker_dates("met this when checked in October 2026"),
                          [date(2026, 10, 1)])
 
+    def test_reads_day_month_year_review_dates(self) -> None:
+        self.assertEqual(freshness.marker_dates("Field notes · reviewed 23 July 2026"),
+                         [date(2026, 7, 23)])
+        self.assertEqual(freshness.marker_dates("reviewed 31 February 2026"), [])
+
     def test_ignores_lines_without_markers(self) -> None:
         self.assertEqual(freshness.marker_dates("Baseline 2023 feature, Chrome 111+."), [])
 
@@ -70,6 +75,11 @@ class ScanTests(unittest.TestCase):
         dated, undated = freshness.scan(freshness.markdown_files([self.root]))
         self.assertEqual([(claim.path.name, claim.line) for claim in undated], [("undated.md", 1)])
         self.assertEqual([claim.path.name for claim in dated], ["radar.md"])
+
+    def test_scans_an_explicit_non_markdown_file(self) -> None:
+        page = self.write("comparisons.html.tsx", "<p>Field notes · reviewed 23 July 2026</p>\n")
+        dated, _ = freshness.scan(freshness.markdown_files([page]))
+        self.assertEqual([claim.dated for claim in dated], [date(2026, 7, 23)])
 
     def test_skips_eval_fixtures(self) -> None:
         self.write("skill/evals/cases.md", "Chromium-only as of January 2020.\n")

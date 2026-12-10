@@ -3,6 +3,7 @@ from __future__ import annotations
 import importlib.util
 import unittest
 import tempfile
+from datetime import date
 from pathlib import Path
 
 
@@ -384,101 +385,71 @@ class GuideIndexStatsValidationTests(unittest.TestCase):
 
 
 class SitemapLastmodValidationTests(unittest.TestCase):
-    def test_matching_lastmod_passes(self) -> None:
+    def test_dated_entries_pass(self) -> None:
         failures: list[str] = []
 
         VALIDATOR.validate_sitemap_lastmod(
-            "<lastmod>2026-07-17</lastmod>",
-            "2026-07-17",
+            "<url><loc>https://effective-agent.dev/</loc>"
+            "<lastmod>2026-12-10T23:07:49.000Z</lastmod></url>"
+            "<url><loc>https://effective-agent.dev/comparisons.html</loc>"
+            "<lastmod>2026-12-09</lastmod></url>",
             failures,
         )
 
         self.assertEqual(failures, [])
 
-    def test_stale_lastmod_reports_latest_site_date(self) -> None:
+    def test_entry_without_lastmod_is_named(self) -> None:
         failures: list[str] = []
 
         VALIDATOR.validate_sitemap_lastmod(
-            "<lastmod>2026-07-16</lastmod>",
-            "2026-07-17",
+            "<url><loc>https://effective-agent.dev/</loc>"
+            "<lastmod>2026-12-10T23:07:49.000Z</lastmod></url>"
+            "<url><loc>https://effective-agent.dev/comparisons.html</loc></url>",
             failures,
         )
 
         self.assertEqual(
             failures,
-            ["sitemap lastmod must match the latest site change: 2026-07-17"],
+            ["https://effective-agent.dev/comparisons.html: missing sitemap lastmod"],
         )
 
-
-class ComparisonReviewFreshnessTests(unittest.TestCase):
-    sitemap = (
-        "<url><loc>https://effective-agent.dev/</loc>"
-        "<lastmod>2026-07-23</lastmod></url>"
-        "<url><loc>https://effective-agent.dev/comparisons.html</loc>"
-        "<lastmod>2026-07-23</lastmod></url>"
-    )
-
-    def test_same_day_review_and_lastmod_pass(self) -> None:
+    def test_invalid_lastmod_fails(self) -> None:
         failures: list[str] = []
 
-        VALIDATOR.validate_comparison_review_freshness(
-            '<p class="eyebrow">Field notes · reviewed 23 July 2026</p>',
-            self.sitemap,
-            failures,
-        )
-
-        self.assertEqual(failures, [])
-
-    def test_review_within_the_window_passes(self) -> None:
-        failures: list[str] = []
-
-        VALIDATOR.validate_comparison_review_freshness(
-            "reviewed 1 May 2026",
-            self.sitemap,
-            failures,
-        )
-
-        self.assertEqual(failures, [])
-
-    def test_stale_review_fails_against_the_page_lastmod(self) -> None:
-        failures: list[str] = []
-
-        VALIDATOR.validate_comparison_review_freshness(
-            "reviewed 1 January 2026",
-            self.sitemap,
+        VALIDATOR.validate_sitemap_lastmod(
+            "<url><loc>https://effective-agent.dev/</loc>"
+            "<lastmod>2026-13-40</lastmod></url>",
             failures,
         )
 
         self.assertEqual(len(failures), 1)
-        self.assertIn("comparison review date 2026-01-01 is 203 days older", failures[0])
+        self.assertIn("not an ISO date", failures[0])
+
+    def test_empty_sitemap_fails(self) -> None:
+        failures: list[str] = []
+
+        VALIDATOR.validate_sitemap_lastmod("<urlset></urlset>", failures)
+
+        self.assertEqual(failures, ["sitemap must list at least one URL"])
+
+
+class ComparisonReviewDateTests(unittest.TestCase):
+    def test_reads_the_review_date(self) -> None:
+        failures: list[str] = []
+
+        reviewed = VALIDATOR.comparison_review_date(
+            '<p class="eyebrow">Field notes · reviewed 23 July 2026</p>', failures
+        )
+
+        self.assertEqual(reviewed, date(2026, 7, 23))
+        self.assertEqual(failures, [])
 
     def test_missing_review_date_reports_a_failure(self) -> None:
         failures: list[str] = []
 
-        VALIDATOR.validate_comparison_review_freshness(
-            "<p>No date here.</p>",
-            self.sitemap,
-            failures,
-        )
+        VALIDATOR.comparison_review_date("<p>No date here.</p>", failures)
 
         self.assertIn("comparison page must state its review date", failures)
-
-    def test_uses_the_comparison_page_lastmod_not_the_homepage(self) -> None:
-        sitemap = (
-            "<url><loc>https://effective-agent.dev/</loc>"
-            "<lastmod>2026-12-31</lastmod></url>"
-            "<url><loc>https://effective-agent.dev/comparisons.html</loc>"
-            "<lastmod>2026-07-23</lastmod></url>"
-        )
-        failures: list[str] = []
-
-        VALIDATOR.validate_comparison_review_freshness(
-            "reviewed 23 July 2026", sitemap, failures
-        )
-
-        self.assertEqual(failures, [])
-
-
 
 
 class NestedPageLinkTests(unittest.TestCase):
