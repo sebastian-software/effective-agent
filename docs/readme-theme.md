@@ -13,8 +13,9 @@ connections. The route holds the page's copy as data; the shared
 The site is built with [Ardo](https://github.com/sebastian-software/ardo): run
 `npm ci --prefix site` once, then `npm run dev --prefix site` to preview and
 `npm run build --prefix site` to write `site/build/client`. Keep homepage skill
-links and structured data pointed at these pages. Include new pages in
-`site/public/sitemap.xml`.
+links and structured data pointed at these pages. Ardo writes `sitemap.xml`
+from the routes and dates each page by its route file's last commit, so a new
+route needs no sitemap edit.
 
 Skill READMEs are compact repository entry points: a short introduction, a link
 to the skill's website page, installation, the agent interface, company links,
