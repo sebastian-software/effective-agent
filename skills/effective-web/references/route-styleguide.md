@@ -19,7 +19,7 @@ the task calls for one, read [DESIGN.md](design-md.md).
 - [ ] **Color roles.** Document the brand palette and semantic roles for text,
   surfaces, borders, links, actions, focus, and status. Show allowed foreground
   and background pairs in each supported theme, including interaction states.
-  Use the existing [Design System Rules](design-system-rules.md) for contrast
+  Use [Design System Rules](design-system-rules.md) for contrast
   and token ownership.
 - [ ] **Typography.** Show heading, body, link, list, and caption styles with
   real copy. Record family, weight, size, line height, and measure. For web

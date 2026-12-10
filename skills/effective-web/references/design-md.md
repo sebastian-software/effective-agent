@@ -32,9 +32,7 @@ states.
 
 If a tool requires embedded values and the project already owns those values
 elsewhere, derive the embedded values from that source or make the mapping
-explicit. If values or rules disagree, identify which artifact represents
-current behavior and which decision is approved or pending before updating
-either. Follow the ownership guidance in [Design System Rules](design-system-rules.md).
+explicit. Follow the ownership guidance in [Design System Rules](design-system-rules.md).
 
 ## Verify the Handoff
 
